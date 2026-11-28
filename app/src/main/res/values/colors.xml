@@ -1,5 +1,34 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <!-- Açık yeşil tema -->
+    <color name="ka_arka">#FFF5FBF3</color>
+    <color name="ka_yuzey">#FFFFFFFF</color>
+    <color name="ka_yuzey_alt">#FFE6F3E1</color>
+    <color name="ka_ana">#FF7ACB74</color>
+    <color name="ka_ana_ustu">#FF0F3A16</color>
+    <color name="ka_ana_koyu">#FF2F8A3F</color>
+    <color name="ka_ana_acik">#FFDDF3D6</color>
+    <color name="ka_ana_acik_ustu">#FF1F5A2A</color>
+    <color name="ka_yazi">#FF14261A</color>
+    <color name="ka_yazi_soluk">#FF55695A</color>
+    <color name="ka_cizgi">#FFD5E6D0</color>
+    <color name="ka_hata">#FFB3261E</color>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+    <color name="ka_bant">#FFBFE8B6</color>
+    <color name="ka_bant_yazi">#FF123A1B</color>
+    <color name="ka_bant_yarim">#80FFFFFF</color>
+
+    <!-- Kalori uyarı renkleri: yüzde 65 turuncu, yüzde 90 kırmızı -->
+    <color name="ka_uyari">#FFF29A1F</color>
+    <color name="ka_tehlike">#FFE5484D</color>
+
+    <!-- Haftanın günleri (grafikte her gün ayrı renk): Pzt ... Paz -->
+    <color name="ka_gun_pzt">#FF6FCF97</color>
+    <color name="ka_gun_sal">#FF56CCF2</color>
+    <color name="ka_gun_car">#FFF2D14C</color>
+    <color name="ka_gun_per">#FFB39DDB</color>
+    <color name="ka_gun_cum">#FF7986CB</color>
+    <color name="ka_gun_cmt">#FFF6A9C9</color>
+    <color name="ka_gun_paz">#FFFFB38A</color>
 </resources>

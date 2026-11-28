@@ -2,8 +2,17 @@ package com.example.kaloritakipuygulamasi.db;
 
 import android.content.ContentValues;
 import android.content.Context;
+import android.database.Cursor;
 import android.database.sqlite.SQLiteDatabase;
 import android.database.sqlite.SQLiteOpenHelper;
+import android.util.Log;
+
+import com.example.kaloritakipuygulamasi.R;
+
+import java.io.BufferedReader;
+import java.io.InputStream;
+import java.io.InputStreamReader;
+import java.nio.charset.StandardCharsets;
 
 // SQLite veritabanını ve 3 tabloyu oluşturur
 public class VeriTabani extends SQLiteOpenHelper {
@@ -11,6 +20,12 @@ public class VeriTabani extends SQLiteOpenHelper {
     public static final String TABLO_OGUN = "ogun";
     public static final String TABLO_KALEM = "ogun_kalemi";
     public static final String TABLO_KULLANICI = "kullanici";
+    public static final String TABLO_PROFIL = "profil";
+    public static final String TABLO_SAGLIK = "saglik";
+    public static final String TABLO_ISIM = "besin_isim";
+    public static final String TABLO_ONERI = "oneri_hak";
+
+    private final Context baglam;
 
     private static VeriTabani ornek;
 
@@ -22,7 +37,8 @@ public class VeriTabani extends SQLiteOpenHelper {
     }
 
     private VeriTabani(Context context) {
-        super(context, "kalori_takip.db", null, 4);
+        super(context, "kalori_takip.db", null, 6);
+        baglam = context;
     }
 
     @Override
@@ -38,13 +54,16 @@ public class VeriTabani extends SQLiteOpenHelper {
                 + "ad TEXT NOT NULL UNIQUE, "
                 + "tur TEXT NOT NULL, "
                 + "porsiyon INTEGER NOT NULL, "
-                + "kalori100 INTEGER NOT NULL)");
+                + "kalori100 INTEGER NOT NULL, "
+                + "bolge TEXT, "
+                + "kategori TEXT)");
 
         db.execSQL("CREATE TABLE " + TABLO_OGUN + " ("
                 + "id INTEGER PRIMARY KEY AUTOINCREMENT, "
                 + "tarih TEXT NOT NULL, "
                 + "saat TEXT NOT NULL, "
-                + "foto_yolu TEXT)");
+                + "foto_yolu TEXT, "
+                + "kullanici_id INTEGER NOT NULL DEFAULT 0)");
 
         db.execSQL("CREATE TABLE " + TABLO_KALEM + " ("
                 + "id INTEGER PRIMARY KEY AUTOINCREMENT, "
@@ -57,7 +76,9 @@ public class VeriTabani extends SQLiteOpenHelper {
                 + "FOREIGN KEY (ogun_id) REFERENCES " + TABLO_OGUN + "(id) ON DELETE CASCADE)");
 
         kullaniciTablosunuOlustur(db);
-        baslangicBesinleri(db);
+        profilTablolariniOlustur(db);
+        oneriTablolariniOlustur(db);
+        besinleriYukle(db);
     }
 
     // Üyelik tablosu: şifre ve güvenlik cevabı düz yazı DEĞİL, tuzlu özet (hash) olarak saklanır
@@ -75,6 +96,23 @@ public class VeriTabani extends SQLiteOpenHelper {
                 + "cevap_ozet TEXT NOT NULL)");
     }
 
+    // Beden bilgileri ve sağlık bilgileri birbirinden ayrı iki tabloda tutulur
+    private void profilTablolariniOlustur(SQLiteDatabase db) {
+        db.execSQL("CREATE TABLE IF NOT EXISTS " + TABLO_PROFIL + " ("
+                + "kullanici_id INTEGER PRIMARY KEY, "
+                + "yas INTEGER NOT NULL, "
+                + "cinsiyet INTEGER NOT NULL, "
+                + "boy_cm INTEGER NOT NULL, "
+                + "kilo_kg REAL NOT NULL, "
+                + "aktivite INTEGER NOT NULL, "
+                + "FOREIGN KEY (kullanici_id) REFERENCES " + TABLO_KULLANICI + "(id) ON DELETE CASCADE)");
+        db.execSQL("CREATE TABLE IF NOT EXISTS " + TABLO_SAGLIK + " ("
+                + "kullanici_id INTEGER PRIMARY KEY, "
+                + "rahatsizliklar TEXT NOT NULL DEFAULT '', "
+                + "ilac TEXT NOT NULL DEFAULT '', "
+                + "FOREIGN KEY (kullanici_id) REFERENCES " + TABLO_KULLANICI + "(id) ON DELETE CASCADE)");
+    }
+
     @Override
     public void onUpgrade(SQLiteDatabase db, int eski, int yeni) {
         if (eski < 3) {
@@ -83,107 +121,99 @@ public class VeriTabani extends SQLiteOpenHelper {
             db.execSQL("DROP TABLE IF EXISTS " + TABLO_OGUN);
             db.execSQL("DROP TABLE IF EXISTS " + TABLO_BESIN);
             onCreate(db);
-        } else if (eski < 4) {
+            return;
+        }
+        if (eski < 4) {
             // 3 -> 4: eski öğünler ve besinler SİLİNMEZ, sadece kullanıcı tablosu eklenir
             kullaniciTablosunuOlustur(db);
         }
+        if (eski < 5) {
+            // 4 -> 5: öğünler kullanıcıya bağlanır; eski öğünler ilk kullanıcıya verilir (veri silinmez)
+            db.execSQL("ALTER TABLE " + TABLO_OGUN + " ADD COLUMN kullanici_id INTEGER NOT NULL DEFAULT 0");
+            db.execSQL("UPDATE " + TABLO_OGUN + " SET kullanici_id = "
+                    + "COALESCE((SELECT MIN(id) FROM " + TABLO_KULLANICI + "), 0)");
+            profilTablolariniOlustur(db);
+        }
+        if (eski < 6) {
+            // 5 -> 6: besinlere bölge/kategori eklenir, 700 besinlik liste yüklenir (eski veriler silinmez)
+            db.execSQL("ALTER TABLE " + TABLO_BESIN + " ADD COLUMN bolge TEXT");
+            db.execSQL("ALTER TABLE " + TABLO_BESIN + " ADD COLUMN kategori TEXT");
+            oneriTablolariniOlustur(db);
+            besinleriYukle(db);
+        }
     }
 
-    // Hazır besin tablosu: ad, tür, 1 porsiyon (g/ml), 100 g/ml başına kalori (yaklaşık değerler)
-    private void baslangicBesinleri(SQLiteDatabase db) {
-        String[][] besinler = {
-                {"elma", "Yiyecek", "150", "52"},
-                {"muz", "Yiyecek", "120", "89"},
-                {"portakal", "Yiyecek", "130", "47"},
-                {"üzüm", "Yiyecek", "100", "69"},
-                {"çilek", "Yiyecek", "100", "32"},
-                {"karpuz", "Yiyecek", "200", "30"},
-                {"ekmek", "Yiyecek", "25", "265"},
-                {"kepek ekmeği", "Yiyecek", "25", "247"},
-                {"simit", "Yiyecek", "120", "290"},
-                {"yumurta", "Yiyecek", "50", "155"},
-                {"beyaz peynir", "Yiyecek", "30", "264"},
-                {"kaşar", "Yiyecek", "30", "330"},
-                {"zeytin", "Yiyecek", "10", "145"},
-                {"bal", "Yiyecek", "15", "304"},
-                {"tereyağı", "Yiyecek", "10", "717"},
-                {"pilav", "Yiyecek", "150", "130"},
-                {"makarna", "Yiyecek", "150", "158"},
-                {"bulgur pilavı", "Yiyecek", "150", "83"},
-                {"tavuk", "Yiyecek", "100", "165"},
-                {"köfte", "Yiyecek", "100", "230"},
-                {"balık", "Yiyecek", "120", "140"},
-                {"patates", "Yiyecek", "150", "77"},
-                {"patates kızartması", "Yiyecek", "150", "312"},
-                {"domates", "Yiyecek", "100", "18"},
-                {"salatalık", "Yiyecek", "100", "15"},
-                {"mercimek çorbası", "Yiyecek", "250", "55"},
-                {"çikolata", "Yiyecek", "25", "535"},
-                {"lahmacun", "Yiyecek", "130", "230"},
-                {"pizza", "Yiyecek", "100", "270"},
-                {"hamburger", "Yiyecek", "200", "250"},
-                {"fındık", "Yiyecek", "30", "628"},
-                {"badem", "Yiyecek", "30", "579"},
-                {"ceviz", "Yiyecek", "30", "654"},
-                {"leblebi", "Yiyecek", "30", "364"},
-                {"kuru fasulye", "Yiyecek", "250", "120"},
-                {"nohut", "Yiyecek", "250", "140"},
-                {"iskender", "Yiyecek", "300", "190"},
-                {"döner", "Yiyecek", "150", "230"},
-                {"tavuk döner", "Yiyecek", "150", "190"},
-                {"adana kebap", "Yiyecek", "150", "250"},
-                {"pide", "Yiyecek", "200", "250"},
-                {"börek", "Yiyecek", "100", "290"},
-                {"mantı", "Yiyecek", "200", "200"},
-                {"menemen", "Yiyecek", "200", "110"},
-                {"omlet", "Yiyecek", "100", "154"},
-                {"sucuk", "Yiyecek", "30", "450"},
-                {"dolma", "Yiyecek", "150", "130"},
-                {"karnıyarık", "Yiyecek", "250", "130"},
-                {"tost", "Yiyecek", "120", "270"},
-                {"salata", "Yiyecek", "150", "30"},
-                {"yoğurt", "Yiyecek", "150", "61"},
-                {"cacık", "Yiyecek", "150", "50"},
-                {"tarhana çorbası", "Yiyecek", "250", "45"},
-                {"domates çorbası", "Yiyecek", "250", "40"},
-                {"ezogelin çorbası", "Yiyecek", "250", "60"},
-                {"sütlaç", "Yiyecek", "150", "130"},
-                {"baklava", "Yiyecek", "50", "430"},
-                {"kek", "Yiyecek", "60", "420"},
-                {"bisküvi", "Yiyecek", "30", "450"},
-                {"cips", "Yiyecek", "30", "536"},
-                {"dondurma", "Yiyecek", "100", "207"},
-                {"şeftali", "Yiyecek", "150", "39"},
-                {"armut", "Yiyecek", "150", "57"},
-                {"kavun", "Yiyecek", "200", "34"},
-                {"mandalina", "Yiyecek", "80", "53"},
-                {"kivi", "Yiyecek", "70", "61"},
-                {"kiraz", "Yiyecek", "100", "63"},
-                {"havuç", "Yiyecek", "80", "41"},
-                {"mısır", "Yiyecek", "150", "96"},
-                {"avokado", "Yiyecek", "100", "160"},
-                {"zeytinyağı", "Yiyecek", "10", "884"},
-                {"reçel", "Yiyecek", "20", "250"},
-                {"fıstık ezmesi", "Yiyecek", "15", "588"},
-                {"limonata", "Icecek", "200", "40"},
-                {"gazoz", "Icecek", "330", "40"},
-                {"şalgam", "Icecek", "200", "10"},
-                {"bira", "Icecek", "330", "43"},
-                {"süt", "Icecek", "200", "42"},
-                {"ayran", "Icecek", "200", "36"},
-                {"çay", "Icecek", "100", "1"},
-                {"kahve", "Icecek", "60", "2"},
-                {"kola", "Icecek", "330", "42"},
-                {"meyve suyu", "Icecek", "200", "45"},
-                {"su", "Icecek", "200", "0"}
-        };
-        for (String[] b : besinler) {
-            ContentValues cv = new ContentValues();
-            cv.put("ad", b[0]);
-            cv.put("tur", b[1]);
-            cv.put("porsiyon", Integer.parseInt(b[2]));
-            cv.put("kalori100", Integer.parseInt(b[3]));
-            db.insert(TABLO_BESIN, null, cv);
+    // Çok dilli besin adları ve günlük "başka bir şey öner" hakkı
+    private void oneriTablolariniOlustur(SQLiteDatabase db) {
+        db.execSQL("CREATE TABLE IF NOT EXISTS " + TABLO_ISIM + " ("
+                + "besin_id INTEGER NOT NULL, "
+                + "dil TEXT NOT NULL, "
+                + "ad TEXT NOT NULL, "
+                + "FOREIGN KEY (besin_id) REFERENCES " + TABLO_BESIN + "(id) ON DELETE CASCADE)");
+        db.execSQL("CREATE INDEX IF NOT EXISTS idx_isim_besin ON " + TABLO_ISIM + "(besin_id)");
+        db.execSQL("CREATE TABLE IF NOT EXISTS " + TABLO_ONERI + " ("
+                + "kullanici_id INTEGER NOT NULL, "
+                + "tarih TEXT NOT NULL, "
+                + "kullanilan INTEGER NOT NULL DEFAULT 0, "
+                + "PRIMARY KEY (kullanici_id, tarih))");
+    }
+
+    // res/raw/besinler.txt dosyasını okuyup besin tablosuna yükler.
+    // Satır: bolge|kategori|porsiyon|kcal100|tr|en|de|fr|es  (boş dil adı atlanır)
+    // Aynı adlı besin varsa silinmez, sadece bölge/kategori güncellenir.
+    private void besinleriYukle(SQLiteDatabase db) {
+        String[] diller = {"tr", "en", "de", "fr", "es"};
+        try (InputStream in = baglam.getResources().openRawResource(R.raw.besinler);
+             BufferedReader okuyucu = new BufferedReader(new InputStreamReader(in, StandardCharsets.UTF_8))) {
+            String satir;
+            while ((satir = okuyucu.readLine()) != null) {
+                if (satir.isEmpty() || satir.charAt(0) == '#') continue;
+                String[] p = satir.split("\\|", -1);
+                if (p.length < 9) continue;
+                String ad = null;
+                for (int i = 4; i < 9 && ad == null; i++) {
+                    if (!p[i].isEmpty()) ad = p[i];
+                }
+                if (ad == null) continue;
+
+                String kategori = p[1];
+                int besinId;
+                Cursor c = db.rawQuery("SELECT id FROM " + TABLO_BESIN + " WHERE ad=?", new String[]{ad});
+                if (c.moveToFirst()) {
+                    besinId = c.getInt(0);
+                    c.close();
+                    ContentValues g = new ContentValues();
+                    g.put("bolge", p[0]);
+                    g.put("kategori", kategori);
+                    db.update(TABLO_BESIN, g, "id=?", new String[]{String.valueOf(besinId)});
+                    db.delete(TABLO_ISIM, "besin_id=?", new String[]{String.valueOf(besinId)});
+                } else {
+                    c.close();
+                    ContentValues cv = new ContentValues();
+                    cv.put("ad", ad);
+                    cv.put("tur", kategori.equals("I") ? "Icecek" : "Yiyecek");
+                    cv.put("porsiyon", Integer.parseInt(p[2]));
+                    cv.put("kalori100", Integer.parseInt(p[3]));
+                    cv.put("bolge", p[0]);
+                    cv.put("kategori", kategori);
+                    besinId = (int) db.insert(TABLO_BESIN, null, cv);
+                    if (besinId < 0) continue;
+                }
+                for (int i = 0; i < 5; i++) {
+                    if (p[4 + i].isEmpty()) continue;
+                    ContentValues iv = new ContentValues();
+                    iv.put("besin_id", besinId);
+                    iv.put("dil", diller[i]);
+                    iv.put("ad", p[4 + i]);
+                    db.insert(TABLO_ISIM, null, iv);
+                }
+            }
+        } catch (Exception e) {
+            // liste okunamazsa uygulama yine de açılır; mevcut besinler kalır
+            Log.e("BESIN_YUKLE", "Besin listesi yuklenemedi", e);
         }
+        Cursor say = db.rawQuery("SELECT COUNT(*) FROM " + TABLO_BESIN + " WHERE kategori IS NOT NULL", null);
+        if (say.moveToFirst()) Log.i("BESIN_YUKLE", "kategorili besin sayisi: " + say.getInt(0));
+        say.close();
     }
 }

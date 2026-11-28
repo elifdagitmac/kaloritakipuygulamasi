@@ -3,6 +3,7 @@ package com.example.kaloritakipuygulamasi.hesap;
 import com.example.kaloritakipuygulamasi.model.Besin;
 import com.example.kaloritakipuygulamasi.model.OgunKalemi;
 
+import java.text.Normalizer;
 import java.util.List;
 import java.util.Locale;
 import java.util.regex.Matcher;
@@ -15,13 +16,22 @@ public class KaloriHesaplayici {
     private static final Pattern DESEN =
             Pattern.compile("^(\\d+(?:[.,]\\d+)?)\\s*(?:(g|gr|gram|ml)\\s+)?(.+)$");
     private static final String[] BIRIM_KELIMELERI = {
-            "dilim", "bardak", "tane", "adet", "porsiyon", "kase", "tabak", "kasik", "avuc", "paket"
+            "dilim", "bardak", "tane", "adet", "porsiyon", "kase", "tabak", "kasik", "avuc", "paket",
+            "slice", "cup", "piece", "serving", "portion", "bowl", "plate", "glass",
+            "stuck", "scheibe", "tasse", "glas", "teller", "schale",
+            "tranche", "tasse", "part", "assiette", "verre", "bol",
+            "rebanada", "taza", "pieza", "porcion", "plato", "vaso", "racion"
     };
 
     private final List<Besin> tablo;
+    private final String[] adlar;   // besin adlarının sadeleştirilmiş hali (bir kez hesaplanır)
 
     public KaloriHesaplayici(List<Besin> tablo) {
         this.tablo = tablo;
+        adlar = new String[tablo.size()];
+        for (int i = 0; i < adlar.length; i++) {
+            adlar[i] = normalize(tablo.get(i).getAd());
+        }
     }
 
     public HesapSonucu hesapla(String metin) {
@@ -78,11 +88,12 @@ public class KaloriHesaplayici {
         return ad;
     }
 
-    // Küçük harfe çevirir, Türkçe harfleri sadeleştirir: "Ekmeği" -> "ekmek"
+    // Küçük harfe çevirir, aksan ve özel harfleri sadeleştirir:
+    // "Ekmeği" -> "ekmek", "Brötchen" -> "brotchen", "crêpe" -> "crepe", "plátano" -> "platano"
     private static String normalize(String s) {
-        String t = s.toLowerCase(TR);
-        t = t.replace('ı', 'i').replace('ğ', 'g').replace('ü', 'u')
-                .replace('ş', 's').replace('ö', 'o').replace('ç', 'c');
+        String t = s.toLowerCase(TR).replace('ı', 'i');
+        t = Normalizer.normalize(t, Normalizer.Form.NFD).replaceAll("\\p{M}", "");
+        t = t.replace("ß", "ss").replace("œ", "oe").replace("æ", "ae");
         return t.replace("ekmegi", "ekmek");
     }
 
@@ -96,23 +107,23 @@ public class KaloriHesaplayici {
         return ad;
     }
 
-    // Önce tam eşleşme; sonra sadece küçük ek alan yazım ("elmalar", "pilavı")
+    // Önce tam eşleşme; sonra sadece küçük ek alan yazım ("elmalar", "pilavı", "apples")
     private Besin bul(String ad) {
-        for (Besin b : tablo) {
-            if (normalize(b.getAd()).equals(ad)) return b;
+        for (int i = 0; i < adlar.length; i++) {
+            if (adlar[i].equals(ad)) return tablo.get(i);
         }
-        Besin enIyi = null;
-        for (Besin b : tablo) {
-            String bn = normalize(b.getAd());
+        int enIyi = -1;
+        for (int i = 0; i < adlar.length; i++) {
+            String bn = adlar[i];
             if (bn.length() >= 3 && ad.startsWith(bn)) {
                 String kalan = ad.substring(bn.length());
                 if (kalan.length() <= 3 && !kalan.contains(" ")) {
-                    if (enIyi == null || bn.length() > normalize(enIyi.getAd()).length()) {
-                        enIyi = b;
+                    if (enIyi < 0 || bn.length() > adlar[enIyi].length()) {
+                        enIyi = i;
                     }
                 }
             }
         }
-        return enIyi;
+        return enIyi < 0 ? null : tablo.get(enIyi);
     }
 }

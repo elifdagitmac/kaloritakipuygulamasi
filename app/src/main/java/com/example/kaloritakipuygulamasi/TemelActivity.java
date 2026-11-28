@@ -10,7 +10,13 @@ import androidx.core.graphics.Insets;
 import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowInsetsCompat;
 
+import android.widget.TextView;
+
+import com.example.kaloritakipuygulamasi.uyelik.KaloriHedefi;
+import com.example.kaloritakipuygulamasi.uyelik.Kullanici;
 import com.example.kaloritakipuygulamasi.uyelik.Oturum;
+import com.example.kaloritakipuygulamasi.uyelik.Profil;
+import com.example.kaloritakipuygulamasi.uyelik.ProfilDeposu;
 
 import java.text.SimpleDateFormat;
 import java.util.Date;
@@ -19,6 +25,12 @@ import java.util.Locale;
 // İki ekranın ortak ana sınıfı (KALITIM): sekmeler, kenar boşlukları, bugünün tarihi
 public abstract class TemelActivity extends AppCompatActivity {
     public static final int GUNLUK_HEDEF = 2000; // kcal
+
+    // Günlük hedef: profil bilgilerinden hesaplanır; profil henüz yoksa varsayılan 2000
+    protected int gunlukHedef() {
+        Profil p = new ProfilDeposu(this).bul(Oturum.kullaniciId(this));
+        return p == null ? GUNLUK_HEDEF : KaloriHedefi.hesapla(p);
+    }
 
     // Ekranın üst/alt çubuklarının altında kalmasını engeller
     protected void kenarBosluklariniAyarla(int kokId) {
@@ -71,6 +83,19 @@ public abstract class TemelActivity extends AppCompatActivity {
                 .show();
     }
 
+    // Üst banttaki yuvarlak baş harf ve isim (ekranda varsa)
+    protected void kullaniciBasliginiAyarla(Kullanici k) {
+        if (k == null || k.getAd().isEmpty()) return;
+        TextView isim = findViewById(R.id.tvHosgeldin);
+        TextView avatar = findViewById(R.id.tvAvatar);
+        if (isim != null) isim.setText(k.getAd());
+        if (avatar != null) {
+            avatar.setOnClickListener(v -> startActivity(new Intent(this, ProfilActivity.class)));
+            avatar.setText(k.getAd().substring(0, 1).toUpperCase(
+                    getResources().getConfiguration().getLocales().get(0)));
+        }
+    }
+
     // Önceki ekranları kapatıp giriş ekranını açar
     protected void girisEkraninaGit() {
         Intent i = new Intent(this, GirisActivity.class);
@@ -81,5 +106,12 @@ public abstract class TemelActivity extends AppCompatActivity {
 
     protected String bugunTarihi() {
         return new SimpleDateFormat("yyyy-MM-dd", Locale.US).format(new Date());
+    }
+
+    // Koyu temada üst bant koyu olur (açık simgeler), açık temada bant açık yeşildir (koyu simgeler)
+    protected boolean geceMi() {
+        return (getResources().getConfiguration().uiMode
+                & android.content.res.Configuration.UI_MODE_NIGHT_MASK)
+                == android.content.res.Configuration.UI_MODE_NIGHT_YES;
     }
 }

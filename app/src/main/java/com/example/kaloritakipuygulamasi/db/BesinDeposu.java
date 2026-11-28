@@ -10,7 +10,9 @@ import com.example.kaloritakipuygulamasi.model.Icecek;
 import com.example.kaloritakipuygulamasi.model.Yiyecek;
 
 import java.util.ArrayList;
+import java.util.HashMap;
 import java.util.List;
+import java.util.Map;
 
 // Hazır besin tablosunu okur / yazar (Depo arayüzünü uygular)
 public class BesinDeposu implements Depo<Besin> {
@@ -54,6 +56,30 @@ public class BesinDeposu implements Depo<Besin> {
             }
         }
         c.close();
+        return liste;
+    }
+
+    // tumu() + her besinin başka dillerdeki adları (ayrı birer kayıt olarak).
+    // Hesaplayıcı böylece "Brötchen", "pomme", "manzana" gibi adları da tanır.
+    public List<Besin> tumuIsimlerle() {
+        List<Besin> liste = tumu();
+        Map<Integer, Besin> idye = new HashMap<>();
+        for (Besin b : liste) idye.put(b.getId(), b);
+        SQLiteDatabase db = vt.getReadableDatabase();
+        Cursor c = db.rawQuery("SELECT besin_id, ad FROM " + VeriTabani.TABLO_ISIM, null);
+        List<Besin> ekler = new ArrayList<>();
+        while (c.moveToNext()) {
+            Besin asil = idye.get(c.getInt(0));
+            String ad = c.getString(1);
+            if (asil == null || ad.equalsIgnoreCase(asil.getAd())) continue;
+            if (asil.getTur().equals("Icecek")) {
+                ekler.add(new Icecek(asil.getId(), ad, asil.getPorsiyon(), asil.getKalori100()));
+            } else {
+                ekler.add(new Yiyecek(asil.getId(), ad, asil.getPorsiyon(), asil.getKalori100()));
+            }
+        }
+        c.close();
+        liste.addAll(ekler);
         return liste;
     }
 }

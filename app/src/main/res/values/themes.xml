@@ -1,8 +1,29 @@
-<resources xmlns:tools="http://schemas.android.com/tools">
-    <!-- Base application theme. -->
+<resources>
+    <!-- Yeşil-turkuaz, yumuşak ve göz yormayan tema (açık ve koyu renkler colors.xml içinde) -->
     <style name="Base.Theme.Kaloritakipuygulamasi" parent="Theme.Material3.DayNight.NoActionBar">
-        <!-- Customize your light theme here. -->
-        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+        <item name="colorPrimary">@color/ka_ana</item>
+        <item name="colorOnPrimary">@color/ka_ana_ustu</item>
+        <item name="colorPrimaryContainer">@color/ka_ana_acik</item>
+        <item name="colorOnPrimaryContainer">@color/ka_ana_acik_ustu</item>
+        <item name="colorSecondaryContainer">@color/ka_ana_acik</item>
+        <item name="colorOnSecondaryContainer">@color/ka_ana_acik_ustu</item>
+        <item name="colorSurface">@color/ka_yuzey</item>
+        <item name="colorOnSurface">@color/ka_yazi</item>
+        <item name="colorSurfaceVariant">@color/ka_yuzey_alt</item>
+        <item name="colorOnSurfaceVariant">@color/ka_yazi_soluk</item>
+        <item name="colorOutline">@color/ka_cizgi</item>
+        <item name="colorError">@color/ka_hata</item>
+        <item name="android:colorBackground">@color/ka_arka</item>
+        <item name="colorOnBackground">@color/ka_yazi</item>
+        <item name="android:textColorPrimary">@color/ka_yazi</item>
+        <item name="android:textColorSecondary">@color/ka_yazi_soluk</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="buttonStyle">@style/Widget.App.Button</item>
+        <item name="materialButtonStyle">@style/Widget.App.Button</item>
+        <item name="materialButtonOutlinedStyle">@style/Widget.App.Button.Outlined</item>
+        <item name="textInputOutlinedStyle">@style/Widget.App.TextInput</item>
     </style>
 
     <style name="Theme.Kaloritakipuygulamasi" parent="Base.Theme.Kaloritakipuygulamasi" />

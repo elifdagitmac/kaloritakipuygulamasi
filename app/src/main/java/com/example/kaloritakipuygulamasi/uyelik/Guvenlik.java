@@ -25,13 +25,30 @@ public final class Guvenlik {
 
     public static String ozet(String metin, String tuz) {
         try {
-            KeySpec spec = new PBEKeySpec(metin.toCharArray(),
+            KeySpec spec = new PBEKeySpec(asciiyeCevir(metin).toCharArray(),
                     Base64.decode(tuz, Base64.NO_WRAP), TEKRAR, BIT);
             SecretKeyFactory f = SecretKeyFactory.getInstance("PBKDF2WithHmacSHA1");
             return Base64.encodeToString(f.generateSecret(spec).getEncoded(), Base64.NO_WRAP);
         } catch (Exception e) {
             throw new IllegalStateException("Özet üretilemedi", e);
         }
+    }
+
+    // Android'in PBKDF2 uygulaması harflerin sadece alt baytını kullanır; bu yüzden "ç" ile "c",
+    // "ş" ile "s" gibi harfler karışabilir. Türkçe/Almanca/Fransızca/İspanyolca karakterler (ve
+    // her dil) için metni önce UTF-8 baytlarının onaltılık yazısına çeviririz.
+    // Sadece ASCII olan metinler değişmez (eski kayıtlar çalışmaya devam eder).
+    static String asciiyeCevir(String metin) {
+        boolean sadeceAscii = true;
+        for (int i = 0; i < metin.length(); i++) {
+            if (metin.charAt(i) > 127) { sadeceAscii = false; break; }
+        }
+        if (sadeceAscii) return metin;
+        StringBuilder sb = new StringBuilder("u8:");
+        for (byte b : metin.getBytes(java.nio.charset.StandardCharsets.UTF_8)) {
+            sb.append(String.format(java.util.Locale.ROOT, "%02x", b));
+        }
+        return sb.toString();
     }
 
     // İki özeti sabit sürede karşılaştırır
@@ -43,6 +60,7 @@ public final class Guvenlik {
 
     // Güvenlik cevabı: büyük/küçük harf ve boşluk farkı önemsenmez
     public static String cevabiDuzenle(String cevap) {
-        return cevap.trim().toLowerCase(java.util.Locale.ROOT);
+        String c = java.text.Normalizer.normalize(cevap.trim(), java.text.Normalizer.Form.NFC);
+        return c.toLowerCase(java.util.Locale.ROOT);
     }
 }

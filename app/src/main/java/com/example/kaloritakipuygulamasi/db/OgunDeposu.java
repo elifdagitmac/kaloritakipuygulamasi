@@ -7,6 +7,7 @@ import android.database.sqlite.SQLiteDatabase;
 
 import com.example.kaloritakipuygulamasi.model.Ogun;
 import com.example.kaloritakipuygulamasi.model.OgunKalemi;
+import com.example.kaloritakipuygulamasi.uyelik.Oturum;
 
 import java.io.File;
 import java.util.ArrayList;
@@ -15,9 +16,16 @@ import java.util.List;
 // Öğünleri ve satırlarını kaydeder, okur, siler (Depo arayüzünü uygular)
 public class OgunDeposu implements Depo<Ogun> {
     private final VeriTabani vt;
+    private final Context context;
 
     public OgunDeposu(Context context) {
+        this.context = context.getApplicationContext();
         vt = VeriTabani.al(context);
+    }
+
+    // Her kullanıcı sadece kendi öğünlerini görür
+    private String kullaniciId() {
+        return String.valueOf(Oturum.kullaniciId(context));
     }
 
     // Öğünü ve tüm satırlarını tek işlemde (transaction) kaydeder
@@ -30,6 +38,7 @@ public class OgunDeposu implements Depo<Ogun> {
             cv.put("tarih", o.getTarih());
             cv.put("saat", o.getSaat());
             cv.put("foto_yolu", o.getFotoYolu());
+            cv.put("kullanici_id", Oturum.kullaniciId(context));
             long ogunId = db.insert(VeriTabani.TABLO_OGUN, null, cv);
 
             for (OgunKalemi k : o.getKalemler()) {
@@ -53,13 +62,14 @@ public class OgunDeposu implements Depo<Ogun> {
     @Override
     public int sil(int id) {
         SQLiteDatabase db = vt.getWritableDatabase();
-        Cursor c = db.query(VeriTabani.TABLO_OGUN, new String[]{"foto_yolu"}, "id=?",
-                new String[]{String.valueOf(id)}, null, null, null);
+        Cursor c = db.query(VeriTabani.TABLO_OGUN, new String[]{"foto_yolu"}, "id=? AND kullanici_id=?",
+                new String[]{String.valueOf(id), kullaniciId()}, null, null, null);
         if (c.moveToFirst() && !c.isNull(0)) {
             new File(c.getString(0)).delete();
         }
         c.close();
-        return db.delete(VeriTabani.TABLO_OGUN, "id=?", new String[]{String.valueOf(id)});
+        return db.delete(VeriTabani.TABLO_OGUN, "id=? AND kullanici_id=?",
+                new String[]{String.valueOf(id), kullaniciId()});
     }
 
     @Override
@@ -73,6 +83,13 @@ public class OgunDeposu implements Depo<Ogun> {
     }
 
     private List<Ogun> liste(String where, String[] args) {
+        // Her sorguya "bu kullanıcının öğünleri" şartı eklenir
+        String tamWhere = (where == null ? "" : "(" + where + ") AND ") + "kullanici_id=?";
+        String[] tamArgs = new String[(args == null ? 0 : args.length) + 1];
+        if (args != null) System.arraycopy(args, 0, tamArgs, 0, args.length);
+        tamArgs[tamArgs.length - 1] = kullaniciId();
+        where = tamWhere;
+        args = tamArgs;
         List<Ogun> sonuc = new ArrayList<>();
         SQLiteDatabase db = vt.getReadableDatabase();
         Cursor c = db.query(VeriTabani.TABLO_OGUN, null, where, args, null, null,

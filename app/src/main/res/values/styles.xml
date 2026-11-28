@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Widget.App.Button" parent="Widget.Material3.Button">
+        <item name="android:minHeight">52dp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:letterSpacing">0</item>
+    </style>
+
+    <style name="Widget.App.Button.Outlined" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="android:minHeight">52dp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="strokeColor">@color/ka_cizgi</item>
+    </style>
+
+    <!-- Üstteki Bugün / Haftalık sekmeleri: aktif sekme (düğme kapalı) dolu renkli görünür -->
+    <style name="Widget.App.Tab" parent="Widget.Material3.Button">
+        <item name="android:minHeight">44dp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="android:textColor">@color/ka_sekme_yazi</item>
+        <item name="backgroundTint">@color/ka_sekme_arka</item>
+        <item name="rippleColor">@color/ka_ana_acik</item>
+    </style>
+
+    <style name="Widget.App.TextInput" parent="Widget.Material3.TextInputLayout.OutlinedBox">
+        <item name="boxCornerRadiusTopStart">16dp</item>
+        <item name="boxCornerRadiusTopEnd">16dp</item>
+        <item name="boxCornerRadiusBottomStart">16dp</item>
+        <item name="boxCornerRadiusBottomEnd">16dp</item>
+    </style>
+
+    <!-- Yeşil üst bantta duran sekmeler -->
+    <style name="Widget.App.TabBand" parent="Widget.App.Tab">
+        <item name="android:textColor">@color/ka_bant_sekme_yazi</item>
+        <item name="backgroundTint">@color/ka_bant_sekme_arka</item>
+    </style>
+
+    <!-- Yeşil bantta duran küçük yarı saydam düğmeler (Dil, Çıkış) -->
+    <style name="Widget.App.BandChip" parent="Widget.Material3.Button">
+        <item name="android:minHeight">0dp</item>
+        <item name="android:minWidth">0dp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:paddingTop">8dp</item>
+        <item name="android:paddingBottom">8dp</item>
+        <item name="android:paddingStart">14dp</item>
+        <item name="android:paddingEnd">14dp</item>
+        <item name="android:textSize">13sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textColor">@color/ka_bant_yazi</item>
+        <item name="backgroundTint">@color/ka_bant_yarim</item>
+        <item name="elevation">0dp</item>
+    </style>
+
+    <style name="ShapeOverlay.App.Foto" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">16dp</item>
+    </style>
+</resources>

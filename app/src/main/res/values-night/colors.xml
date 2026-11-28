@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ka_arka">#FF0F1A11</color>
+    <color name="ka_yuzey">#FF172319</color>
+    <color name="ka_yuzey_alt">#FF223226</color>
+    <color name="ka_ana">#FF8FD98A</color>
+    <color name="ka_ana_ustu">#FF0C2E12</color>
+    <color name="ka_ana_koyu">#FF9BE08F</color>
+    <color name="ka_ana_acik">#FF234A29</color>
+    <color name="ka_ana_acik_ustu">#FFD6F2D2</color>
+    <color name="ka_yazi">#FFE4F0E2</color>
+    <color name="ka_yazi_soluk">#FF9FB5A2</color>
+    <color name="ka_cizgi">#FF2F4333</color>
+    <color name="ka_hata">#FFF2B8B5</color>
+    <color name="ka_bant">#FF2B5A31</color>
+    <color name="ka_bant_yazi">#FFE2F6DE</color>
+    <color name="ka_bant_yarim">#33FFFFFF</color>
+    <color name="ka_uyari">#FFFFB547</color>
+    <color name="ka_tehlike">#FFFF6B6B</color>
+</resources>
