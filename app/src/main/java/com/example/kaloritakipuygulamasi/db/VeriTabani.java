@@ -10,6 +10,7 @@ public class VeriTabani extends SQLiteOpenHelper {
     public static final String TABLO_BESIN = "besin_tablo";
     public static final String TABLO_OGUN = "ogun";
     public static final String TABLO_KALEM = "ogun_kalemi";
+    public static final String TABLO_KULLANICI = "kullanici";
 
     private static VeriTabani ornek;
 
@@ -21,7 +22,7 @@ public class VeriTabani extends SQLiteOpenHelper {
     }
 
     private VeriTabani(Context context) {
-        super(context, "kalori_takip.db", null, 3);
+        super(context, "kalori_takip.db", null, 4);
     }
 
     @Override
@@ -55,15 +56,37 @@ public class VeriTabani extends SQLiteOpenHelper {
                 + "kalori INTEGER NOT NULL, "
                 + "FOREIGN KEY (ogun_id) REFERENCES " + TABLO_OGUN + "(id) ON DELETE CASCADE)");
 
+        kullaniciTablosunuOlustur(db);
         baslangicBesinleri(db);
+    }
+
+    // Üyelik tablosu: şifre ve güvenlik cevabı düz yazı DEĞİL, tuzlu özet (hash) olarak saklanır
+    private void kullaniciTablosunuOlustur(SQLiteDatabase db) {
+        db.execSQL("CREATE TABLE IF NOT EXISTS " + TABLO_KULLANICI + " ("
+                + "id INTEGER PRIMARY KEY AUTOINCREMENT, "
+                + "ad TEXT NOT NULL, "
+                + "eposta TEXT NOT NULL UNIQUE, "
+                + "ulke_kodu TEXT NOT NULL, "
+                + "telefon TEXT NOT NULL, "
+                + "sifre_tuz TEXT NOT NULL, "
+                + "sifre_ozet TEXT NOT NULL, "
+                + "soru_no INTEGER NOT NULL, "
+                + "cevap_tuz TEXT NOT NULL, "
+                + "cevap_ozet TEXT NOT NULL)");
     }
 
     @Override
     public void onUpgrade(SQLiteDatabase db, int eski, int yeni) {
-        db.execSQL("DROP TABLE IF EXISTS " + TABLO_KALEM);
-        db.execSQL("DROP TABLE IF EXISTS " + TABLO_OGUN);
-        db.execSQL("DROP TABLE IF EXISTS " + TABLO_BESIN);
-        onCreate(db);
+        if (eski < 3) {
+            // Çok eski sürüm: tabloları baştan kur
+            db.execSQL("DROP TABLE IF EXISTS " + TABLO_KALEM);
+            db.execSQL("DROP TABLE IF EXISTS " + TABLO_OGUN);
+            db.execSQL("DROP TABLE IF EXISTS " + TABLO_BESIN);
+            onCreate(db);
+        } else if (eski < 4) {
+            // 3 -> 4: eski öğünler ve besinler SİLİNMEZ, sadece kullanıcı tablosu eklenir
+            kullaniciTablosunuOlustur(db);
+        }
     }
 
     // Hazır besin tablosu: ad, tür, 1 porsiyon (g/ml), 100 g/ml başına kalori (yaklaşık değerler)

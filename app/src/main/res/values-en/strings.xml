@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Calorie Tracker</string>
+    <string name="dil">Language</string>
+    <string name="cikis">Log out</string>
+    <string name="tab_bugun">Today</string>
+    <string name="tab_haftalik">Weekly</string>
+    <string name="giris_baslik">Log in</string>
+    <string name="kayit_baslik">Sign up</string>
+    <string name="sifre_unuttum_baslik">Forgot password</string>
+    <string name="hint_eposta">E-mail</string>
+    <string name="hint_sifre">Password</string>
+    <string name="hint_sifre_tekrar">Password (again)</string>
+    <string name="hint_ad">Full name</string>
+    <string name="hint_telefon">Phone number</string>
+    <string name="hint_cevap">Answer to the security question</string>
+    <string name="hint_yeni_sifre">New password</string>
+    <string name="btn_giris">Log in</string>
+    <string name="btn_kayit">Sign up</string>
+    <string name="btn_sifremi_unuttum">Forgot password</string>
+    <string name="btn_devam">Continue</string>
+    <string name="btn_sifre_degistir">Change password</string>
+    <string name="btn_geri">Back to log in</string>
+    <string name="etiket_ulke">Country code</string>
+    <string name="etiket_guvenlik_sorusu">Security question (needed if you forget your password)</string>
+    <string name="bilgi_sifre_unuttum">Enter the e-mail and phone number you used when signing up.</string>
+    <string name="hata_eposta">Enter a valid e-mail address</string>
+    <string name="hata_telefon">Enter a valid phone number</string>
+    <string name="hata_sifre_kisa">Password must be at least 6 characters</string>
+    <string name="hata_sifre_bos">Enter your password</string>
+    <string name="hata_sifre_eslesmiyor">Passwords do not match</string>
+    <string name="hata_ad">Enter your name</string>
+    <string name="hata_cevap">Enter the security answer</string>
+    <string name="hata_eposta_kayitli">This e-mail is already registered</string>
+    <string name="hata_giris">Wrong e-mail or password</string>
+    <string name="hata_bilgiler_uyusmuyor">The details do not match our records</string>
+    <string name="hata_cevap_yanlis">Wrong security answer</string>
+    <string name="mesaj_kayit_ok">Registration complete</string>
+    <string name="mesaj_sifre_ok">Password changed, you can log in now</string>
+    <string name="hos_geldin_format">Welcome, %1$s</string>
+    <string name="dil_sec_baslik">Choose a language</string>
+    <string name="vazgec">Cancel</string>
+    <string name="sil">Delete</string>
+    <string name="ekle">Add</string>
+    <string name="atla">Skip</string>
+    <string name="kamera_yok">No camera app found</string>
+    <string name="yediklerinizi_yazin">Write what you ate</string>
+    <string name="ogun_silinsin">Delete this meal?</string>
+    <string name="besin_adi_anlasilmadi">Could not understand the food name: %1$s</string>
+    <string name="porsiyon_hint">How many grams is 1 portion?</string>
+    <string name="kalori_hint">How many kcal per 100 g?</string>
+    <string name="tabloda_yok_format">“%1$s” is not in the table</string>
+    <string name="tabloda_yok_mesaj">You can add it by entering its details.</string>
+    <string name="gecerli_sayilar">Enter valid numbers</string>
+    <string name="kaydedilecek_yok">No food to save</string>
+    <string name="kaydedildi_format">Saved: %1$d kcal</string>
+    <string name="atlandi_format">Skipped: %1$s</string>
+    <string name="toplam_format">Today: %1$d / %2$d kcal</string>
+    <string name="toplam_baslangic">Today: 0 / 2000 kcal</string>
+    <string name="foto_cek">Take photo</string>
+    <string name="hint_liste">Write what you ate (food names in Turkish): 2 elma, 1 dilim ekmek, 200 g pilav</string>
+    <string name="hesapla_kaydet">Calculate and save</string>
+    <string name="silmek_icin">Long-press a meal to delete it</string>
+    <string name="bugun_bos">No entries today yet</string>
+    <string name="kayit_yok">No entries</string>
+    <string name="haftalik_ozet_format">Last 7 days total: %1$d kcal\nDaily average: %2$d kcal</string>
+    <string name="haftalik_baslangic">Last 7 days total: 0 kcal</string>
+    <string-array name="guvenlik_sorulari">
+        <item>What was the name of your first pet?</item>
+        <item>What is your primary school teacher\'s surname?</item>
+        <item>In which city were you born?</item>
+        <item>What is your favourite food?</item>
+        <item>What is the name of your closest childhood friend?</item>
+    </string-array>
+</resources>

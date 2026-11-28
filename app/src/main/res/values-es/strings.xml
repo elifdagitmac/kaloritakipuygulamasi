@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Control de calorías</string>
+    <string name="dil">Idioma</string>
+    <string name="cikis">Cerrar sesión</string>
+    <string name="tab_bugun">Hoy</string>
+    <string name="tab_haftalik">Semana</string>
+    <string name="giris_baslik">Iniciar sesión</string>
+    <string name="kayit_baslik">Registrarse</string>
+    <string name="sifre_unuttum_baslik">Olvidé mi contraseña</string>
+    <string name="hint_eposta">Correo electrónico</string>
+    <string name="hint_sifre">Contraseña</string>
+    <string name="hint_sifre_tekrar">Contraseña (repetir)</string>
+    <string name="hint_ad">Nombre completo</string>
+    <string name="hint_telefon">Número de teléfono</string>
+    <string name="hint_cevap">Respuesta a la pregunta de seguridad</string>
+    <string name="hint_yeni_sifre">Contraseña nueva</string>
+    <string name="btn_giris">Iniciar sesión</string>
+    <string name="btn_kayit">Registrarse</string>
+    <string name="btn_sifremi_unuttum">Olvidé mi contraseña</string>
+    <string name="btn_devam">Continuar</string>
+    <string name="btn_sifre_degistir">Cambiar contraseña</string>
+    <string name="btn_geri">Volver al inicio de sesión</string>
+    <string name="etiket_ulke">Prefijo del país</string>
+    <string name="etiket_guvenlik_sorusu">Pregunta de seguridad (la necesitará si olvida su contraseña)</string>
+    <string name="bilgi_sifre_unuttum">Escriba el correo y el teléfono que usó al registrarse.</string>
+    <string name="hata_eposta">Escriba un correo electrónico válido</string>
+    <string name="hata_telefon">Escriba un número de teléfono válido</string>
+    <string name="hata_sifre_kisa">La contraseña debe tener al menos 6 caracteres</string>
+    <string name="hata_sifre_bos">Escriba su contraseña</string>
+    <string name="hata_sifre_eslesmiyor">Las contraseñas no coinciden</string>
+    <string name="hata_ad">Escriba su nombre</string>
+    <string name="hata_cevap">Escriba la respuesta de seguridad</string>
+    <string name="hata_eposta_kayitli">Este correo ya está registrado</string>
+    <string name="hata_giris">Correo o contraseña incorrectos</string>
+    <string name="hata_bilgiler_uyusmuyor">Los datos no coinciden con los registrados</string>
+    <string name="hata_cevap_yanlis">Respuesta de seguridad incorrecta</string>
+    <string name="mesaj_kayit_ok">Registro completado</string>
+    <string name="mesaj_sifre_ok">Contraseña cambiada, ya puede iniciar sesión</string>
+    <string name="hos_geldin_format">Bienvenido/a, %1$s</string>
+    <string name="dil_sec_baslik">Elegir idioma</string>
+    <string name="vazgec">Cancelar</string>
+    <string name="sil">Eliminar</string>
+    <string name="ekle">Añadir</string>
+    <string name="atla">Omitir</string>
+    <string name="kamera_yok">No se encontró ninguna aplicación de cámara</string>
+    <string name="yediklerinizi_yazin">Escriba lo que ha comido</string>
+    <string name="ogun_silinsin">¿Eliminar esta comida?</string>
+    <string name="besin_adi_anlasilmadi">No se entendió el nombre del alimento: %1$s</string>
+    <string name="porsiyon_hint">¿Cuántos gramos es 1 porción?</string>
+    <string name="kalori_hint">¿Cuántas kcal por 100 g?</string>
+    <string name="tabloda_yok_format">«%1$s» no está en la tabla</string>
+    <string name="tabloda_yok_mesaj">Puede añadirlo escribiendo sus datos.</string>
+    <string name="gecerli_sayilar">Escriba números válidos</string>
+    <string name="kaydedilecek_yok">No hay alimentos que guardar</string>
+    <string name="kaydedildi_format">Guardado: %1$d kcal</string>
+    <string name="atlandi_format">Omitido: %1$s</string>
+    <string name="toplam_format">Hoy: %1$d / %2$d kcal</string>
+    <string name="toplam_baslangic">Hoy: 0 / 2000 kcal</string>
+    <string name="foto_cek">Hacer foto</string>
+    <string name="hint_liste">Escriba lo que ha comido (nombres en turco): 2 elma, 1 dilim ekmek, 200 g pilav</string>
+    <string name="hesapla_kaydet">Calcular y guardar</string>
+    <string name="silmek_icin">Mantenga pulsada una comida para eliminarla</string>
+    <string name="bugun_bos">Aún no hay registros hoy</string>
+    <string name="kayit_yok">Sin registros</string>
+    <string name="haftalik_ozet_format">Total de los últimos 7 días: %1$d kcal\nPromedio diario: %2$d kcal</string>
+    <string name="haftalik_baslangic">Total de los últimos 7 días: 0 kcal</string>
+    <string-array name="guvenlik_sorulari">
+        <item>¿Cómo se llamaba su primera mascota?</item>
+        <item>¿Cuál es el apellido de su maestro de primaria?</item>
+        <item>¿En qué ciudad nació?</item>
+        <item>¿Cuál es su comida favorita?</item>
+        <item>¿Cómo se llama su mejor amigo de la infancia?</item>
+    </string-array>
+</resources>

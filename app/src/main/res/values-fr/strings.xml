@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Suivi des calories</string>
+    <string name="dil">Langue</string>
+    <string name="cikis">Déconnexion</string>
+    <string name="tab_bugun">Aujourd’hui</string>
+    <string name="tab_haftalik">Semaine</string>
+    <string name="giris_baslik">Connexion</string>
+    <string name="kayit_baslik">Inscription</string>
+    <string name="sifre_unuttum_baslik">Mot de passe oublié</string>
+    <string name="hint_eposta">E-mail</string>
+    <string name="hint_sifre">Mot de passe</string>
+    <string name="hint_sifre_tekrar">Mot de passe (confirmation)</string>
+    <string name="hint_ad">Nom complet</string>
+    <string name="hint_telefon">Numéro de téléphone</string>
+    <string name="hint_cevap">Réponse à la question de sécurité</string>
+    <string name="hint_yeni_sifre">Nouveau mot de passe</string>
+    <string name="btn_giris">Se connecter</string>
+    <string name="btn_kayit">S’inscrire</string>
+    <string name="btn_sifremi_unuttum">Mot de passe oublié</string>
+    <string name="btn_devam">Continuer</string>
+    <string name="btn_sifre_degistir">Changer le mot de passe</string>
+    <string name="btn_geri">Retour à la connexion</string>
+    <string name="etiket_ulke">Indicatif du pays</string>
+    <string name="etiket_guvenlik_sorusu">Question de sécurité (utile si vous oubliez votre mot de passe)</string>
+    <string name="bilgi_sifre_unuttum">Saisissez l’e-mail et le numéro de téléphone utilisés lors de l’inscription.</string>
+    <string name="hata_eposta">Saisissez une adresse e-mail valide</string>
+    <string name="hata_telefon">Saisissez un numéro de téléphone valide</string>
+    <string name="hata_sifre_kisa">Le mot de passe doit contenir au moins 6 caractères</string>
+    <string name="hata_sifre_bos">Saisissez votre mot de passe</string>
+    <string name="hata_sifre_eslesmiyor">Les mots de passe sont différents</string>
+    <string name="hata_ad">Saisissez votre nom</string>
+    <string name="hata_cevap">Saisissez la réponse de sécurité</string>
+    <string name="hata_eposta_kayitli">Cette adresse e-mail est déjà inscrite</string>
+    <string name="hata_giris">E-mail ou mot de passe incorrect</string>
+    <string name="hata_bilgiler_uyusmuyor">Les informations ne correspondent pas à celles enregistrées</string>
+    <string name="hata_cevap_yanlis">Réponse de sécurité incorrecte</string>
+    <string name="mesaj_kayit_ok">Inscription terminée</string>
+    <string name="mesaj_sifre_ok">Mot de passe modifié, vous pouvez vous connecter</string>
+    <string name="hos_geldin_format">Bienvenue, %1$s</string>
+    <string name="dil_sec_baslik">Choisir la langue</string>
+    <string name="vazgec">Annuler</string>
+    <string name="sil">Supprimer</string>
+    <string name="ekle">Ajouter</string>
+    <string name="atla">Ignorer</string>
+    <string name="kamera_yok">Aucune application photo trouvée</string>
+    <string name="yediklerinizi_yazin">Écrivez ce que vous avez mangé</string>
+    <string name="ogun_silinsin">Supprimer ce repas ?</string>
+    <string name="besin_adi_anlasilmadi">Nom de l’aliment non compris : %1$s</string>
+    <string name="porsiyon_hint">1 portion = combien de grammes ?</string>
+    <string name="kalori_hint">Combien de kcal pour 100 g ?</string>
+    <string name="tabloda_yok_format">« %1$s » n’est pas dans le tableau</string>
+    <string name="tabloda_yok_mesaj">Vous pouvez l’ajouter en saisissant ses informations.</string>
+    <string name="gecerli_sayilar">Saisissez des nombres valides</string>
+    <string name="kaydedilecek_yok">Aucun aliment à enregistrer</string>
+    <string name="kaydedildi_format">Enregistré : %1$d kcal</string>
+    <string name="atlandi_format">Ignoré : %1$s</string>
+    <string name="toplam_format">Aujourd’hui : %1$d / %2$d kcal</string>
+    <string name="toplam_baslangic">Aujourd’hui : 0 / 2000 kcal</string>
+    <string name="foto_cek">Prendre une photo</string>
+    <string name="hint_liste">Écrivez ce que vous avez mangé (noms en turc) : 2 elma, 1 dilim ekmek, 200 g pilav</string>
+    <string name="hesapla_kaydet">Calculer et enregistrer</string>
+    <string name="silmek_icin">Appuyez longuement sur un repas pour le supprimer</string>
+    <string name="bugun_bos">Aucune entrée aujourd’hui</string>
+    <string name="kayit_yok">Aucune entrée</string>
+    <string name="haftalik_ozet_format">Total des 7 derniers jours : %1$d kcal\nMoyenne par jour : %2$d kcal</string>
+    <string name="haftalik_baslangic">Total des 7 derniers jours : 0 kcal</string>
+    <string-array name="guvenlik_sorulari">
+        <item>Quel était le nom de votre premier animal de compagnie ?</item>
+        <item>Quel est le nom de famille de votre instituteur ?</item>
+        <item>Dans quelle ville êtes-vous né(e) ?</item>
+        <item>Quel est votre plat préféré ?</item>
+        <item>Quel est le prénom de votre meilleur ami d’enfance ?</item>
+    </string-array>
+</resources>

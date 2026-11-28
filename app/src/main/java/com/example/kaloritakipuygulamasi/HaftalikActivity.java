@@ -26,6 +26,7 @@ public class HaftalikActivity extends TemelActivity {
         setContentView(R.layout.activity_haftalik);
         kenarBosluklariniAyarla(R.id.kok);
         sekmeleriAyarla(false);
+        ustButonlariAyarla();
 
         tvOzet = findViewById(R.id.tvHaftalikOzet);
         lvHafta = findViewById(R.id.lvHafta);
@@ -39,7 +40,8 @@ public class HaftalikActivity extends TemelActivity {
 
     private void yukle() {
         SimpleDateFormat anahtar = new SimpleDateFormat("yyyy-MM-dd", Locale.US);
-        SimpleDateFormat gorunen = new SimpleDateFormat("EEEE, d MMMM", new Locale("tr", "TR"));
+        SimpleDateFormat gorunen = new SimpleDateFormat("EEEE, d MMMM",
+                getResources().getConfiguration().getLocales().get(0));
 
         // 6 gün önce ile bugün arası (7 gün)
         Calendar baslangic = Calendar.getInstance();
@@ -65,7 +67,7 @@ public class HaftalikActivity extends TemelActivity {
                 }
             }
             if (detay.length() == 0) {
-                detay.append("\nKayıt yok");
+                detay.append("\n").append(getString(R.string.kayit_yok));
             }
 
             satirlar.add(gorunen.format(gun.getTime()) + "  —  " + gunToplam
@@ -74,8 +76,7 @@ public class HaftalikActivity extends TemelActivity {
             gun.add(Calendar.DAY_OF_YEAR, -1);
         }
 
-        tvOzet.setText("Son 7 gün toplamı: " + haftaToplam + " kcal\n"
-                + "Günlük ortalama: " + (haftaToplam / 7) + " kcal");
+        tvOzet.setText(getString(R.string.haftalik_ozet_format, haftaToplam, haftaToplam / 7));
         lvHafta.setAdapter(new ArrayAdapter<>(this,
                 android.R.layout.simple_list_item_1, satirlar));
     }
