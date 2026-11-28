@@ -4,10 +4,13 @@ import android.content.Intent;
 import android.view.View;
 import android.widget.Button;
 
+import androidx.appcompat.app.AlertDialog;
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.core.graphics.Insets;
 import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowInsetsCompat;
+
+import com.example.kaloritakipuygulamasi.uyelik.Oturum;
 
 import java.text.SimpleDateFormat;
 import java.util.Date;
@@ -43,6 +46,37 @@ public abstract class TemelActivity extends AppCompatActivity {
         });
         btnHaftalik.setOnClickListener(v ->
                 startActivity(new Intent(this, HaftalikActivity.class)));
+    }
+
+    // Üstteki "Dil" ve "Çıkış" düğmeleri (ekranda varsa)
+    protected void ustButonlariAyarla() {
+        View dil = findViewById(R.id.btnDil);
+        if (dil != null) {
+            dil.setOnClickListener(v -> dilSecDialogunuAc());
+        }
+        View cikis = findViewById(R.id.btnCikis);
+        if (cikis != null) {
+            cikis.setOnClickListener(v -> {
+                Oturum.cikisYap(this);
+                girisEkraninaGit();
+            });
+        }
+    }
+
+    // Dil listesini gösterir; seçilince uygulamanın dili değişir
+    protected void dilSecDialogunuAc() {
+        new AlertDialog.Builder(this)
+                .setTitle(R.string.dil_sec_baslik)
+                .setItems(Oturum.DIL_ADLARI, (d, i) -> Oturum.dilDegistir(Oturum.DIL_KODLARI[i]))
+                .show();
+    }
+
+    // Önceki ekranları kapatıp giriş ekranını açar
+    protected void girisEkraninaGit() {
+        Intent i = new Intent(this, GirisActivity.class);
+        i.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_CLEAR_TASK);
+        startActivity(i);
+        finish();
     }
 
     protected String bugunTarihi() {

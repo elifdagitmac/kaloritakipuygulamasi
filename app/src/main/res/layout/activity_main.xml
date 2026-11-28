@@ -8,6 +8,27 @@
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
+        android:gravity="end"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/btnDil"
+            style="?attr/borderlessButtonStyle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/dil" />
+
+        <Button
+            android:id="@+id/btnCikis"
+            style="?attr/borderlessButtonStyle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/cikis" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
         android:orientation="horizontal">
 
         <Button
@@ -15,22 +36,30 @@
             android:layout_width="0dp"
             android:layout_height="wrap_content"
             android:layout_weight="1"
-            android:text="Bugün" />
+            android:text="@string/tab_bugun" />
 
         <Button
             android:id="@+id/btnSekmeHaftalik"
             android:layout_width="0dp"
             android:layout_height="wrap_content"
             android:layout_weight="1"
-            android:text="Haftalık" />
+            android:text="@string/tab_haftalik" />
     </LinearLayout>
+
+    <TextView
+        android:id="@+id/tvHosgeldin"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:textColor="?android:attr/textColorSecondary"
+        android:textSize="14sp" />
 
     <TextView
         android:id="@+id/tvToplam"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:layout_marginTop="12dp"
-        android:text="Bugün: 0 / 2000 kcal"
+        android:layout_marginTop="4dp"
+        android:text="@string/toplam_baslangic"
         android:textColor="?android:attr/textColorPrimary"
         android:textSize="22sp"
         android:textStyle="bold" />
@@ -46,7 +75,7 @@
             android:id="@+id/btnFoto"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="Fotoğraf çek" />
+            android:text="@string/foto_cek" />
 
         <ImageView
             android:id="@+id/ivFoto"
@@ -61,7 +90,7 @@
         android:id="@+id/etListe"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:hint="Yediklerinizi yazın: 2 elma, 1 dilim ekmek, 200 g pilav"
+        android:hint="@string/hint_liste"
         android:inputType="textMultiLine"
         android:minLines="2" />
 
@@ -69,13 +98,13 @@
         android:id="@+id/btnKaydet"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="Hesapla ve kaydet" />
+        android:text="@string/hesapla_kaydet" />
 
     <TextView
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_marginTop="8dp"
-        android:text="Silmek için öğüne uzun basın"
+        android:text="@string/silmek_icin"
         android:textColor="?android:attr/textColorSecondary"
         android:textSize="12sp" />
 
@@ -90,6 +119,6 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:padding="16dp"
-        android:text="Bugün henüz kayıt yok"
+        android:text="@string/bugun_bos"
         android:textColor="?android:attr/textColorSecondary" />
 </LinearLayout>

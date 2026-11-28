@@ -1,6 +1,7 @@
 package com.example.kaloritakipuygulamasi;
 
 import android.content.ActivityNotFoundException;
+import android.content.Intent;
 import android.graphics.Bitmap;
 import android.os.Bundle;
 import android.text.InputType;
@@ -24,6 +25,9 @@ import com.example.kaloritakipuygulamasi.hesap.KaloriHesaplayici;
 import com.example.kaloritakipuygulamasi.model.Ogun;
 import com.example.kaloritakipuygulamasi.model.OgunKalemi;
 import com.example.kaloritakipuygulamasi.model.Yiyecek;
+import com.example.kaloritakipuygulamasi.uyelik.Kullanici;
+import com.example.kaloritakipuygulamasi.uyelik.KullaniciDeposu;
+import com.example.kaloritakipuygulamasi.uyelik.Oturum;
 
 import java.io.File;
 import java.io.FileOutputStream;
@@ -62,9 +66,26 @@ public class MainActivity extends TemelActivity {
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
+
+        // Giriş yapılmadıysa giriş ekranına gönder
+        if (!Oturum.girisVarMi(this)) {
+            girisEkraninaGit();
+            return;
+        }
+
         setContentView(R.layout.activity_main);
         kenarBosluklariniAyarla(R.id.kok);
         sekmeleriAyarla(true);
+        ustButonlariAyarla();
+
+        Kullanici kullanici = new KullaniciDeposu(this).bul(Oturum.kullaniciId(this));
+        if (kullanici == null) {   // kullanıcı silinmişse oturumu kapat
+            Oturum.cikisYap(this);
+            girisEkraninaGit();
+            return;
+        }
+        ((TextView) findViewById(R.id.tvHosgeldin))
+                .setText(getString(R.string.hos_geldin_format, kullanici.getAd()));
 
         ogunDeposu = new OgunDeposu(this);
         besinDeposu = new BesinDeposu(this);
@@ -86,13 +107,13 @@ public class MainActivity extends TemelActivity {
         lvOgunler.setOnItemLongClickListener((parent, view, pos, id) -> {
             Ogun ogun = liste.get(pos);
             new AlertDialog.Builder(this)
-                    .setTitle("Öğün silinsin mi?")
+                    .setTitle(R.string.ogun_silinsin)
                     .setMessage(ogun.ozet())
-                    .setPositiveButton("Sil", (d, w) -> {
+                    .setPositiveButton(R.string.sil, (d, w) -> {
                         ogunDeposu.sil(ogun.getId());
                         listeyiYenile();
                     })
-                    .setNegativeButton("Vazgeç", null)
+                    .setNegativeButton(R.string.vazgec, null)
                     .show();
             return true;
         });
@@ -101,6 +122,7 @@ public class MainActivity extends TemelActivity {
     @Override
     protected void onResume() {
         super.onResume();
+        if (ogunDeposu == null) return;   // giriş ekranına yönlendirildiyse
         listeyiYenile();
     }
 
@@ -108,14 +130,14 @@ public class MainActivity extends TemelActivity {
         try {
             fotoCekici.launch(null);
         } catch (ActivityNotFoundException e) {
-            Toast.makeText(this, "Kamera uygulaması bulunamadı", Toast.LENGTH_SHORT).show();
+            Toast.makeText(this, R.string.kamera_yok, Toast.LENGTH_SHORT).show();
         }
     }
 
     private void kaydet() {
         String metin = etListe.getText().toString().trim();
         if (metin.isEmpty()) {
-            Toast.makeText(this, "Yediklerinizi yazın", Toast.LENGTH_SHORT).show();
+            Toast.makeText(this, R.string.yediklerinizi_yazin, Toast.LENGTH_SHORT).show();
             return;
         }
 
@@ -134,7 +156,7 @@ public class MainActivity extends TemelActivity {
         String parca = sonuc.getBulunamayanlar().get(0);
         String ad = hesaplayici.besinAdiniAyikla(parca);
         if (ad.isEmpty()) {
-            Toast.makeText(this, "Besin adı anlaşılamadı: " + parca, Toast.LENGTH_LONG).show();
+            Toast.makeText(this, getString(R.string.besin_adi_anlasilmadi, parca), Toast.LENGTH_LONG).show();
             return;
         }
 
@@ -144,20 +166,20 @@ public class MainActivity extends TemelActivity {
         kutu.setPadding(bosluk, bosluk / 2, bosluk, 0);
 
         EditText etPorsiyon = new EditText(this);
-        etPorsiyon.setHint("1 porsiyon kaç gram?");
+        etPorsiyon.setHint(R.string.porsiyon_hint);
         etPorsiyon.setInputType(InputType.TYPE_CLASS_NUMBER);
         kutu.addView(etPorsiyon);
 
         EditText etKalori = new EditText(this);
-        etKalori.setHint("100 gramı kaç kcal?");
+        etKalori.setHint(R.string.kalori_hint);
         etKalori.setInputType(InputType.TYPE_CLASS_NUMBER);
         kutu.addView(etKalori);
 
         new AlertDialog.Builder(this)
-                .setTitle("\"" + ad + "\" tabloda yok")
-                .setMessage("Bilgilerini girerek tabloya ekleyebilirsiniz.")
+                .setTitle(getString(R.string.tabloda_yok_format, ad))
+                .setMessage(R.string.tabloda_yok_mesaj)
                 .setView(kutu)
-                .setPositiveButton("Ekle", (d, w) -> {
+                .setPositiveButton(R.string.ekle, (d, w) -> {
                     try {
                         int porsiyon = Integer.parseInt(etPorsiyon.getText().toString().trim());
                         int kalori = Integer.parseInt(etKalori.getText().toString().trim());
@@ -166,12 +188,12 @@ public class MainActivity extends TemelActivity {
                         hesaplayici = new KaloriHesaplayici(besinDeposu.tumu());
                         kaydet();   // yeniden dene (başka bilinmeyen besin varsa onu sorar)
                     } catch (NumberFormatException e) {
-                        Toast.makeText(this, "Geçerli sayılar girin", Toast.LENGTH_SHORT).show();
+                        Toast.makeText(this, R.string.gecerli_sayilar, Toast.LENGTH_SHORT).show();
                     }
                 })
-                .setNegativeButton("Atla", (d, w) -> {
+                .setNegativeButton(R.string.atla, (d, w) -> {
                     if (sonuc.getKalemler().isEmpty()) {
-                        Toast.makeText(this, "Kaydedilecek besin yok", Toast.LENGTH_SHORT).show();
+                        Toast.makeText(this, R.string.kaydedilecek_yok, Toast.LENGTH_SHORT).show();
                     } else {
                         sonucuKaydet(sonuc);
                     }
@@ -187,9 +209,10 @@ public class MainActivity extends TemelActivity {
         }
         ogunDeposu.ekle(ogun);
 
-        String mesaj = "Kaydedildi: " + sonuc.toplamKalori() + " kcal";
+        String mesaj = getString(R.string.kaydedildi_format, sonuc.toplamKalori());
         if (!sonuc.getBulunamayanlar().isEmpty()) {
-            mesaj += "\nAtlandı: " + String.join(", ", sonuc.getBulunamayanlar());
+            mesaj += "\n" + getString(R.string.atlandi_format,
+                    String.join(", ", sonuc.getBulunamayanlar()));
         }
         Toast.makeText(this, mesaj, Toast.LENGTH_LONG).show();
 
@@ -222,6 +245,6 @@ public class MainActivity extends TemelActivity {
         for (Ogun o : liste) {
             toplam += o.toplamKalori();
         }
-        tvToplam.setText("Bugün: " + toplam + " / " + GUNLUK_HEDEF + " kcal");
+        tvToplam.setText(getString(R.string.toplam_format, toplam, GUNLUK_HEDEF));
     }
 }

@@ -1,3 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">kaloritakipuygulamasi</string>
+    <string name="app_name">Kalori Takip</string>
+    <string name="dil">Dil</string>
+    <string name="cikis">Çıkış</string>
+    <string name="tab_bugun">Bugün</string>
+    <string name="tab_haftalik">Haftalık</string>
+    <string name="giris_baslik">Giriş yap</string>
+    <string name="kayit_baslik">Kayıt ol</string>
+    <string name="sifre_unuttum_baslik">Şifremi unuttum</string>
+    <string name="hint_eposta">E-posta</string>
+    <string name="hint_sifre">Şifre</string>
+    <string name="hint_sifre_tekrar">Şifre (tekrar)</string>
+    <string name="hint_ad">Ad soyad</string>
+    <string name="hint_telefon">Telefon numarası</string>
+    <string name="hint_cevap">Güvenlik sorusunun cevabı</string>
+    <string name="hint_yeni_sifre">Yeni şifre</string>
+    <string name="btn_giris">Giriş yap</string>
+    <string name="btn_kayit">Kayıt ol</string>
+    <string name="btn_sifremi_unuttum">Şifremi unuttum</string>
+    <string name="btn_devam">Devam</string>
+    <string name="btn_sifre_degistir">Şifreyi değiştir</string>
+    <string name="btn_geri">Giriş ekranına dön</string>
+    <string name="etiket_ulke">Ülke kodu</string>
+    <string name="etiket_guvenlik_sorusu">Güvenlik sorusu (şifrenizi unutursanız lazım olacak)</string>
+    <string name="bilgi_sifre_unuttum">Kayıt olurken girdiğiniz e-posta ve telefon numarasını yazın.</string>
+    <string name="hata_eposta">Geçerli bir e-posta giriniz</string>
+    <string name="hata_telefon">Doğru bir telefon numarası giriniz</string>
+    <string name="hata_sifre_kisa">Şifre en az 6 karakter olmalı</string>
+    <string name="hata_sifre_bos">Şifrenizi giriniz</string>
+    <string name="hata_sifre_eslesmiyor">Şifreler aynı değil</string>
+    <string name="hata_ad">Adınızı giriniz</string>
+    <string name="hata_cevap">Güvenlik cevabını giriniz</string>
+    <string name="hata_eposta_kayitli">Bu e-posta ile zaten kayıt var</string>
+    <string name="hata_giris">E-posta veya şifre yanlış</string>
+    <string name="hata_bilgiler_uyusmuyor">Bilgiler kayıtlı bilgilerle eşleşmedi</string>
+    <string name="hata_cevap_yanlis">Güvenlik cevabı yanlış</string>
+    <string name="mesaj_kayit_ok">Kayıt tamamlandı</string>
+    <string name="mesaj_sifre_ok">Şifre değiştirildi, giriş yapabilirsiniz</string>
+    <string name="hos_geldin_format">Hoş geldin, %1$s</string>
+    <string name="dil_sec_baslik">Dil seçin</string>
+    <string name="vazgec">Vazgeç</string>
+    <string name="sil">Sil</string>
+    <string name="ekle">Ekle</string>
+    <string name="atla">Atla</string>
+    <string name="kamera_yok">Kamera uygulaması bulunamadı</string>
+    <string name="yediklerinizi_yazin">Yediklerinizi yazın</string>
+    <string name="ogun_silinsin">Öğün silinsin mi?</string>
+    <string name="besin_adi_anlasilmadi">Besin adı anlaşılamadı: %1$s</string>
+    <string name="porsiyon_hint">1 porsiyon kaç gram?</string>
+    <string name="kalori_hint">100 gramı kaç kcal?</string>
+    <string name="tabloda_yok_format">“%1$s” tabloda yok</string>
+    <string name="tabloda_yok_mesaj">Bilgilerini girerek tabloya ekleyebilirsiniz.</string>
+    <string name="gecerli_sayilar">Geçerli sayılar girin</string>
+    <string name="kaydedilecek_yok">Kaydedilecek besin yok</string>
+    <string name="kaydedildi_format">Kaydedildi: %1$d kcal</string>
+    <string name="atlandi_format">Atlandı: %1$s</string>
+    <string name="toplam_format">Bugün: %1$d / %2$d kcal</string>
+    <string name="toplam_baslangic">Bugün: 0 / 2000 kcal</string>
+    <string name="foto_cek">Fotoğraf çek</string>
+    <string name="hint_liste">Yediklerinizi yazın: 2 elma, 1 dilim ekmek, 200 g pilav</string>
+    <string name="hesapla_kaydet">Hesapla ve kaydet</string>
+    <string name="silmek_icin">Silmek için öğüne uzun basın</string>
+    <string name="bugun_bos">Bugün henüz kayıt yok</string>
+    <string name="kayit_yok">Kayıt yok</string>
+    <string name="haftalik_ozet_format">Son 7 gün toplamı: %1$d kcal\nGünlük ortalama: %2$d kcal</string>
+    <string name="haftalik_baslangic">Son 7 gün toplamı: 0 kcal</string>
+    <string-array name="guvenlik_sorulari">
+        <item>İlk evcil hayvanınızın adı nedir?</item>
+        <item>İlkokul öğretmeninizin soyadı nedir?</item>
+        <item>Doğduğunuz şehir neresi?</item>
+        <item>En sevdiğiniz yemek nedir?</item>
+        <item>En yakın çocukluk arkadaşınızın adı nedir?</item>
+    </string-array>
 </resources>
