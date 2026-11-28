@@ -1,0 +1,21 @@
+# Android Studio / IntelliJ
+*.iml
+/.idea/
+.DS_Store
+
+# Gradle ve derleme çıktıları
+.gradle
+.kotlin
+build/
+/captures
+.externalNativeBuild
+.cxx
+
+# Yerel ayarlar
+local.properties
+
+# Paketler ve imza anahtarları
+*.apk
+*.aab
+*.jks
+*.keystore
