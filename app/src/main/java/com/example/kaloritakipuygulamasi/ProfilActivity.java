@@ -33,13 +33,14 @@ public class ProfilActivity extends TemelActivity {
 
     private static final int[] CINSIYET = {R.string.pr_kadin, R.string.pr_erkek, R.string.pr_belirtmem};
     private static final int[] AKTIVITE = {R.string.pr_akt0, R.string.pr_akt1, R.string.pr_akt2, R.string.pr_akt3};
+    private static final int[] AMAC = {R.string.pr_amac0, R.string.pr_amac1, R.string.pr_amac2, R.string.pr_amac3};
     private static final int[] RAHATSIZLIK = {R.string.pr_r0, R.string.pr_r1, R.string.pr_r2, R.string.pr_r3,
             R.string.pr_r4, R.string.pr_r5, R.string.pr_r6, R.string.pr_r7};
 
     private int kullaniciId;
     private ProfilDeposu profilDeposu;
     private EditText etYas, etBoy, etKilo, etIlac;
-    private ChipGroup grupCinsiyet, grupAktivite, grupRahatsizlik;
+    private ChipGroup grupCinsiyet, grupAktivite, grupAmac, grupRahatsizlik;
     private TextView tvHedefBuyuk, tvHedefNot;
 
     @Override
@@ -74,10 +75,12 @@ public class ProfilActivity extends TemelActivity {
         tvHedefNot = findViewById(R.id.tvHedefNot);
         grupCinsiyet = findViewById(R.id.grupCinsiyet);
         grupAktivite = findViewById(R.id.grupAktivite);
+        grupAmac = findViewById(R.id.grupAmac);
         grupRahatsizlik = findViewById(R.id.grupRahatsizlik);
 
         secenekleriDoldur(grupCinsiyet, CINSIYET);
         secenekleriDoldur(grupAktivite, AKTIVITE);
+        secenekleriDoldur(grupAmac, AMAC);
         secenekleriDoldur(grupRahatsizlik, RAHATSIZLIK);
 
         profilGoster(profilDeposu.bul(kullaniciId));
@@ -119,6 +122,8 @@ public class ProfilActivity extends TemelActivity {
             ((Chip) grupCinsiyet.getChildAt(p.cinsiyet)).setChecked(true);
         if (p.aktivite >= 0 && p.aktivite < grupAktivite.getChildCount())
             ((Chip) grupAktivite.getChildAt(p.aktivite)).setChecked(true);
+        if (p.amac >= 0 && p.amac < grupAmac.getChildCount())
+            ((Chip) grupAmac.getChildAt(p.amac)).setChecked(true);
         for (String s : p.rahatsizliklar.split(",")) {
             if (s.isEmpty()) continue;
             int i = Integer.parseInt(s);
@@ -147,7 +152,8 @@ public class ProfilActivity extends TemelActivity {
         if (kilo < 25 || kilo > 300) { etKilo.setError(getString(R.string.pr_hata_kilo)); return; }
         int cinsiyet = secili(grupCinsiyet);
         int aktivite = secili(grupAktivite);
-        if (cinsiyet < 0 || aktivite < 0) {
+        int amac = secili(grupAmac);
+        if (cinsiyet < 0 || aktivite < 0 || amac < 0) {
             Toast.makeText(this, R.string.pr_hata_secim, Toast.LENGTH_SHORT).show();
             return;
         }
@@ -158,6 +164,7 @@ public class ProfilActivity extends TemelActivity {
         p.kilo = kilo;
         p.cinsiyet = cinsiyet;
         p.aktivite = aktivite;
+        p.amac = amac;
         StringBuilder r = new StringBuilder();
         for (int i = 0; i < grupRahatsizlik.getChildCount(); i++) {
             if (((Chip) grupRahatsizlik.getChildAt(i)).isChecked()) {

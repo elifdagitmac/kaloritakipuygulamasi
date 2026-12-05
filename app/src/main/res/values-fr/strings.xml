@@ -136,4 +136,12 @@
     <string name="ka_yeme_saati">Heure du repas : %1$s</string>
     <string name="ka_oneri_kcal">%1$d kcal</string>
     <string name="ka_oneri_porsiyon">1 portion · %1$d %2$s</string>
+    <string name="menu_bugun">Aujourd’hui</string>
+    <string name="menu_aktivite">Activité</string>
+    <string name="menu_tarifler">Recettes</string>
+    <string name="menu_su">Suivi de l\'eau</string>
+    <string name="menu_kilo">Suivi du poids</string>
+    <string name="menu_hesabim">Mon compte</string>
+    <string name="menu_ac">Ouvrir le menu</string>
+    <string name="menu_yakinda">Cette section arrive bientôt</string>
 </resources>

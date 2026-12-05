@@ -30,6 +30,7 @@ public class ProfilDeposu {
         p.boy = c.getInt(c.getColumnIndexOrThrow("boy_cm"));
         p.kilo = c.getDouble(c.getColumnIndexOrThrow("kilo_kg"));
         p.aktivite = c.getInt(c.getColumnIndexOrThrow("aktivite"));
+        p.amac = c.getInt(c.getColumnIndexOrThrow("amac"));
         c.close();
 
         Cursor s = db.query(VeriTabani.TABLO_SAGLIK, null, "kullanici_id=?",
@@ -53,6 +54,7 @@ public class ProfilDeposu {
             cv.put("boy_cm", p.boy);
             cv.put("kilo_kg", p.kilo);
             cv.put("aktivite", p.aktivite);
+            cv.put("amac", p.amac);
             db.insertWithOnConflict(VeriTabani.TABLO_PROFIL, null, cv, SQLiteDatabase.CONFLICT_REPLACE);
 
             ContentValues sv = new ContentValues();

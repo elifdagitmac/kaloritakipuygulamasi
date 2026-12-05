@@ -114,29 +114,54 @@ public class OneriMotoru {
 
     // dil: "tr", "en", "de", "fr" veya "es". Bölgesel yemekler (%60) ile evrensel besinler (%40) karışır.
     public Oneri oner(int hedefKalori, int tur, String dil, int hariTutId) {
-        String kategoriler = tur == KAHVALTI ? "'K'" : tur == ARA_OGUN ? "'S','T'" : "'A'";
+        return oner(hedefKalori, tur, dil, hariTutId, AMAC_KORU);
+    }
+
+    // Kullanıcının amacı: 0 kilo ver, 1 kilo koru, 2 kilo al, 3 yağ yak
+    public static final int AMAC_VER = 0, AMAC_KORU = 1, AMAC_AL = 2, AMAC_YAK = 3;
+
+    // Amaca göre besin yoğunluğu (100 g başına kcal) süzgeci; uygun besin bulunamazsa süzgeç kalkar
+    private static String yogunlukSuzgeci(int amac) {
+        switch (amac) {
+            case AMAC_VER: return " AND kalori100 <= 150";
+            case AMAC_YAK: return " AND kalori100 <= 200";
+            case AMAC_AL:  return " AND kalori100 >= 180";
+            default:       return "";
+        }
+    }
+
+    public Oneri oner(int hedefKalori, int tur, String dil, int hariTutId, int amac) {
+        // Kilo verme ve yağ yakmada ara öğünde tatlı önerilmez
+        boolean hafif = amac == AMAC_VER || amac == AMAC_YAK;
+        String kategoriler = tur == KAHVALTI ? "'K'" : tur == ARA_OGUN ? (hafif ? "'S'" : "'S','T'") : "'A'";
         if (hedefKalori <= 0) hedefKalori = 200;
         boolean bolgesel = rastgele.nextInt(100) < 60;
         String[] bolgeSirasi = bolgesel ? new String[]{dil, "ev", null} : new String[]{"ev", dil, null};
         double[][] araliklar = {{0.55, 1.15}, {0.35, 1.5}, {0.15, 2.5}};
 
-        for (double[] aralik : araliklar) {
-            for (String bolge : bolgeSirasi) {
-                Oneri o = ara(kategoriler, bolge, (int) (hedefKalori * aralik[0]),
-                        (int) (hedefKalori * aralik[1]), hedefKalori, dil, hariTutId);
-                if (o != null) return o;
+        // Önce amaca uygun yoğunlukta ara, bulunamazsa süzgeçsiz ara
+        String[] suzgecler = {yogunlukSuzgeci(amac), ""};
+        for (String suzgec : suzgecler) {
+            for (double[] aralik : araliklar) {
+                for (String bolge : bolgeSirasi) {
+                    Oneri o = ara(kategoriler, bolge, (int) (hedefKalori * aralik[0]),
+                            (int) (hedefKalori * aralik[1]), hedefKalori, dil, hariTutId, suzgec);
+                    if (o != null) return o;
+                }
             }
+            if (suzgec.isEmpty()) break;
         }
         return null;
     }
 
-    private Oneri ara(String kategoriler, String bolge, int en, int fazla, int hedef, String dil, int hariTutId) {
+    private Oneri ara(String kategoriler, String bolge, int en, int fazla, int hedef, String dil, int hariTutId, String suzgec) {
         SQLiteDatabase db = vt.getReadableDatabase();
         // Sayılar doğrudan yazılır (bağlanan parametreler metin sayıldığı için kıyaslama bozulur)
         String sql = "SELECT id, ad, tur, porsiyon, kalori100 FROM " + VeriTabani.TABLO_BESIN
                 + " WHERE kategori IN (" + kategoriler + ")"
                 + " AND (porsiyon * kalori100 / 100) BETWEEN " + en + " AND " + fazla
                 + " AND id <> " + hariTutId
+                + suzgec
                 + (bolge != null ? " AND bolge = ?" : "")
                 + " ORDER BY RANDOM() LIMIT 1";
         Cursor c = db.rawQuery(sql, bolge != null ? new String[]{bolge} : null);

@@ -29,6 +29,8 @@ import com.example.kaloritakipuygulamasi.oneri.OneriMotoru;
 import com.example.kaloritakipuygulamasi.uyelik.Kullanici;
 import com.example.kaloritakipuygulamasi.uyelik.KullaniciDeposu;
 import com.example.kaloritakipuygulamasi.uyelik.Oturum;
+import com.example.kaloritakipuygulamasi.uyelik.Profil;
+import com.example.kaloritakipuygulamasi.uyelik.ProfilDeposu;
 
 import java.io.File;
 import java.io.FileOutputStream;
@@ -92,6 +94,7 @@ public class MainActivity extends TemelActivity {
         kenarBosluklariniAyarla(R.id.kok);
         sekmeleriAyarla(true);
         ustButonlariAyarla();
+        menuyuKur();
 
         Kullanici kullanici = new KullaniciDeposu(this).bul(Oturum.kullaniciId(this));
         if (kullanici == null) {   // kullanıcı silinmişse oturumu kapat
@@ -337,7 +340,8 @@ public class MainActivity extends TemelActivity {
         String dil = OneriMotoru.desteklenenDil(
                 getResources().getConfiguration().getLocales().get(0).getLanguage());
         int haric = suankiOneri != null ? suankiOneri.besinId : -1;
-        suankiOneri = oneriMotoru.oner(ogunHedefi, tur, dil, haric);
+        Profil profil = new ProfilDeposu(this).bul(kid);
+        suankiOneri = oneriMotoru.oner(ogunHedefi, tur, dil, haric, profil == null ? OneriMotoru.AMAC_KORU : profil.amac);
         oneriyiGoster();
     }
 

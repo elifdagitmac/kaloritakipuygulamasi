@@ -136,4 +136,12 @@
     <string name="ka_yeme_saati">Meal time: %1$s</string>
     <string name="ka_oneri_kcal">%1$d kcal</string>
     <string name="ka_oneri_porsiyon">1 serving · %1$d %2$s</string>
+    <string name="menu_bugun">Today</string>
+    <string name="menu_aktivite">Activity</string>
+    <string name="menu_tarifler">Recipes</string>
+    <string name="menu_su">Water tracker</string>
+    <string name="menu_kilo">Weight tracker</string>
+    <string name="menu_hesabim">My account</string>
+    <string name="menu_ac">Open menu</string>
+    <string name="menu_yakinda">This section is coming soon</string>
 </resources>

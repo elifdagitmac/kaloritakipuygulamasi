@@ -37,7 +37,7 @@ public class VeriTabani extends SQLiteOpenHelper {
     }
 
     private VeriTabani(Context context) {
-        super(context, "kalori_takip.db", null, 9);
+        super(context, "kalori_takip.db", null, 10);
         baglam = context;
     }
 
@@ -105,6 +105,7 @@ public class VeriTabani extends SQLiteOpenHelper {
                 + "boy_cm INTEGER NOT NULL, "
                 + "kilo_kg REAL NOT NULL, "
                 + "aktivite INTEGER NOT NULL, "
+                + "amac INTEGER NOT NULL DEFAULT 1, "
                 + "FOREIGN KEY (kullanici_id) REFERENCES " + TABLO_KULLANICI + "(id) ON DELETE CASCADE)");
         db.execSQL("CREATE TABLE IF NOT EXISTS " + TABLO_SAGLIK + " ("
                 + "kullanici_id INTEGER PRIMARY KEY, "
@@ -141,7 +142,21 @@ public class VeriTabani extends SQLiteOpenHelper {
             oneriTablolariniOlustur(db);
         }
         // 6 -> 7: liste (yeniden) yüklenir; aynı adlı besinler güncellenir, çift kayıt olmaz
+        if (eski < 10 && !kolonVarMi(db, TABLO_PROFIL, "amac")) {
+            // 9 -> 10: kullanıcının amacı (kilo ver / koru / al / yağ yak); mevcut profiller "koru" olur, veri silinmez
+            db.execSQL("ALTER TABLE " + TABLO_PROFIL + " ADD COLUMN amac INTEGER NOT NULL DEFAULT 1");
+        }
         besinleriYukle(db);
+    }
+
+    private boolean kolonVarMi(SQLiteDatabase db, String tablo, String kolon) {
+        Cursor c = db.rawQuery("PRAGMA table_info(" + tablo + ")", null);
+        boolean var = false;
+        while (c.moveToNext()) {
+            if (kolon.equals(c.getString(1))) var = true;
+        }
+        c.close();
+        return var;
     }
 
     // Çok dilli besin adları ve günlük "başka bir şey öner" hakkı

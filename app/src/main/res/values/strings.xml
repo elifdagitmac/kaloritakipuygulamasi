@@ -82,7 +82,7 @@
     <string name="pr_geri">Geri</string>
     <string name="pr_hedef_baslik">Günlük hedefin</string>
     <string name="pr_hedef_bos">Bilgilerini girince hesaplanır</string>
-    <string name="pr_hedef_aciklama">Yaş, boy, kilo ve hareket düzeyine göre hesaplandı</string>
+    <string name="pr_hedef_aciklama">Yaş, boy, kilo, hareket düzeyi ve amacına göre hesaplandı</string>
     <string name="pr_bilgilerim">Bilgilerim</string>
     <string name="pr_yas">Yaş</string>
     <string name="pr_boy">Boy (cm)</string>
@@ -96,6 +96,11 @@
     <string name="pr_akt1">Hafif aktif</string>
     <string name="pr_akt2">Orta aktif</string>
     <string name="pr_akt3">Çok aktif</string>
+    <string name="pr_amac">Amacım</string>
+    <string name="pr_amac0">Kilo vermek</string>
+    <string name="pr_amac1">Kilomu korumak</string>
+    <string name="pr_amac2">Kilo almak</string>
+    <string name="pr_amac3">Yağ yakmak</string>
     <string name="pr_akt_ipucu">Hafif: haftada 1-3 gün spor, orta: 3-5 gün, çok: neredeyse her gün</string>
     <string name="pr_saglik">Sağlık durumum</string>
     <string name="pr_rahatsizlik">Rahatsızlıklarım</string>
@@ -136,4 +141,12 @@
     <string name="ka_yeme_saati">Yeme saati: %1$s</string>
     <string name="ka_oneri_kcal">%1$d kcal</string>
     <string name="ka_oneri_porsiyon">1 porsiyon · %1$d %2$s</string>
+    <string name="menu_bugun">Bugün</string>
+    <string name="menu_aktivite">Aktivite</string>
+    <string name="menu_tarifler">Tarifler</string>
+    <string name="menu_su">Su takibi</string>
+    <string name="menu_kilo">Kilo takibi</string>
+    <string name="menu_hesabim">Hesabım</string>
+    <string name="menu_ac">Menüyü aç</string>
+    <string name="menu_yakinda">Bu bölüm çok yakında geliyor</string>
 </resources>

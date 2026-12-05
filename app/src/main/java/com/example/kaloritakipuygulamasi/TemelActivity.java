@@ -11,6 +11,11 @@ import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowInsetsCompat;
 
 import android.widget.TextView;
+import android.widget.Toast;
+
+import androidx.activity.OnBackPressedCallback;
+import androidx.core.view.GravityCompat;
+import androidx.drawerlayout.widget.DrawerLayout;
 
 import com.example.kaloritakipuygulamasi.uyelik.KaloriHedefi;
 import com.example.kaloritakipuygulamasi.uyelik.Kullanici;
@@ -73,6 +78,58 @@ public abstract class TemelActivity extends AppCompatActivity {
                 girisEkraninaGit();
             });
         }
+    }
+
+    // Üç çizgiden açılan yan menü: Bugün, Aktivite, Tarifler, Su, Kilo, Hesabım, Dil, Çıkış
+    protected void menuyuKur() {
+        DrawerLayout cekmece = findViewById(R.id.cekmece);
+        if (cekmece == null) return;
+        findViewById(R.id.btnMenu).setOnClickListener(v -> cekmece.openDrawer(GravityCompat.START));
+
+        // Menü paneli durum çubuğunun ve gezinme çubuğunun altında kalmasın
+        View panel = findViewById(R.id.menuPanel);
+        final int sol = panel.getPaddingLeft(), ust = panel.getPaddingTop(),
+                sag = panel.getPaddingRight(), alt = panel.getPaddingBottom();
+        ViewCompat.setOnApplyWindowInsetsListener(panel, (v, insets) -> {
+            Insets s = insets.getInsets(WindowInsetsCompat.Type.systemBars());
+            v.setPadding(sol, ust + s.top, sag, alt + s.bottom);
+            return insets;
+        });
+
+        // Şu an bulunulan bölüm (Bugün) vurgulanır
+        findViewById(R.id.menuBugun).setBackgroundResource(R.drawable.bg_menu_secili);
+        findViewById(R.id.menuBugun).setOnClickListener(v -> {
+            cekmece.closeDrawer(GravityCompat.START);
+            if (!(this instanceof MainActivity)) {
+                Intent i = new Intent(this, MainActivity.class);
+                i.addFlags(Intent.FLAG_ACTIVITY_CLEAR_TOP | Intent.FLAG_ACTIVITY_SINGLE_TOP);
+                startActivity(i);
+            }
+        });
+        int[] yakinda = {R.id.menuAktivite, R.id.menuTarif, R.id.menuSu, R.id.menuKilo};
+        for (int id : yakinda) {
+            findViewById(id).setOnClickListener(v -> {
+                cekmece.closeDrawer(GravityCompat.START);
+                Toast.makeText(this, R.string.menu_yakinda, Toast.LENGTH_SHORT).show();
+            });
+        }
+        findViewById(R.id.menuHesap).setOnClickListener(v -> {
+            cekmece.closeDrawer(GravityCompat.START);
+            startActivity(new Intent(this, ProfilActivity.class));
+        });
+
+        // Geri tuşu önce menüyü kapatır
+        getOnBackPressedDispatcher().addCallback(this, new OnBackPressedCallback(true) {
+            @Override
+            public void handleOnBackPressed() {
+                if (cekmece.isDrawerOpen(GravityCompat.START)) {
+                    cekmece.closeDrawer(GravityCompat.START);
+                } else {
+                    setEnabled(false);
+                    getOnBackPressedDispatcher().onBackPressed();
+                }
+            }
+        });
     }
 
     // Dil listesini gösterir; seçilince uygulamanın dili değişir

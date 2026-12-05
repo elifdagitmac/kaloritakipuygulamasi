@@ -33,6 +33,7 @@ public class HaftalikActivity extends TemelActivity {
         kenarBosluklariniAyarla(R.id.kok);
         sekmeleriAyarla(false);
         ustButonlariAyarla();
+        menuyuKur();
         kullaniciBasliginiAyarla(new KullaniciDeposu(this).bul(Oturum.kullaniciId(this)));
 
         tvOzet = findViewById(R.id.tvHaftalikOzet);
