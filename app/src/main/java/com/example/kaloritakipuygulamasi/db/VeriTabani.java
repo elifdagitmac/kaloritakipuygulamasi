@@ -26,6 +26,7 @@ public class VeriTabani extends SQLiteOpenHelper {
     public static final String TABLO_ONERI = "oneri_hak";
     public static final String TABLO_AKTIVITE = "aktivite_kaydi";
     public static final String TABLO_SU = "su_kaydi";
+    public static final String TABLO_KILO = "kilo_kaydi";
 
     private final Context baglam;
 
@@ -39,7 +40,7 @@ public class VeriTabani extends SQLiteOpenHelper {
     }
 
     private VeriTabani(Context context) {
-        super(context, "kalori_takip.db", null, 12);
+        super(context, "kalori_takip.db", null, 13);
         baglam = context;
     }
 
@@ -82,6 +83,7 @@ public class VeriTabani extends SQLiteOpenHelper {
         oneriTablolariniOlustur(db);
         aktiviteTablosunuOlustur(db);
         suTablosunuOlustur(db);
+        kiloTablosunuOlustur(db);
         besinleriYukle(db);
     }
 
@@ -158,7 +160,20 @@ public class VeriTabani extends SQLiteOpenHelper {
             // 11 -> 12: günlük su takibi (yeni tablo, eski veriye dokunulmaz)
             suTablosunuOlustur(db);
         }
+        if (eski < 13) {
+            // 12 -> 13: tartı kayıtları (yeni tablo, eski veriye dokunulmaz)
+            kiloTablosunuOlustur(db);
+        }
         besinleriYukle(db);
+    }
+
+    // Tartı kayıtları (günde en fazla bir kilo)
+    private void kiloTablosunuOlustur(SQLiteDatabase db) {
+        db.execSQL("CREATE TABLE IF NOT EXISTS " + TABLO_KILO + " ("
+                + "kullanici_id INTEGER NOT NULL, "
+                + "tarih TEXT NOT NULL, "
+                + "kilo REAL NOT NULL, "
+                + "PRIMARY KEY (kullanici_id, tarih))");
     }
 
     // Günlük içilen bardak sayısı

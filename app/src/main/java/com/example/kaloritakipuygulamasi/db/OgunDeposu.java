@@ -8,6 +8,7 @@ import android.database.sqlite.SQLiteDatabase;
 import com.example.kaloritakipuygulamasi.model.Ogun;
 import com.example.kaloritakipuygulamasi.model.OgunKalemi;
 import com.example.kaloritakipuygulamasi.uyelik.Oturum;
+import com.example.kaloritakipuygulamasi.widget.WidgetGuncelle;
 
 import java.io.File;
 import java.util.ArrayList;
@@ -55,6 +56,7 @@ public class OgunDeposu implements Depo<Ogun> {
             return ogunId;
         } finally {
             db.endTransaction();
+            WidgetGuncelle.hepsi(context);   // ana ekran widgetleri yeni toplamı göstersin
         }
     }
 
@@ -68,8 +70,10 @@ public class OgunDeposu implements Depo<Ogun> {
             new File(c.getString(0)).delete();
         }
         c.close();
-        return db.delete(VeriTabani.TABLO_OGUN, "id=? AND kullanici_id=?",
+        int silinen = db.delete(VeriTabani.TABLO_OGUN, "id=? AND kullanici_id=?",
                 new String[]{String.valueOf(id), kullaniciId()});
+        WidgetGuncelle.hepsi(context);
+        return silinen;
     }
 
     @Override

@@ -28,6 +28,7 @@ import com.example.kaloritakipuygulamasi.model.OgunKalemi;
 import com.example.kaloritakipuygulamasi.model.Yiyecek;
 import com.example.kaloritakipuygulamasi.oneri.OneriMotoru;
 import com.example.kaloritakipuygulamasi.su.SuAyar;
+import com.example.kaloritakipuygulamasi.widget.WidgetGuncelle;
 import com.example.kaloritakipuygulamasi.su.SuDeposu;
 import com.example.kaloritakipuygulamasi.uyelik.Kullanici;
 import com.example.kaloritakipuygulamasi.uyelik.KullaniciDeposu;
@@ -179,6 +180,7 @@ public class MainActivity extends TemelActivity {
         if (ogunDeposu == null) return;   // giriş ekranına yönlendirildiyse
         listeyiYenile();
         suKartiniGuncelle();
+        WidgetGuncelle.hepsi(this);
     }
 
     private SuDeposu suDeposu;

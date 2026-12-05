@@ -197,4 +197,82 @@
     <string name="su_hatirlatma_acik">Every %1$d hours, between %2$02d:00 and %3$02d:00.</string>
     <string name="su_hatirlatma_kapali">Reminder is off.</string>
     <string name="su_bilgi">1 glass is counted as about 250 ml. Adjust the goal to your age, weather and activity.</string>
+
+    <!-- Kilo takibi -->
+    <string name="kilo_su_anki">Current weight</string>
+    <string name="kilo_deger">%1$s kg</string>
+    <string name="kilo_artti">%1$s kg gained (since first weigh-in)</string>
+    <string name="kilo_azaldi">%1$s kg lost (since first weigh-in)</string>
+    <string name="kilo_ayni">No change since your first weigh-in</string>
+    <string name="kilo_giris_ipucu">Today\'s weight (kg)</string>
+    <string name="kilo_kaydet">Save</string>
+    <string name="kilo_kaydedildi">Saved. Your daily calorie goal was updated to your new weight.</string>
+    <string name="kilo_degisim_baslik">Change</string>
+    <string name="kilo_grafik_bos">At least 2 weigh-ins are needed for the chart.</string>
+    <string name="kilo_gecmis">History</string>
+    <string name="kilo_satir">%1$s: %2$s kg</string>
+    <string name="kilo_gecmis_yok">No weigh-ins yet.</string>
+    <string name="kilo_hat_baslik">Weigh-in reminder</string>
+    <string name="kilo_hat_kapali">Reminder is off.</string>
+    <string name="kilo_hat_haftalik">Every week on %1$s at %2$s</string>
+    <string name="kilo_hat_gunluk">Every day at %1$s</string>
+    <string name="kilo_haftada">Weekly</string>
+    <string name="kilo_her_gun">Daily</string>
+    <string name="kilo_gun_sec">Choose day</string>
+    <string name="kilo_bildirim_baslik">Time to weigh in</string>
+    <string name="kilo_bildirim_metin">Don\'t forget to log today\'s weight.</string>
+    <string name="kilo_kanal">Weigh-in reminder</string>
+    <string name="kilo_bilgi">For the most accurate result, weigh yourself at the same time each day, in the morning before eating.</string>
+
+    <!-- Tarifler -->
+    <string name="tarif_ver">Lose weight</string>
+    <string name="tarif_al">Gain weight</string>
+    <string name="tarif_yak">Burn fat</string>
+    <string name="tarif_kcal">%1$d kcal</string>
+    <string name="tarif_dk">%1$d min</string>
+    <string name="tarif_malzeme">Ingredients (1 serving)</string>
+    <string name="tarif_yapilis">Method</string>
+    <string name="tarif_ogune_ekle">Add to meals</string>
+    <string name="tarif_kapat">Close</string>
+    <string name="tarif_eklendi">Added to meals: %1$d kcal</string>
+    <string name="tarif_uyari">This is a general suggestion, not medical advice. If you have a health condition, ask a dietitian. Calorie values are approximate.</string>
+    <string name="tarif_dil_notu">Recipes are currently available in Turkish only.</string>
+
+    <!-- Menü ve amaç -->
+    <string name="pr_amac">My goal</string>
+    <string name="pr_amac0">Lose weight</string>
+    <string name="pr_amac1">Maintain my weight</string>
+    <string name="pr_amac2">Gain weight</string>
+    <string name="pr_amac3">Burn fat</string>
+    <string name="menu_bugun">Today</string>
+    <string name="menu_aktivite">Activity</string>
+    <string name="menu_tarifler">Recipes</string>
+    <string name="menu_su">Water tracker</string>
+    <string name="menu_kilo">Weight tracker</string>
+    <string name="menu_hesabim">My account</string>
+    <string name="menu_ac">Open menu</string>
+    <string name="menu_yakinda">This section is coming soon</string>
+
+    <!-- Widgetler -->
+    <string name="w_kalori_ad">Calorie ring</string>
+    <string name="w_kalori_acik">Shows today\'s remaining calories as a ring</string>
+    <string name="w_oneri_ad">Meal suggestion</string>
+    <string name="w_oneri_acik">Shows a meal suggestion for you and adds it with one tap</string>
+    <string name="w_hafta_ad">Weekly chart</string>
+    <string name="w_hafta_acik">Shows the last 7 days of calories</string>
+    <string name="w_hizli_ad">Quick add</string>
+    <string name="w_hizli_acik">Quickly add a meal by typing or with a photo</string>
+    <string name="w_giris">Tap to log in</string>
+    <string name="w_ekle">Add to my list</string>
+    <string name="w_baska">Suggest another</string>
+    <string name="w_eklendi">Added: %1$d kcal</string>
+    <string name="w_hafta_baslik">Last 7 days</string>
+    <string name="w_hizli_yaz">What did you eat? Type…</string>
+    <string name="w_oneri_detay">%1$d kcal · 1 serving (%2$d %3$s)</string>
+    <string name="h_baslik">Quick add</string>
+    <string name="h_ipucu">e.g. 2 eggs, 1 slice of bread</string>
+    <string name="h_foto">Photo</string>
+    <string name="h_kaydet">Save</string>
+    <string name="h_iptal">Cancel</string>
+    <string name="h_bulunamadi">Food not found: %1$s</string>
 </resources>

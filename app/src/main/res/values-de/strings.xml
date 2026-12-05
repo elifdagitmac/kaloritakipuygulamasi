@@ -197,4 +197,82 @@
     <string name="su_hatirlatma_acik">Alle %1$d Std., zwischen %2$02d:00 und %3$02d:00.</string>
     <string name="su_hatirlatma_kapali">Erinnerung ist aus.</string>
     <string name="su_bilgi">1 Glas entspricht etwa 250 ml. Passe das Ziel an Alter, Wetter und Bewegung an.</string>
+
+    <!-- Kilo takibi -->
+    <string name="kilo_su_anki">Aktuelles Gewicht</string>
+    <string name="kilo_deger">%1$s kg</string>
+    <string name="kilo_artti">%1$s kg zugenommen (seit dem ersten Wiegen)</string>
+    <string name="kilo_azaldi">%1$s kg abgenommen (seit dem ersten Wiegen)</string>
+    <string name="kilo_ayni">Keine Änderung seit dem ersten Wiegen</string>
+    <string name="kilo_giris_ipucu">Gewicht heute (kg)</string>
+    <string name="kilo_kaydet">Speichern</string>
+    <string name="kilo_kaydedildi">Gespeichert. Dein Kalorienziel wurde an dein neues Gewicht angepasst.</string>
+    <string name="kilo_degisim_baslik">Verlauf</string>
+    <string name="kilo_grafik_bos">Für das Diagramm sind mindestens 2 Messungen nötig.</string>
+    <string name="kilo_gecmis">Verlauf</string>
+    <string name="kilo_satir">%1$s: %2$s kg</string>
+    <string name="kilo_gecmis_yok">Noch keine Messungen.</string>
+    <string name="kilo_hat_baslik">Wiege-Erinnerung</string>
+    <string name="kilo_hat_kapali">Erinnerung ist aus.</string>
+    <string name="kilo_hat_haftalik">Jede Woche am %1$s um %2$s</string>
+    <string name="kilo_hat_gunluk">Jeden Tag um %1$s</string>
+    <string name="kilo_haftada">Wöchentlich</string>
+    <string name="kilo_her_gun">Täglich</string>
+    <string name="kilo_gun_sec">Tag wählen</string>
+    <string name="kilo_bildirim_baslik">Zeit zum Wiegen</string>
+    <string name="kilo_bildirim_metin">Vergiss nicht, dein heutiges Gewicht einzutragen.</string>
+    <string name="kilo_kanal">Wiege-Erinnerung</string>
+    <string name="kilo_bilgi">Für das genaueste Ergebnis wiege dich immer zur gleichen Zeit, morgens vor dem Essen.</string>
+
+    <!-- Tarifler -->
+    <string name="tarif_ver">Abnehmen</string>
+    <string name="tarif_al">Zunehmen</string>
+    <string name="tarif_yak">Fett verbrennen</string>
+    <string name="tarif_kcal">%1$d kcal</string>
+    <string name="tarif_dk">%1$d Min.</string>
+    <string name="tarif_malzeme">Zutaten (1 Portion)</string>
+    <string name="tarif_yapilis">Zubereitung</string>
+    <string name="tarif_ogune_ekle">Zu Mahlzeiten</string>
+    <string name="tarif_kapat">Schließen</string>
+    <string name="tarif_eklendi">Zu Mahlzeiten hinzugefügt: %1$d kcal</string>
+    <string name="tarif_uyari">Dies ist eine allgemeine Empfehlung, kein medizinischer Rat. Bei gesundheitlichen Problemen frage einen Ernährungsberater. Kalorienwerte sind ungefähr.</string>
+    <string name="tarif_dil_notu">Rezepte gibt es vorerst nur auf Türkisch.</string>
+
+    <!-- Menü ve amaç -->
+    <string name="pr_amac">Mein Ziel</string>
+    <string name="pr_amac0">Abnehmen</string>
+    <string name="pr_amac1">Gewicht halten</string>
+    <string name="pr_amac2">Zunehmen</string>
+    <string name="pr_amac3">Fett verbrennen</string>
+    <string name="menu_bugun">Heute</string>
+    <string name="menu_aktivite">Aktivität</string>
+    <string name="menu_tarifler">Rezepte</string>
+    <string name="menu_su">Wasser</string>
+    <string name="menu_kilo">Gewicht</string>
+    <string name="menu_hesabim">Mein Konto</string>
+    <string name="menu_ac">Menü öffnen</string>
+    <string name="menu_yakinda">Dieser Bereich kommt bald</string>
+
+    <!-- Widgetler -->
+    <string name="w_kalori_ad">Kalorienring</string>
+    <string name="w_kalori_acik">Zeigt die heutigen Restkalorien als Ring</string>
+    <string name="w_oneri_ad">Mahlzeitenvorschlag</string>
+    <string name="w_oneri_acik">Zeigt einen passenden Vorschlag und fügt ihn mit einem Tipp hinzu</string>
+    <string name="w_hafta_ad">Wochendiagramm</string>
+    <string name="w_hafta_acik">Zeigt die Kalorien der letzten 7 Tage</string>
+    <string name="w_hizli_ad">Schnell hinzufügen</string>
+    <string name="w_hizli_acik">Mahlzeit per Text oder Foto schnell hinzufügen</string>
+    <string name="w_giris">Zum Anmelden tippen</string>
+    <string name="w_ekle">Zur Liste</string>
+    <string name="w_baska">Anderer Vorschlag</string>
+    <string name="w_eklendi">Hinzugefügt: %1$d kcal</string>
+    <string name="w_hafta_baslik">Letzte 7 Tage</string>
+    <string name="w_hizli_yaz">Was hast du gegessen? Tippe…</string>
+    <string name="w_oneri_detay">%1$d kcal · 1 Portion (%2$d %3$s)</string>
+    <string name="h_baslik">Schnell hinzufügen</string>
+    <string name="h_ipucu">z. B. 2 Eier, 1 Scheibe Brot</string>
+    <string name="h_foto">Foto</string>
+    <string name="h_kaydet">Speichern</string>
+    <string name="h_iptal">Abbrechen</string>
+    <string name="h_bulunamadi">Lebensmittel nicht gefunden: %1$s</string>
 </resources>

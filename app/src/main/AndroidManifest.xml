@@ -52,6 +52,21 @@
             android:name=".SuActivity"
             android:exported="false" />
         <activity
+            android:name=".KiloActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".TarifActivity"
+            android:exported="false" />
+        <activity
+            android:name=".HizliEkleActivity"
+            android:excludeFromRecents="true"
+            android:exported="false"
+            android:launchMode="singleTask"
+            android:taskAffinity=""
+            android:theme="@style/Theme.App.Dialog"
+            android:windowSoftInputMode="stateVisible|adjustResize" />
+        <activity
             android:name=".HaftalikActivity"
             android:exported="false" />
 
@@ -62,6 +77,61 @@
             <intent-filter>
                 <action android:name="android.intent.action.BOOT_COMPLETED" />
             </intent-filter>
+        </receiver>
+
+        <!-- Tartı hatırlatıcı alarmı ve telefon yeniden açılınca tekrar kurma -->
+        <receiver
+            android:name=".kilo.KiloAlici"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+            </intent-filter>
+        </receiver>
+
+        <!-- Ana ekran widgetleri -->
+        <receiver
+            android:name=".widget.KaloriWidget"
+            android:label="@string/w_kalori_ad"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/widget_kalori" />
+        </receiver>
+        <receiver
+            android:name=".widget.OneriWidget"
+            android:label="@string/w_oneri_ad"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/widget_oneri" />
+        </receiver>
+        <receiver
+            android:name=".widget.HaftalikWidget"
+            android:label="@string/w_hafta_ad"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/widget_haftalik" />
+        </receiver>
+        <receiver
+            android:name=".widget.HizliWidget"
+            android:label="@string/w_hizli_ad"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/widget_hizli" />
         </receiver>
 
         <!-- Seçilen uygulama dilinin uygulama kapansa da hatırlanması için -->

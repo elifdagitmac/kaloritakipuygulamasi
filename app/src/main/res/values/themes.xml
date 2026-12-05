@@ -27,4 +27,19 @@
     </style>
 
     <style name="Theme.Kaloritakipuygulamasi" parent="Base.Theme.Kaloritakipuygulamasi" />
+
+    <!-- Widgetten açılan küçük "hızlı ekle" penceresi -->
+    <style name="Theme.App.Dialog" parent="Theme.Material3.DayNight.Dialog">
+        <item name="colorPrimary">@color/ka_ana</item>
+        <item name="colorOnPrimary">@color/ka_ana_ustu</item>
+        <item name="colorSurface">@color/ka_yuzey</item>
+        <item name="colorOnSurface">@color/ka_yazi</item>
+        <item name="colorOutline">@color/ka_cizgi</item>
+        <item name="android:textColorPrimary">@color/ka_yazi</item>
+        <item name="android:textColorSecondary">@color/ka_yazi_soluk</item>
+        <item name="buttonStyle">@style/Widget.App.Button</item>
+        <item name="materialButtonStyle">@style/Widget.App.Button</item>
+        <item name="materialButtonOutlinedStyle">@style/Widget.App.Button.Outlined</item>
+        <item name="textInputOutlinedStyle">@style/Widget.App.TextInput</item>
+    </style>
 </resources>

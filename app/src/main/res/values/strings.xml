@@ -210,4 +210,67 @@
     <string name="su_hatirlatma_acik">Her %1$d saatte bir, %2$02d:00 - %3$02d:00 arasında hatırlatılır.</string>
     <string name="su_hatirlatma_kapali">Hatırlatıcı kapalı.</string>
     <string name="su_bilgi">1 bardak yaklaşık 250 ml kabul edilir. Hedefi yaş, hava ve hareketine göre ayarlayabilirsin.</string>
+
+    <!-- Kilo takibi -->
+    <string name="kilo_su_anki">Şu anki kilon</string>
+    <string name="kilo_deger">%1$s kg</string>
+    <string name="kilo_artti">%1$s kg arttı (ilk tartından beri)</string>
+    <string name="kilo_azaldi">%1$s kg azaldı (ilk tartından beri)</string>
+    <string name="kilo_ayni">İlk tartından beri kilon değişmedi</string>
+    <string name="kilo_giris_ipucu">Bugünkü tartın (kg)</string>
+    <string name="kilo_kaydet">Kaydet</string>
+    <string name="kilo_kaydedildi">Kaydedildi. Günlük kalori hedefin yeni kilona göre güncellendi.</string>
+    <string name="kilo_degisim_baslik">Değişim</string>
+    <string name="kilo_grafik_bos">Grafik için en az 2 tartı gerekir.</string>
+    <string name="kilo_gecmis">Geçmiş</string>
+    <string name="kilo_satir">%1$s: %2$s kg</string>
+    <string name="kilo_gecmis_yok">Henüz tartı kaydı yok.</string>
+    <string name="kilo_hat_baslik">Tartı hatırlatıcısı</string>
+    <string name="kilo_hat_kapali">Hatırlatıcı kapalı.</string>
+    <string name="kilo_hat_haftalik">Her hafta %1$s, saat %2$s</string>
+    <string name="kilo_hat_gunluk">Her gün, saat %1$s</string>
+    <string name="kilo_haftada">Haftada bir</string>
+    <string name="kilo_her_gun">Her gün</string>
+    <string name="kilo_gun_sec">Gün seç</string>
+    <string name="kilo_bildirim_baslik">Tartı zamanı</string>
+    <string name="kilo_bildirim_metin">Bugünkü tartını girmeyi unutma.</string>
+    <string name="kilo_kanal">Tartı hatırlatıcı</string>
+    <string name="kilo_bilgi">En doğru sonuç için her seferinde aynı saatte, sabah aç karnına tartıl.</string>
+
+    <!-- Tarifler -->
+    <string name="tarif_ver">Kilo ver</string>
+    <string name="tarif_al">Kilo al</string>
+    <string name="tarif_yak">Yağ yak</string>
+    <string name="tarif_kcal">%1$d kcal</string>
+    <string name="tarif_dk">%1$d dk</string>
+    <string name="tarif_malzeme">Malzemeler (1 porsiyon)</string>
+    <string name="tarif_yapilis">Yapılışı</string>
+    <string name="tarif_ogune_ekle">Öğüne ekle</string>
+    <string name="tarif_kapat">Kapat</string>
+    <string name="tarif_eklendi">Öğüne eklendi: %1$d kcal</string>
+    <string name="tarif_uyari">Genel bir öneridir, tıbbi tavsiye değildir. Özel bir sağlık durumun varsa bir diyetisyene danış. Kalori değerleri yaklaşıktır.</string>
+    <string name="tarif_dil_notu">Tarifler şimdilik sadece Türkçe.</string>
+
+    <!-- Widgetler -->
+    <string name="w_kalori_ad">Kalori halkası</string>
+    <string name="w_kalori_acik">Bugünkü kalan kalorini halka olarak gösterir</string>
+    <string name="w_oneri_ad">Öğün önerisi</string>
+    <string name="w_oneri_acik">Sana uygun öğün önerisini gösterir ve tek dokunuşla ekler</string>
+    <string name="w_hafta_ad">Haftalık grafik</string>
+    <string name="w_hafta_acik">Son 7 günün kalorisini gösterir</string>
+    <string name="w_hizli_ad">Hızlı ekle</string>
+    <string name="w_hizli_acik">Yazarak veya fotoğrafla hızlıca öğün ekler</string>
+    <string name="w_giris">Giriş yapmak için dokun</string>
+    <string name="w_ekle">Listeme ekle</string>
+    <string name="w_baska">Başka öner</string>
+    <string name="w_eklendi">Eklendi: %1$d kcal</string>
+    <string name="w_hafta_baslik">Son 7 gün</string>
+    <string name="w_hizli_yaz">Ne yedin? Yaz…</string>
+    <string name="w_oneri_detay">%1$d kcal · 1 porsiyon (%2$d %3$s)</string>
+    <string name="h_baslik">Hızlı ekle</string>
+    <string name="h_ipucu">Örn: 2 yumurta, 1 dilim ekmek</string>
+    <string name="h_foto">Fotoğraf</string>
+    <string name="h_kaydet">Kaydet</string>
+    <string name="h_iptal">İptal</string>
+    <string name="h_bulunamadi">Besin bulunamadı: %1$s</string>
 </resources>
