@@ -136,12 +136,39 @@
     <string name="ka_yeme_saati">Essenszeit: %1$s</string>
     <string name="ka_oneri_kcal">%1$d kcal</string>
     <string name="ka_oneri_porsiyon">1 Portion · %1$d %2$s</string>
-    <string name="menu_bugun">Heute</string>
-    <string name="menu_aktivite">Aktivität</string>
-    <string name="menu_tarifler">Rezepte</string>
-    <string name="menu_su">Wasser-Tracker</string>
-    <string name="menu_kilo">Gewichts-Tracker</string>
-    <string name="menu_hesabim">Mein Konto</string>
-    <string name="menu_ac">Menü öffnen</string>
-    <string name="menu_yakinda">Dieser Bereich kommt bald</string>
+
+    <!-- Aktivite ekrani -->
+    <string name="akt_oneri_baslik">Vorschlag für heute</string>
+    <string name="akt_yaptim">Erledigt</string>
+    <string name="akt_baska">Anderen vorschlagen</string>
+    <string name="akt_bugun_baslik">Heute verbrannt</string>
+    <string name="akt_bugun_yok">Noch keine Aktivität. Mach den ersten Schritt!</string>
+    <string name="akt_sure">%1$d Min.</string>
+    <string name="akt_kcal">ca. %1$d kcal</string>
+    <string name="akt_kaydedildi">Super! Du hast ca. %1$d kcal verbrannt</string>
+    <string name="akt_satir">• %1$s: %2$d Min., ca. %3$d kcal</string>
+    <string name="akt_uyari">Dies ist eine allgemeine Empfehlung, kein medizinischer Rat. Bei gesundheitlichen Problemen frage vorher deinen Arzt. Kalorienwerte sind ungefähr.</string>
+    <string name="akt_not0">Hilft beim Abnehmen. Bleib in einem Tempo, bei dem du noch sprechen kannst.</string>
+    <string name="akt_not1">Ideal, um fit zu bleiben. Regelmäßigkeit reicht.</string>
+    <string name="akt_not2">Hilft beim Muskelaufbau. Iss genug.</string>
+    <string name="akt_not3">Eine gute Wahl zum Fettverbrennen. Steigere das Tempo langsam.</string>
+    <string name="akt_0">Zügiges Gehen</string>
+    <string name="akt_1">Gemütlicher Spaziergang</string>
+    <string name="akt_2">Leichtes Joggen</string>
+    <string name="akt_3">Laufen</string>
+    <string name="akt_4">Radfahren</string>
+    <string name="akt_5">Schwimmen</string>
+    <string name="akt_6">Seilspringen</string>
+    <string name="akt_7">Intervalltraining</string>
+    <string name="akt_8">Tanzen</string>
+    <string name="akt_9">Treppensteigen</string>
+    <string name="akt_10">Yoga</string>
+    <string name="akt_11">Pilates</string>
+    <string name="akt_12">Dehnen</string>
+    <string name="akt_13">Ganzkörpertraining</string>
+    <string name="akt_14">Krafttraining</string>
+    <string name="akt_15">Kniebeugen und Liegestütze</string>
+    <string name="akt_16">Plank und Bauch</string>
+    <string name="akt_17">Widerstandsband-Training</string>
+    <string name="akt_18">Kurzer Spaziergang</string>
 </resources>

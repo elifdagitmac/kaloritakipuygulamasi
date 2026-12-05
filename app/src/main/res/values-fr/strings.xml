@@ -136,12 +136,39 @@
     <string name="ka_yeme_saati">Heure du repas : %1$s</string>
     <string name="ka_oneri_kcal">%1$d kcal</string>
     <string name="ka_oneri_porsiyon">1 portion · %1$d %2$s</string>
-    <string name="menu_bugun">Aujourd’hui</string>
-    <string name="menu_aktivite">Activité</string>
-    <string name="menu_tarifler">Recettes</string>
-    <string name="menu_su">Suivi de l\'eau</string>
-    <string name="menu_kilo">Suivi du poids</string>
-    <string name="menu_hesabim">Mon compte</string>
-    <string name="menu_ac">Ouvrir le menu</string>
-    <string name="menu_yakinda">Cette section arrive bientôt</string>
+
+    <!-- Aktivite ekrani -->
+    <string name="akt_oneri_baslik">Suggestion du jour</string>
+    <string name="akt_yaptim">Fait</string>
+    <string name="akt_baska">Proposer autre chose</string>
+    <string name="akt_bugun_baslik">Brûlé aujourd\'hui</string>
+    <string name="akt_bugun_yok">Pas encore d\'activité. Fais le premier pas !</string>
+    <string name="akt_sure">%1$d min</string>
+    <string name="akt_kcal">environ %1$d kcal</string>
+    <string name="akt_kaydedildi">Bravo ! Tu as brûlé environ %1$d kcal</string>
+    <string name="akt_satir">• %1$s : %2$d min, environ %3$d kcal</string>
+    <string name="akt_uyari">Ceci est une suggestion générale, pas un avis médical. En cas de problème de santé, demande d\'abord à ton médecin. Les calories sont approximatives.</string>
+    <string name="akt_not0">T\'aide à perdre du poids. Garde un rythme où tu peux encore parler.</string>
+    <string name="akt_not1">Idéal pour garder la forme. Sois régulier.</string>
+    <string name="akt_not2">Aide à prendre du muscle. Pense à bien manger.</string>
+    <string name="akt_not3">Un bon choix pour brûler les graisses. Augmente le rythme doucement.</string>
+    <string name="akt_0">Marche rapide</string>
+    <string name="akt_1">Marche tranquille</string>
+    <string name="akt_2">Jogging léger</string>
+    <string name="akt_3">Course à pied</string>
+    <string name="akt_4">Vélo</string>
+    <string name="akt_5">Natation</string>
+    <string name="akt_6">Corde à sauter</string>
+    <string name="akt_7">Entraînement fractionné</string>
+    <string name="akt_8">Danse</string>
+    <string name="akt_9">Montée d\'escaliers</string>
+    <string name="akt_10">Yoga</string>
+    <string name="akt_11">Pilates</string>
+    <string name="akt_12">Étirements</string>
+    <string name="akt_13">Entraînement complet</string>
+    <string name="akt_14">Musculation</string>
+    <string name="akt_15">Squats et pompes</string>
+    <string name="akt_16">Gainage et abdos</string>
+    <string name="akt_17">Entraînement avec élastique</string>
+    <string name="akt_18">Courte marche</string>
 </resources>

@@ -43,6 +43,9 @@
             android:exported="false"
             android:windowSoftInputMode="adjustResize" />
         <activity
+            android:name=".AktiviteActivity"
+            android:exported="false" />
+        <activity
             android:name=".HaftalikActivity"
             android:exported="false" />
 

@@ -149,4 +149,39 @@
     <string name="menu_hesabim">Hesabım</string>
     <string name="menu_ac">Menüyü aç</string>
     <string name="menu_yakinda">Bu bölüm çok yakında geliyor</string>
+
+    <!-- Aktivite ekrani -->
+    <string name="akt_oneri_baslik">Bugünün önerisi</string>
+    <string name="akt_yaptim">Yaptım</string>
+    <string name="akt_baska">Başka bir şey öner</string>
+    <string name="akt_bugun_baslik">Bugün yaktığın</string>
+    <string name="akt_bugun_yok">Henüz aktivite yok. İlk adımı at!</string>
+    <string name="akt_sure">%1$d dk</string>
+    <string name="akt_kcal">yaklaşık %1$d kcal</string>
+    <string name="akt_kaydedildi">Harika! Yaklaşık %1$d kcal yaktın</string>
+    <string name="akt_satir">• %1$s: %2$d dk, yaklaşık %3$d kcal</string>
+    <string name="akt_uyari">Genel bir öneridir, tıbbi tavsiye değildir. Rahatsızlığın varsa başlamadan önce doktoruna danış. Kalori değerleri yaklaşıktır.</string>
+    <string name="akt_not0">Kilo vermene yardımcı olur. Rahatça konuşabileceğin bir tempoda yap.</string>
+    <string name="akt_not1">Formunu korumak için ideal. Düzenli yapman yeterli.</string>
+    <string name="akt_not2">Kas yapmana ve güçlenmene yardımcı olur. Yeterince yemeyi unutma.</string>
+    <string name="akt_not3">Yağ yakmak için güzel bir seçim. Tempoyu yavaş yavaş artır.</string>
+    <string name="akt_0">Tempolu yürüyüş</string>
+    <string name="akt_1">Rahat yürüyüş</string>
+    <string name="akt_2">Hafif koşu</string>
+    <string name="akt_3">Koşu</string>
+    <string name="akt_4">Bisiklet</string>
+    <string name="akt_5">Yüzme</string>
+    <string name="akt_6">İp atlama</string>
+    <string name="akt_7">İnterval antrenmanı</string>
+    <string name="akt_8">Dans</string>
+    <string name="akt_9">Merdiven çıkma</string>
+    <string name="akt_10">Yoga</string>
+    <string name="akt_11">Pilates</string>
+    <string name="akt_12">Esneme</string>
+    <string name="akt_13">Full body antrenman</string>
+    <string name="akt_14">Ağırlık antrenmanı</string>
+    <string name="akt_15">Squat ve şınav</string>
+    <string name="akt_16">Plank ve karın</string>
+    <string name="akt_17">Direnç bandı çalışması</string>
+    <string name="akt_18">Kısa yürüyüş</string>
 </resources>

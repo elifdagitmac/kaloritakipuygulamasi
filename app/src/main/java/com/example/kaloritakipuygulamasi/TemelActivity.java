@@ -106,13 +106,17 @@ public abstract class TemelActivity extends AppCompatActivity {
                 startActivity(i);
             }
         });
-        int[] yakinda = {R.id.menuAktivite, R.id.menuTarif, R.id.menuSu, R.id.menuKilo};
+        int[] yakinda = {R.id.menuTarif, R.id.menuSu, R.id.menuKilo};
         for (int id : yakinda) {
             findViewById(id).setOnClickListener(v -> {
                 cekmece.closeDrawer(GravityCompat.START);
                 Toast.makeText(this, R.string.menu_yakinda, Toast.LENGTH_SHORT).show();
             });
         }
+        findViewById(R.id.menuAktivite).setOnClickListener(v -> {
+            cekmece.closeDrawer(GravityCompat.START);
+            if (!(this instanceof AktiviteActivity)) startActivity(new Intent(this, AktiviteActivity.class));
+        });
         findViewById(R.id.menuHesap).setOnClickListener(v -> {
             cekmece.closeDrawer(GravityCompat.START);
             startActivity(new Intent(this, ProfilActivity.class));

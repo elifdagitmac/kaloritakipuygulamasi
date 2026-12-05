@@ -136,12 +136,39 @@
     <string name="ka_yeme_saati">Meal time: %1$s</string>
     <string name="ka_oneri_kcal">%1$d kcal</string>
     <string name="ka_oneri_porsiyon">1 serving · %1$d %2$s</string>
-    <string name="menu_bugun">Today</string>
-    <string name="menu_aktivite">Activity</string>
-    <string name="menu_tarifler">Recipes</string>
-    <string name="menu_su">Water tracker</string>
-    <string name="menu_kilo">Weight tracker</string>
-    <string name="menu_hesabim">My account</string>
-    <string name="menu_ac">Open menu</string>
-    <string name="menu_yakinda">This section is coming soon</string>
+
+    <!-- Aktivite ekrani -->
+    <string name="akt_oneri_baslik">Today\'s suggestion</string>
+    <string name="akt_yaptim">Done</string>
+    <string name="akt_baska">Suggest another</string>
+    <string name="akt_bugun_baslik">Burned today</string>
+    <string name="akt_bugun_yok">No activity yet. Take the first step!</string>
+    <string name="akt_sure">%1$d min</string>
+    <string name="akt_kcal">about %1$d kcal</string>
+    <string name="akt_kaydedildi">Great! You burned about %1$d kcal</string>
+    <string name="akt_satir">• %1$s: %2$d min, about %3$d kcal</string>
+    <string name="akt_uyari">This is a general suggestion, not medical advice. If you have a health condition, ask your doctor first. Calorie values are approximate.</string>
+    <string name="akt_not0">Helps you lose weight. Keep a pace where you can still talk.</string>
+    <string name="akt_not1">Great for staying in shape. Just be regular.</string>
+    <string name="akt_not2">Helps you build muscle and get stronger. Remember to eat enough.</string>
+    <string name="akt_not3">A good choice for burning fat. Raise the pace slowly.</string>
+    <string name="akt_0">Brisk walk</string>
+    <string name="akt_1">Easy walk</string>
+    <string name="akt_2">Light jog</string>
+    <string name="akt_3">Running</string>
+    <string name="akt_4">Cycling</string>
+    <string name="akt_5">Swimming</string>
+    <string name="akt_6">Jump rope</string>
+    <string name="akt_7">Interval training</string>
+    <string name="akt_8">Dancing</string>
+    <string name="akt_9">Stair climbing</string>
+    <string name="akt_10">Yoga</string>
+    <string name="akt_11">Pilates</string>
+    <string name="akt_12">Stretching</string>
+    <string name="akt_13">Full body workout</string>
+    <string name="akt_14">Weight training</string>
+    <string name="akt_15">Squats and push-ups</string>
+    <string name="akt_16">Plank and abs</string>
+    <string name="akt_17">Resistance band workout</string>
+    <string name="akt_18">Short walk</string>
 </resources>

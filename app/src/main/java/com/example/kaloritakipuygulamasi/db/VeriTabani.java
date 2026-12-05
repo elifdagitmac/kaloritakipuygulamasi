@@ -24,6 +24,7 @@ public class VeriTabani extends SQLiteOpenHelper {
     public static final String TABLO_SAGLIK = "saglik";
     public static final String TABLO_ISIM = "besin_isim";
     public static final String TABLO_ONERI = "oneri_hak";
+    public static final String TABLO_AKTIVITE = "aktivite_kaydi";
 
     private final Context baglam;
 
@@ -37,7 +38,7 @@ public class VeriTabani extends SQLiteOpenHelper {
     }
 
     private VeriTabani(Context context) {
-        super(context, "kalori_takip.db", null, 10);
+        super(context, "kalori_takip.db", null, 11);
         baglam = context;
     }
 
@@ -78,6 +79,7 @@ public class VeriTabani extends SQLiteOpenHelper {
         kullaniciTablosunuOlustur(db);
         profilTablolariniOlustur(db);
         oneriTablolariniOlustur(db);
+        aktiviteTablosunuOlustur(db);
         besinleriYukle(db);
     }
 
@@ -146,7 +148,23 @@ public class VeriTabani extends SQLiteOpenHelper {
             // 9 -> 10: kullanıcının amacı (kilo ver / koru / al / yağ yak); mevcut profiller "koru" olur, veri silinmez
             db.execSQL("ALTER TABLE " + TABLO_PROFIL + " ADD COLUMN amac INTEGER NOT NULL DEFAULT 1");
         }
+        if (eski < 11) {
+            // 10 -> 11: yapılan aktiviteler (yeni tablo, eski veriye dokunulmaz)
+            aktiviteTablosunuOlustur(db);
+        }
         besinleriYukle(db);
+    }
+
+    // Kullanıcının "yaptım" dediği aktiviteler
+    private void aktiviteTablosunuOlustur(SQLiteDatabase db) {
+        db.execSQL("CREATE TABLE IF NOT EXISTS " + TABLO_AKTIVITE + " ("
+                + "id INTEGER PRIMARY KEY AUTOINCREMENT, "
+                + "kullanici_id INTEGER NOT NULL, "
+                + "tarih TEXT NOT NULL, "
+                + "aktivite_kodu INTEGER NOT NULL, "
+                + "sure_dk INTEGER NOT NULL, "
+                + "kalori INTEGER NOT NULL)");
+        db.execSQL("CREATE INDEX IF NOT EXISTS idx_aktivite_gun ON " + TABLO_AKTIVITE + "(kullanici_id, tarih)");
     }
 
     private boolean kolonVarMi(SQLiteDatabase db, String tablo, String kolon) {
