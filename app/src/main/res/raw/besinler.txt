@@ -1,210 +1,210 @@
 # bolge|kategori|porsiyon|kcal100|tr|en|de|fr|es
 ev|S|150|52|elma|apple|Apfel|pomme|manzana
-ev|S|120|89|muz|banana|Banane|banane|plátano
-ev|S|130|47|portakal|orange|Orange|orange|naranja
-ev|S|100|69|üzüm|grape|Traube|raisin|uva
-ev|S|100|32|çilek|strawberry|Erdbeere|fraise|fresa
-ev|S|200|30|karpuz|watermelon|Wassermelone|pastèque|sandía
+ev|S|150|89|muz|banana|Banane|banane|plátano
+ev|S|150|47|portakal|orange|Orange|orange|naranja
+ev|S|150|69|üzüm|grape|Traube|raisin|uva
+ev|S|150|32|çilek|strawberry|Erdbeere|fraise|fresa
+ev|S|150|30|karpuz|watermelon|Wassermelone|pastèque|sandía
 ev|S|150|39|şeftali|peach|Pfirsich|pêche|melocotón
 ev|S|150|57|armut|pear|Birne|poire|pera
-ev|S|200|34|kavun|melon|Honigmelone|melon|melón
-ev|S|80|53|mandalina|mandarin|Mandarine|mandarine|mandarina
-ev|S|70|61|kivi|kiwi|Kiwi|kiwi|kiwi
-ev|S|100|63|kiraz|cherry|Kirsche|cerise|cereza
-ev|S|180|60|mango|mango|Mango|mangue|mango
-ev|S|200|50|ananas|pineapple|Ananas|ananas|piña
-ev|S|100|50|nar|pomegranate|Granatapfel|grenade|granada
-ev|S|100|74|incir|fig|Feige|figue|higo
-ev|S|120|29|greyfurt|grapefruit|Grapefruit|pamplemousse|pomelo
-ev|S|60|47|limon|lemon|Zitrone|citron|limón
-ev|S|100|57|yaban mersini|blueberry|Heidelbeere|myrtille|arándano
-ev|S|100|52|ahududu|raspberry|Himbeere|framboise|frambuesa
-ev|S|100|43|böğürtlen|blackberry|Brombeere|mûre|mora
-ev|S|60|50|kayısı|apricot|Aprikose|abricot|albaricoque
-ev|S|70|46|erik|plum|Pflaume|prune|ciruela
-ev|S|100|160|avokado|avocado|Avocado|avocat|aguacate
+ev|S|150|34|kavun|melon|Honigmelone|melon|melón
+ev|S|150|53|mandalina|mandarin|Mandarine|mandarine|mandarina
+ev|S|150|61|kivi|kiwi|Kiwi|kiwi|kiwi
+ev|S|150|63|kiraz|cherry|Kirsche|cerise|cereza
+ev|S|150|60|mango|mango|Mango|mangue|mango
+ev|S|150|50|ananas|pineapple|Ananas|ananas|piña
+ev|S|150|50|nar|pomegranate|Granatapfel|grenade|granada
+ev|S|150|74|incir|fig|Feige|figue|higo
+ev|S|150|29|greyfurt|grapefruit|Grapefruit|pamplemousse|pomelo
+ev|S|150|47|limon|lemon|Zitrone|citron|limón
+ev|S|150|57|yaban mersini|blueberry|Heidelbeere|myrtille|arándano
+ev|S|150|52|ahududu|raspberry|Himbeere|framboise|frambuesa
+ev|S|150|43|böğürtlen|blackberry|Brombeere|mûre|mora
+ev|S|150|50|kayısı|apricot|Aprikose|abricot|albaricoque
+ev|S|150|46|erik|plum|Pflaume|prune|ciruela
+ev|S|150|160|avokado|avocado|Avocado|avocat|aguacate
 ev|S|150|50|papaya|papaya|Papaya|papaye|papaya
 ev|S|150|60|hindistancevizi|coconut|Kokosnuss|noix de coco|coco
-ev|S|100|70|hurma|date fruit|Dattel|datte|dátil
-ev|S|100|35|ayva|quince|Quitte|coing|membrillo
-ev|S|100|44|dut|mulberry|Maulbeere|mûre blanche|mora blanca
-ev|S|100|60|liçi|lychee|Litschi|litchi|lichi
-ev|S|120|60|ejder meyvesi|dragon fruit|Drachenfrucht|fruit du dragon|pitahaya
-ev|S|100|75|tutku meyvesi|passion fruit|Maracuja|fruit de la passion|maracuyá
-ev|S|100|66|hurma meyvesi|persimmon|Kaki|kaki|caqui
-ev|S|30|300|kuru üzüm|raisins|Rosinen|raisins secs|pasas
-ev|S|30|241|kuru kayısı|dried apricot|getrocknete Aprikose|abricot sec|orejón
-ev|S|30|209|kuru incir|dried fig|getrocknete Feige|figue sèche|higo seco
-ev|S|30|325|kuru erik|prune|Trockenpflaume|pruneau|ciruela pasa
-ev|S|100|41|havuç|carrot|Karotte|carotte|zanahoria
-ev|S|100|18|domates|tomato|Tomate|tomate|tomate
-ev|S|100|15|salatalık|cucumber|Gurke|concombre|pepino
+ev|S|150|70|hurma|date fruit|Dattel|datte|dátil
+ev|S|150|35|ayva|quince|Quitte|coing|membrillo
+ev|S|150|44|dut|mulberry|Maulbeere|mûre blanche|mora blanca
+ev|S|150|60|liçi|lychee|Litschi|litchi|lichi
+ev|S|150|60|ejder meyvesi|dragon fruit|Drachenfrucht|fruit du dragon|pitahaya
+ev|S|150|75|tutku meyvesi|passion fruit|Maracuja|fruit de la passion|maracuyá
+ev|S|150|66|hurma meyvesi|persimmon|Kaki|kaki|caqui
+ev|S|150|300|kuru üzüm|raisins|Rosinen|raisins secs|pasas
+ev|S|150|241|kuru kayısı|dried apricot|getrocknete Aprikose|abricot sec|orejón
+ev|S|150|209|kuru incir|dried fig|getrocknete Feige|figue sèche|higo seco
+ev|S|150|325|kuru erik|prune|Trockenpflaume|pruneau|ciruela pasa
+ev|S|150|41|havuç|carrot|Karotte|carotte|zanahoria
+ev|S|150|18|domates|tomato|Tomate|tomate|tomate
+ev|S|150|15|salatalık|cucumber|Gurke|concombre|pepino
 ev|S|150|77|patates|potato|Kartoffel|pomme de terre|patata
-ev|S|100|86|tatlı patates|sweet potato|Süßkartoffel|patate douce|batata
-ev|S|100|23|ıspanak|spinach|Spinat|épinards|espinacas
-ev|S|100|34|brokoli|broccoli|Brokkoli|brocoli|brócoli
-ev|S|100|25|karnabahar|cauliflower|Blumenkohl|chou-fleur|coliflor
-ev|S|100|25|lahana|cabbage|Kohl|chou|col
-ev|S|100|27|marul|lettuce|Kopfsalat|laitue|lechuga
-ev|S|100|29|biber|bell pepper|Paprika|poivron|pimiento
-ev|S|100|25|patlıcan|eggplant|Aubergine|aubergine|berenjena
-ev|S|100|17|kabak|zucchini|Zucchini|courgette|calabacín
-ev|S|100|40|soğan|onion|Zwiebel|oignon|cebolla
-ev|S|10|149|sarımsak|garlic|Knoblauch|ail|ajo
-ev|S|100|31|mantar|mushroom|Champignon|champignon|champiñón
+ev|S|150|86|tatlı patates|sweet potato|Süßkartoffel|patate douce|batata
+ev|S|150|23|ıspanak|spinach|Spinat|épinards|espinacas
+ev|S|150|34|brokoli|broccoli|Brokkoli|brocoli|brócoli
+ev|S|150|25|karnabahar|cauliflower|Blumenkohl|chou-fleur|coliflor
+ev|S|150|25|lahana|cabbage|Kohl|chou|col
+ev|S|150|27|marul|lettuce|Kopfsalat|laitue|lechuga
+ev|S|150|29|biber|bell pepper|Paprika|poivron|pimiento
+ev|S|150|25|patlıcan|eggplant|Aubergine|aubergine|berenjena
+ev|S|150|17|kabak|zucchini|Zucchini|courgette|calabacín
+ev|S|150|40|soğan|onion|Zwiebel|oignon|cebolla
+ev|S|150|149|sarımsak|garlic|Knoblauch|ail|ajo
+ev|S|150|31|mantar|mushroom|Champignon|champignon|champiñón
 ev|S|150|96|mısır|corn|Mais|maïs|maíz
-ev|S|100|81|bezelye|peas|Erbsen|petits pois|guisantes
-ev|S|100|31|yeşil fasulye|green beans|grüne Bohnen|haricots verts|judías verdes
-ev|S|100|16|kereviz|celery|Sellerie|céleri|apio
-ev|S|100|43|pancar|beetroot|Rote Bete|betterave|remolacha
-ev|S|100|20|asma yaprağı|vine leaves|Weinblätter|feuilles de vigne|hojas de parra
-ev|S|100|14|turp|radish|Radieschen|radis|rábano
-ev|S|100|31|pırasa|leek|Lauch|poireau|puerro
-ev|S|100|20|kuşkonmaz|asparagus|Spargel|asperge|espárrago
-ev|S|100|17|roka|arugula|Rucola|roquette|rúcula
-ev|S|100|40|bamya|okra|Okra|gombo|quimbombó
+ev|S|150|81|bezelye|peas|Erbsen|petits pois|guisantes
+ev|S|150|31|yeşil fasulye|green beans|grüne Bohnen|haricots verts|judías verdes
+ev|S|150|16|kereviz|celery|Sellerie|céleri|apio
+ev|S|150|43|pancar|beetroot|Rote Bete|betterave|remolacha
+ev|S|150|20|asma yaprağı|vine leaves|Weinblätter|feuilles de vigne|hojas de parra
+ev|S|150|14|turp|radish|Radieschen|radis|rábano
+ev|S|150|31|pırasa|leek|Lauch|poireau|puerro
+ev|S|150|20|kuşkonmaz|asparagus|Spargel|asperge|espárrago
+ev|S|150|17|roka|arugula|Rucola|roquette|rúcula
+ev|S|150|40|bamya|okra|Okra|gombo|quimbombó
 ev|S|150|30|salata|green salad|gemischter Salat|salade verte|ensalada mixta
-ev|S|30|628|fındık|hazelnut|Haselnuss|noisette|avellana
-ev|S|30|579|badem|almond|Mandel|amande|almendra
-ev|S|30|654|ceviz|walnut|Walnuss|noix|nuez
-ev|S|30|553|kaju|cashew|Cashewnuss|noix de cajou|anacardo
-ev|S|30|567|fıstık|peanut|Erdnuss|cacahuète|cacahuete
-ev|S|30|562|antep fıstığı|pistachio|Pistazie|pistache|pistacho
-ev|S|30|364|leblebi|roasted chickpeas|geröstete Kichererbsen|pois chiches grillés|garbanzos tostados
-ev|S|30|573|ay çekirdeği|sunflower seeds|Sonnenblumenkerne|graines de tournesol|pipas de girasol
-ev|S|30|559|kabak çekirdeği|pumpkin seeds|Kürbiskerne|graines de courge|pipas de calabaza
-ev|S|15|588|fıstık ezmesi|peanut butter|Erdnussbutter|beurre de cacahuète|mantequilla de cacahuete
-ev|S|30|386|granola|granola|Müsli|granola|granola
-ev|S|30|110|patlamış mısır|popcorn|Popcorn|pop-corn|palomitas
-ev|S|30|536|cips|potato chips|Kartoffelchips|chips|patatas fritas de bolsa
-ev|S|30|400|kraker|crackers|Cracker|crackers|galletas saladas
-ev|S|30|450|bisküvi|biscuit|Keks|biscuit|galleta
-ev|S|25|535|çikolata|chocolate|Schokolade|chocolat|chocolate
-ev|S|25|546|sütlü çikolata|milk chocolate|Vollmilchschokolade|chocolat au lait|chocolate con leche
-ev|S|25|598|bitter çikolata|dark chocolate|Zartbitterschokolade|chocolat noir|chocolate negro
-ev|S|60|420|kek|cake|Kuchen|gâteau|bizcocho
-ev|S|20|250|reçel|jam|Marmelade|confiture|mermelada
-ev|S|15|304|bal|honey|Honig|miel|miel
-ev|S|10|717|tereyağı|butter|Butter|beurre|mantequilla
-ev|S|10|884|zeytinyağı|olive oil|Olivenöl|huile d'olive|aceite de oliva
-ev|S|10|145|zeytin|olive|Olive|olive|aceituna
-ev|S|15|300|nutella|chocolate hazelnut spread|Nuss-Nougat-Creme|pâte à tartiner|crema de cacao
-ev|K|50|155|yumurta|egg|Ei|œuf|huevo
-ev|K|100|154|omlet|omelette|Omelett|omelette|tortilla francesa
-ev|K|50|132|haşlanmış yumurta|boiled egg|gekochtes Ei|œuf dur|huevo cocido
-ev|K|60|265|ekmek|bread|Brot|pain|pan
-ev|K|60|247|tam buğday ekmeği|whole wheat bread|Vollkornbrot|pain complet|pan integral
-ev|K|120|270|tost|toasted sandwich|Toast|croque-monsieur|sándwich mixto
+ev|S|150|628|fındık|hazelnut|Haselnuss|noisette|avellana
+ev|S|150|579|badem|almond|Mandel|amande|almendra
+ev|S|150|654|ceviz|walnut|Walnuss|noix|nuez
+ev|S|150|553|kaju|cashew|Cashewnuss|noix de cajou|anacardo
+ev|S|150|567|fıstık|peanut|Erdnuss|cacahuète|cacahuete
+ev|S|150|562|antep fıstığı|pistachio|Pistazie|pistache|pistacho
+ev|S|150|364|leblebi|roasted chickpeas|geröstete Kichererbsen|pois chiches grillés|garbanzos tostados
+ev|S|150|573|ay çekirdeği|sunflower seeds|Sonnenblumenkerne|graines de tournesol|pipas de girasol
+ev|S|150|559|kabak çekirdeği|pumpkin seeds|Kürbiskerne|graines de courge|pipas de calabaza
+ev|S|150|588|fıstık ezmesi|peanut butter|Erdnussbutter|beurre de cacahuète|mantequilla de cacahuete
+ev|S|150|386|granola|granola|Müsli|granola|granola
+ev|S|150|110|patlamış mısır|popcorn|Popcorn|pop-corn|palomitas
+ev|S|150|536|cips|potato chips|Kartoffelchips|chips|patatas fritas de bolsa
+ev|S|150|400|kraker|crackers|Cracker|crackers|galletas saladas
+ev|S|150|450|bisküvi|biscuit|Keks|biscuit|galleta
+ev|S|150|535|çikolata|chocolate|Schokolade|chocolat|chocolate
+ev|S|150|546|sütlü çikolata|milk chocolate|Vollmilchschokolade|chocolat au lait|chocolate con leche
+ev|S|150|598|bitter çikolata|dark chocolate|Zartbitterschokolade|chocolat noir|chocolate negro
+ev|S|150|420|kek|cake|Kuchen|gâteau|bizcocho
+ev|S|150|250|reçel|jam|Marmelade|confiture|mermelada
+ev|S|150|304|bal|honey|Honig|miel|miel
+ev|S|150|717|tereyağı|butter|Butter|beurre|mantequilla
+ev|S|150|884|zeytinyağı|olive oil|Olivenöl|huile d'olive|aceite de oliva
+ev|S|150|145|zeytin|olive|Olive|olive|aceituna
+ev|S|150|300|nutella|chocolate hazelnut spread|Nuss-Nougat-Creme|pâte à tartiner|crema de cacao
+ev|K|150|155|yumurta|egg|Ei|œuf|huevo
+ev|K|150|154|omlet|omelette|Omelett|omelette|tortilla francesa
+ev|K|150|132|haşlanmış yumurta|boiled egg|gekochtes Ei|œuf dur|huevo cocido
+ev|K|150|265|ekmek|bread|Brot|pain|pan
+ev|K|150|247|tam buğday ekmeği|whole wheat bread|Vollkornbrot|pain complet|pan integral
+ev|K|150|270|tost|toasted sandwich|Toast|croque-monsieur|sándwich mixto
 ev|K|150|61|yoğurt|yogurt|Joghurt|yaourt|yogur
 ev|K|150|59|meyveli yoğurt|fruit yogurt|Fruchtjoghurt|yaourt aux fruits|yogur de frutas
-ev|K|40|379|yulaf ezmesi|oats|Haferflocken|flocons d'avoine|copos de avena
-ev|K|200|71|yulaf lapası|oatmeal porridge|Haferbrei|porridge|gachas de avena
-ev|K|30|380|mısır gevreği|corn flakes|Cornflakes|corn flakes|copos de maíz
-ev|K|100|230|pankek|pancakes|Pfannkuchen|pancakes|tortitas
-ev|K|100|290|waffle|waffle|Waffel|gaufre|gofre
-ev|K|80|350|kruvasan|croissant|Croissant|croissant|croissant
-ev|K|30|264|beyaz peynir|feta cheese|Feta|feta|queso feta
-ev|K|30|330|kaşar|yellow cheese|Gouda|fromage jaune|queso amarillo
-ev|K|30|402|çedar peyniri|cheddar|Cheddar|cheddar|queso cheddar
-ev|K|30|300|mozzarella|mozzarella|Mozzarella|mozzarella|mozzarella
-ev|K|30|356|parmesan|parmesan|Parmesan|parmesan|parmesano
-ev|K|30|250|lor peyniri|cottage cheese|Hüttenkäse|fromage blanc|requesón
-ev|A|100|165|tavuk|chicken|Hähnchen|poulet|pollo
-ev|A|100|239|kızarmış tavuk|fried chicken|Brathähnchen|poulet frit|pollo frito
-ev|A|120|140|balık|fish|Fisch|poisson|pescado
-ev|A|120|208|somon|salmon|Lachs|saumon|salmón
-ev|A|100|116|ton balığı|tuna|Thunfisch|thon|atún
-ev|A|100|230|köfte|meatballs|Frikadellen|boulettes|albóndigas
+ev|K|150|379|yulaf ezmesi|oats|Haferflocken|flocons d'avoine|copos de avena
+ev|K|150|71|yulaf lapası|oatmeal porridge|Haferbrei|porridge|gachas de avena
+ev|K|150|380|mısır gevreği|corn flakes|Cornflakes|corn flakes|copos de maíz
+ev|K|150|230|pankek|pancakes|Pfannkuchen|pancakes|tortitas
+ev|K|150|290|waffle|waffle|Waffel|gaufre|gofre
+ev|K|150|350|kruvasan|croissant|Croissant|croissant|croissant
+ev|K|150|264|beyaz peynir|feta cheese|Feta|feta|queso feta
+ev|K|150|330|kaşar|yellow cheese|Gouda|fromage jaune|queso amarillo
+ev|K|150|402|çedar peyniri|cheddar|Cheddar|cheddar|queso cheddar
+ev|K|150|300|mozzarella|mozzarella|Mozzarella|mozzarella|mozzarella
+ev|K|150|356|parmesan|parmesan|Parmesan|parmesan|parmesano
+ev|K|150|250|lor peyniri|cottage cheese|Hüttenkäse|fromage blanc|requesón
+ev|A|150|165|tavuk|chicken|Hähnchen|poulet|pollo
+ev|A|150|239|kızarmış tavuk|fried chicken|Brathähnchen|poulet frit|pollo frito
+ev|A|150|140|balık|fish|Fisch|poisson|pescado
+ev|A|150|208|somon|salmon|Lachs|saumon|salmón
+ev|A|150|116|ton balığı|tuna|Thunfisch|thon|atún
+ev|A|150|230|köfte|meatballs|Frikadellen|boulettes|albóndigas
 ev|A|150|250|biftek|steak|Steak|steak|bistec
-ev|A|100|144|karides|shrimp|Garnelen|crevettes|gambas
+ev|A|150|144|karides|shrimp|Garnelen|crevettes|gambas
 ev|A|150|130|pilav|rice|Reis|riz|arroz
 ev|A|150|158|makarna|pasta|Nudeln|pâtes|pasta
 ev|A|150|83|bulgur pilavı|bulgur|Bulgur|boulgour|bulgur
 ev|A|150|112|kinoa|quinoa|Quinoa|quinoa|quinoa
-ev|A|250|120|kuru fasulye|white beans|weiße Bohnen|haricots blancs|alubias
-ev|A|250|140|nohut|chickpeas|Kichererbsen|pois chiches|garbanzos
-ev|A|250|116|mercimek|lentils|Linsen|lentilles|lentejas
-ev|A|100|270|pizza|pizza|Pizza|pizza|pizza
-ev|A|200|250|hamburger|hamburger|Hamburger|hamburger|hamburguesa
-ev|A|200|300|cheeseburger|cheeseburger|Cheeseburger|cheeseburger|hamburguesa con queso
-ev|A|100|312|sosisli sandviç|hot dog|Hot Dog|hot-dog|perrito caliente
+ev|A|150|120|kuru fasulye|white beans|weiße Bohnen|haricots blancs|alubias
+ev|A|150|140|nohut|chickpeas|Kichererbsen|pois chiches|garbanzos
+ev|A|150|116|mercimek|lentils|Linsen|lentilles|lentejas
+ev|A|150|270|pizza|pizza|Pizza|pizza|pizza
+ev|A|150|250|hamburger|hamburger|Hamburger|hamburger|hamburguesa
+ev|A|150|300|cheeseburger|cheeseburger|Cheeseburger|cheeseburger|hamburguesa con queso
+ev|A|150|312|sosisli sandviç|hot dog|Hot Dog|hot-dog|perrito caliente
 ev|A|150|312|patates kızartması|french fries|Pommes frites|frites|patatas fritas
-ev|A|100|280|soğan halkası|onion rings|Zwiebelringe|rondelles d'oignon|aros de cebolla
-ev|A|100|297|tavuk nugget|chicken nuggets|Chicken Nuggets|nuggets de poulet|nuggets de pollo
+ev|A|150|280|soğan halkası|onion rings|Zwiebelringe|rondelles d'oignon|aros de cebolla
+ev|A|150|297|tavuk nugget|chicken nuggets|Chicken Nuggets|nuggets de poulet|nuggets de pollo
 ev|A|150|230|tavuk burger|chicken burger|Chicken Burger|burger au poulet|hamburguesa de pollo
-ev|A|200|220|tavuk dürüm|chicken wrap|Hähnchen-Wrap|wrap au poulet|wrap de pollo
-ev|A|200|240|tavuk sandviç|chicken sandwich|Hähnchensandwich|sandwich au poulet|sándwich de pollo
-ev|A|200|250|ton balıklı sandviç|tuna sandwich|Thunfischsandwich|sandwich au thon|sándwich de atún
-ev|A|250|230|kızarmış tavuk burger|crispy chicken burger|Knusper-Burger|burger poulet croustillant|hamburguesa de pollo crujiente
+ev|A|150|220|tavuk dürüm|chicken wrap|Hähnchen-Wrap|wrap au poulet|wrap de pollo
+ev|A|150|240|tavuk sandviç|chicken sandwich|Hähnchensandwich|sandwich au poulet|sándwich de pollo
+ev|A|150|250|ton balıklı sandviç|tuna sandwich|Thunfischsandwich|sandwich au thon|sándwich de atún
+ev|A|150|230|kızarmış tavuk burger|crispy chicken burger|Knusper-Burger|burger poulet croustillant|hamburguesa de pollo crujiente
 ev|A|150|180|taco|taco|Taco|taco|taco
-ev|A|200|206|burrito|burrito|Burrito|burrito|burrito
+ev|A|150|206|burrito|burrito|Burrito|burrito|burrito
 ev|A|150|165|kebap|kebab|Kebab|kebab|kebab
 ev|A|150|230|döner|doner kebab|Döner|döner|döner kebab
-ev|A|200|130|sushi|sushi|Sushi|sushi|sushi
-ev|A|250|90|noodle|noodles|Instant-Nudeln|nouilles|fideos
-ev|A|250|55|sebze çorbası|vegetable soup|Gemüsesuppe|soupe de légumes|sopa de verduras
-ev|A|250|45|tavuk çorbası|chicken soup|Hühnersuppe|soupe de poulet|sopa de pollo
-ev|A|250|120|tavuklu salata|chicken salad|Hähnchensalat|salade de poulet|ensalada de pollo
-ev|A|250|130|sezar salata|caesar salad|Caesar Salat|salade César|ensalada César
-ev|A|300|140|spagetti bolonez|spaghetti bolognese|Spaghetti Bolognese|spaghetti bolognaise|espaguetis boloñesa
-ev|A|300|180|lazanya|lasagna|Lasagne|lasagnes|lasaña
-ev|A|200|165|ızgara tavuk göğsü|grilled chicken breast|gegrillte Hähnchenbrust|blanc de poulet grillé|pechuga a la plancha
-ev|A|200|170|sebzeli omlet|veggie omelette|Gemüseomelett|omelette aux légumes|tortilla de verduras
-ev|T|100|207|dondurma|ice cream|Eis|glace|helado
-ev|T|60|350|donut|donut|Donut|beignet|donut
-ev|T|60|330|kurabiye|cookie|Keks|cookie|galleta de mantequilla
-ev|T|60|370|brownie|brownie|Brownie|brownie|brownie
-ev|T|80|250|cheesecake|cheesecake|Käsekuchen|cheesecake|tarta de queso
-ev|T|50|430|baklava|baklava|Baklava|baklava|baklava
-ev|T|60|390|muffin|muffin|Muffin|muffin|magdalena
-ev|T|30|370|şeker|candy|Bonbons|bonbons|caramelos
-ev|T|100|110|puding|pudding|Pudding|pudding|pudin
-ev|T|100|72|meyve salatası|fruit salad|Obstsalat|salade de fruits|macedonia
-ev|I|200|45|meyve suyu|fruit juice|Fruchtsaft|jus de fruits|zumo de frutas
-ev|I|200|42|portakal suyu|orange juice|Orangensaft|jus d'orange|zumo de naranja
-ev|I|330|42|kola|cola|Cola|cola|cola
-ev|I|330|40|gazoz|soda|Limonade|soda|refresco
-ev|I|200|42|süt|milk|Milch|lait|leche
-ev|I|100|1|çay|tea|Tee|thé|té
-ev|I|60|2|kahve|coffee|Kaffee|café|café
-ev|I|200|40|limonata|lemonade|Limonade|limonade|limonada
-ev|I|200|0|su|water|Wasser|eau|agua
-ev|I|330|43|bira|beer|Bier|bière|cerveza
-ev|I|200|60|smoothie|smoothie|Smoothie|smoothie|batido de frutas
-ev|I|200|55|çikolatalı süt|chocolate milk|Schokomilch|lait chocolaté|leche con chocolate
-ev|I|250|40|latte|latte|Latte|café au lait|café con leche
-ev|I|250|60|cappuccino|cappuccino|Cappuccino|cappuccino|capuchino
-ev|I|250|50|soda|sparkling water|Mineralwasser|eau gazeuse|agua con gas
-ev|I|250|40|enerji içeceği|energy drink|Energydrink|boisson énergisante|bebida energética
-tr|K|120|290|simit|sesame bagel|||
-tr|K|25|247|kepek ekmeği|bran bread|||
-tr|K|200|110|menemen|menemen eggs|||
-tr|K|30|450|sucuk|turkish sausage|||
+ev|A|150|130|sushi|sushi|Sushi|sushi|sushi
+ev|A|150|90|noodle|noodles|Instant-Nudeln|nouilles|fideos
+ev|A|150|55|sebze çorbası|vegetable soup|Gemüsesuppe|soupe de légumes|sopa de verduras
+ev|A|150|45|tavuk çorbası|chicken soup|Hühnersuppe|soupe de poulet|sopa de pollo
+ev|A|150|120|tavuklu salata|chicken salad|Hähnchensalat|salade de poulet|ensalada de pollo
+ev|A|150|130|sezar salata|caesar salad|Caesar Salat|salade César|ensalada César
+ev|A|150|140|spagetti bolonez|spaghetti bolognese|Spaghetti Bolognese|spaghetti bolognaise|espaguetis boloñesa
+ev|A|150|180|lazanya|lasagna|Lasagne|lasagnes|lasaña
+ev|A|150|165|ızgara tavuk göğsü|grilled chicken breast|gegrillte Hähnchenbrust|blanc de poulet grillé|pechuga a la plancha
+ev|A|150|170|sebzeli omlet|veggie omelette|Gemüseomelett|omelette aux légumes|tortilla de verduras
+ev|T|150|207|dondurma|ice cream|Eis|glace|helado
+ev|T|150|350|donut|donut|Donut|beignet|donut
+ev|T|150|330|kurabiye|cookie|Keks|cookie|galleta de mantequilla
+ev|T|150|370|brownie|brownie|Brownie|brownie|brownie
+ev|T|150|250|cheesecake|cheesecake|Käsekuchen|cheesecake|tarta de queso
+ev|T|150|430|baklava|baklava|Baklava|baklava|baklava
+ev|T|150|390|muffin|muffin|Muffin|muffin|magdalena
+ev|T|150|370|şeker|candy|Bonbons|bonbons|caramelos
+ev|T|150|110|puding|pudding|Pudding|pudding|pudin
+ev|T|150|72|meyve salatası|fruit salad|Obstsalat|salade de fruits|macedonia
+ev|I|150|45|meyve suyu|fruit juice|Fruchtsaft|jus de fruits|zumo de frutas
+ev|I|150|42|portakal suyu|orange juice|Orangensaft|jus d'orange|zumo de naranja
+ev|I|150|42|kola|cola|Cola|cola|cola
+ev|I|150|40|gazoz|soda|Limonade|soda|refresco
+ev|I|150|42|süt|milk|Milch|lait|leche
+ev|I|150|1|çay|tea|Tee|thé|té
+ev|I|150|2|kahve|coffee|Kaffee|café|café
+ev|I|150|40|limonata|lemonade|Limonade|limonade|limonada
+ev|I|150|0|su|water|Wasser|eau|agua
+ev|I|150|43|bira|beer|Bier|bière|cerveza
+ev|I|150|60|smoothie|smoothie|Smoothie|smoothie|batido de frutas
+ev|I|150|55|çikolatalı süt|chocolate milk|Schokomilch|lait chocolaté|leche con chocolate
+ev|I|150|40|latte|latte|Latte|café au lait|café con leche
+ev|I|150|60|cappuccino|cappuccino|Cappuccino|cappuccino|capuchino
+ev|I|150|50|soda|sparkling water|Mineralwasser|eau gazeuse|agua con gas
+ev|I|150|40|enerji içeceği|energy drink|Energydrink|boisson énergisante|bebida energética
+tr|K|150|290|simit|sesame bagel|||
+tr|K|150|247|kepek ekmeği|bran bread|||
+tr|K|150|110|menemen|menemen eggs|||
+tr|K|150|450|sucuk|turkish sausage|||
 tr|K|150|230|sucuklu yumurta|eggs with sausage|||
-tr|K|100|290|börek|borek pastry|||
-tr|K|120|300|poğaça|pogaca pastry|||
-tr|K|100|270|açma|acma bun|||
-tr|K|100|240|gözleme|gozleme flatbread|||
-tr|K|100|170|kaymak|clotted cream|||
-tr|K|60|290|pişi|pisi fried dough|||
+tr|K|150|290|börek|borek pastry|||
+tr|K|150|300|poğaça|pogaca pastry|||
+tr|K|150|270|açma|acma bun|||
+tr|K|150|240|gözleme|gozleme flatbread|||
+tr|K|150|170|kaymak|clotted cream|||
+tr|K|150|290|pişi|pisi fried dough|||
 tr|K|150|180|kahvaltı tabağı|turkish breakfast plate|||
-tr|K|100|220|çılbır|poached eggs with yogurt|||
-tr|K|100|110|peynirli omlet|cheese omelette|||
-tr|K|20|550|tahin|tahini|||
-tr|K|20|290|pekmez|grape molasses|||
-tr|K|50|295|tahin pekmez|tahini with molasses|||
-tr|K|40|130|lor|fresh curd cheese|||
-tr|K|30|280|tulum peyniri|tulum cheese|||
-tr|K|30|370|çökelek|cokelek cheese|||
-tr|A|250|55|mercimek çorbası|lentil soup|||
-tr|A|250|45|tarhana çorbası|tarhana soup|||
-tr|A|250|40|domates çorbası|tomato soup|||
-tr|A|250|60|ezogelin çorbası|ezogelin soup|||
-tr|A|250|70|yayla çorbası|yogurt soup|||
-tr|A|250|50|işkembe çorbası|tripe soup|||
-tr|A|250|65|düğün çorbası|wedding soup|||
-tr|A|250|60|şehriye çorbası|vermicelli soup|||
-tr|A|300|190|iskender|iskender kebab|||
+tr|K|150|220|çılbır|poached eggs with yogurt|||
+tr|K|150|110|peynirli omlet|cheese omelette|||
+tr|K|150|550|tahin|tahini|||
+tr|K|150|290|pekmez|grape molasses|||
+tr|K|150|295|tahin pekmez|tahini with molasses|||
+tr|K|150|130|lor|fresh curd cheese|||
+tr|K|150|280|tulum peyniri|tulum cheese|||
+tr|K|150|370|çökelek|cokelek cheese|||
+tr|A|150|55|mercimek çorbası|lentil soup|||
+tr|A|150|45|tarhana çorbası|tarhana soup|||
+tr|A|150|40|domates çorbası|tomato soup|||
+tr|A|150|60|ezogelin çorbası|ezogelin soup|||
+tr|A|150|70|yayla çorbası|yogurt soup|||
+tr|A|150|50|işkembe çorbası|tripe soup|||
+tr|A|150|65|düğün çorbası|wedding soup|||
+tr|A|150|60|şehriye çorbası|vermicelli soup|||
+tr|A|150|190|iskender|iskender kebab|||
 tr|A|150|190|tavuk döner|chicken doner|||
 tr|A|150|250|adana kebap|adana kebab|||
 tr|A|150|240|urfa kebap|urfa kebab|||
@@ -214,330 +214,330 @@ tr|A|150|250|kuzu pirzola|lamb chops|||
 tr|A|150|260|kuzu tandır|slow roasted lamb|||
 tr|A|150|240|beyti|beyti kebab|||
 tr|A|150|250|testi kebabı|pottery kebab|||
-tr|A|130|230|lahmacun|lahmacun|||
-tr|A|200|250|pide|turkish pide|||
-tr|A|200|260|kıymalı pide|minced meat pide|||
-tr|A|200|270|kaşarlı pide|cheese pide|||
-tr|A|200|200|mantı|manti dumplings|||
+tr|A|150|230|lahmacun|lahmacun|||
+tr|A|150|250|pide|turkish pide|||
+tr|A|150|260|kıymalı pide|minced meat pide|||
+tr|A|150|270|kaşarlı pide|cheese pide|||
+tr|A|150|200|mantı|manti dumplings|||
 tr|A|150|130|dolma|stuffed vine leaves|||
-tr|A|250|130|karnıyarık|karniyarik eggplant|||
-tr|A|250|110|imam bayıldı|imam bayildi|||
-tr|A|250|140|musakka|moussaka turkish|||
-tr|A|250|120|türlü|mixed vegetable stew|||
-tr|A|250|90|taze fasulye|green beans in olive oil|||
-tr|A|250|100|barbunya|barbunya beans|||
-tr|A|250|130|etli nohut|chickpeas with meat|||
-tr|A|250|140|etli kuru fasulye|beans with meat|||
-tr|A|250|120|ıspanak yemeği|spinach dish|||
-tr|A|250|110|kabak yemeği|zucchini dish|||
-tr|A|250|85|biber dolması|stuffed peppers|||
-tr|A|250|110|kabak dolması|stuffed zucchini|||
+tr|A|150|130|karnıyarık|karniyarik eggplant|||
+tr|A|150|110|imam bayıldı|imam bayildi|||
+tr|A|150|140|musakka|moussaka turkish|||
+tr|A|150|120|türlü|mixed vegetable stew|||
+tr|A|150|90|taze fasulye|green beans in olive oil|||
+tr|A|150|100|barbunya|barbunya beans|||
+tr|A|150|130|etli nohut|chickpeas with meat|||
+tr|A|150|140|etli kuru fasulye|beans with meat|||
+tr|A|150|120|ıspanak yemeği|spinach dish|||
+tr|A|150|110|kabak yemeği|zucchini dish|||
+tr|A|150|85|biber dolması|stuffed peppers|||
+tr|A|150|110|kabak dolması|stuffed zucchini|||
 tr|A|150|240|sarma|cabbage rolls|||
 tr|A|150|180|içli köfte|icli kofte|||
 tr|A|150|220|çiğ köfte|raw kofte|||
-tr|A|100|230|kuru köfte|dry kofte|||
+tr|A|150|230|kuru köfte|dry kofte|||
 tr|A|150|180|izmir köfte|izmir kofte|||
 tr|A|150|200|ekşili köfte|sour kofte|||
-tr|A|200|150|tavuk sote|chicken saute|||
-tr|A|200|140|hünkar beğendi|hunkar begendi|||
-tr|A|200|160|güveç|casserole|||
-tr|A|180|135|pilav üstü tavuk|chicken over rice|||
+tr|A|150|150|tavuk sote|chicken saute|||
+tr|A|150|140|hünkar beğendi|hunkar begendi|||
+tr|A|150|160|güveç|casserole|||
+tr|A|150|135|pilav üstü tavuk|chicken over rice|||
 tr|A|150|140|iç pilav|spiced rice|||
 tr|A|150|130|şehriyeli pilav|rice with vermicelli|||
 tr|A|150|150|nohutlu pilav|rice with chickpeas|||
-tr|A|250|160|erişte|noodles|||
-tr|A|200|180|su böreği|water borek|||
+tr|A|150|160|erişte|noodles|||
+tr|A|150|180|su böreği|water borek|||
 tr|A|150|140|hamsi tava|fried anchovies|||
 tr|A|150|150|levrek ızgara|grilled sea bass|||
 tr|A|150|130|çupra|sea bream|||
-tr|A|200|240|balık ekmek|fish sandwich|||
-tr|A|200|280|tantuni|tantuni|||
-tr|A|200|260|kokoreç|kokorec|||
-tr|A|200|230|midye dolma|stuffed mussels|||
-tr|A|200|260|çiğ börek|chebureki|||
+tr|A|150|240|balık ekmek|fish sandwich|||
+tr|A|150|280|tantuni|tantuni|||
+tr|A|150|260|kokoreç|kokorec|||
+tr|A|150|230|midye dolma|stuffed mussels|||
+tr|A|150|260|çiğ börek|chebureki|||
 tr|A|150|120|kısır|kisir|||
 tr|A|150|110|çoban salatası|shepherd salad|||
-tr|A|100|130|mercimek köftesi|lentil balls|||
-tr|A|100|180|humus|hummus|||
-tr|A|100|100|haydari|haydari|||
-tr|A|100|110|ezme|spicy ezme|||
-tr|A|100|120|patlıcan salatası|eggplant salad|||
-tr|A|100|55|cacık|tzatziki cacik|||
+tr|A|150|130|mercimek köftesi|lentil balls|||
+tr|A|150|180|humus|hummus|||
+tr|A|150|100|haydari|haydari|||
+tr|A|150|110|ezme|spicy ezme|||
+tr|A|150|120|patlıcan salatası|eggplant salad|||
+tr|A|150|55|cacık|tzatziki cacik|||
 tr|A|150|85|közlenmiş biber|roasted peppers|||
-tr|S|40|120|şeftali kompostosu|peach compote|||
+tr|S|150|120|şeftali kompostosu|peach compote|||
 tr|T|150|130|sütlaç|rice pudding|||
-tr|T|100|150|kazandibi|kazandibi|||
-tr|T|100|140|muhallebi|milk pudding|||
-tr|T|100|130|keşkül|keskul|||
-tr|T|100|340|künefe|kunefe|||
-tr|I|200|36|ayran|ayran|||
-tr|I|200|10|şalgam|turnip juice|||
-tr|I|100|1|türk çayı|turkish tea|||
-tr|I|60|2|türk kahvesi|turkish coffee|||
-tr|I|200|90|boza|boza|||
-tr|I|200|75|sahlep|salep|||
-tr|I|200|50|vişne suyu|sour cherry juice|||
-tr|I|200|70|nar suyu|pomegranate juice|||
-tr|I|200|45|kayısı suyu|apricot juice|||
-tr|I|200|50|elma çayı|apple tea|||
-en|K|100|230||pancakes with maple syrup|||
-en|K|100|120||scrambled eggs|||
-en|K|100|196||fried egg|||
-en|K|50|240||bacon|||
-en|K|60|301||sausage links|||
-en|K|100|126||hash browns|||
+tr|T|150|150|kazandibi|kazandibi|||
+tr|T|150|140|muhallebi|milk pudding|||
+tr|T|150|130|keşkül|keskul|||
+tr|T|150|340|künefe|kunefe|||
+tr|I|150|36|ayran|ayran|||
+tr|I|150|10|şalgam|turnip juice|||
+tr|I|150|1|türk çayı|turkish tea|||
+tr|I|150|2|türk kahvesi|turkish coffee|||
+tr|I|150|90|boza|boza|||
+tr|I|150|75|sahlep|salep|||
+tr|I|150|50|vişne suyu|sour cherry juice|||
+tr|I|150|70|nar suyu|pomegranate juice|||
+tr|I|150|45|kayısı suyu|apricot juice|||
+tr|I|150|50|elma çayı|apple tea|||
+en|K|150|230||pancakes with maple syrup|||
+en|K|150|120||scrambled eggs|||
+en|K|150|196||fried egg|||
+en|K|150|240||bacon|||
+en|K|150|301||sausage links|||
+en|K|150|126||hash browns|||
 en|K|150|120||baked beans|||
 en|K|150|130||full english breakfast|||
-en|K|100|290||english muffin|||
-en|K|50|300||bagel|||
-en|K|40|310||cream cheese bagel|||
-en|K|100|150||french toast|||
-en|K|100|220||eggs benedict|||
-en|K|100|380||buttermilk biscuit|||
-en|K|40|330||toast with jam|||
-en|K|100|90||avocado toast|||
-en|K|60|120||grits|||
-en|K|100|71||cream of wheat|||
-en|K|40|390||cereal bar|||
-en|K|100|310||danish pastry|||
-en|A|200|260||mac and cheese|||
-en|A|200|250||meatloaf|||
-en|A|200|180||pot roast|||
+en|K|150|290||english muffin|||
+en|K|150|300||bagel|||
+en|K|150|310||cream cheese bagel|||
+en|K|150|150||french toast|||
+en|K|150|220||eggs benedict|||
+en|K|150|380||buttermilk biscuit|||
+en|K|150|330||toast with jam|||
+en|K|150|90||avocado toast|||
+en|K|150|120||grits|||
+en|K|150|71||cream of wheat|||
+en|K|150|390||cereal bar|||
+en|K|150|310||danish pastry|||
+en|A|150|260||mac and cheese|||
+en|A|150|250||meatloaf|||
+en|A|150|180||pot roast|||
 en|A|150|240||roast beef|||
 en|A|150|190||roast chicken|||
 en|A|150|220||roast turkey|||
 en|A|150|240||pork chop|||
 en|A|150|300||bbq ribs|||
 en|A|150|220||pulled pork|||
-en|A|200|230||club sandwich|||
-en|A|200|270||blt sandwich|||
-en|A|200|290||grilled cheese|||
-en|A|200|230||philly cheesesteak|||
-en|A|200|250||reuben sandwich|||
-en|A|200|230||peanut butter and jelly sandwich|||
-en|A|250|130||clam chowder|||
-en|A|250|60||chicken noodle soup|||
-en|A|250|120||chili con carne|||
-en|A|250|90||beef stew|||
-en|A|200|180||shepherd's pie|||
-en|A|200|190||cottage pie|||
-en|A|200|230||fish and chips|||
+en|A|150|230||club sandwich|||
+en|A|150|270||blt sandwich|||
+en|A|150|290||grilled cheese|||
+en|A|150|230||philly cheesesteak|||
+en|A|150|250||reuben sandwich|||
+en|A|150|230||peanut butter and jelly sandwich|||
+en|A|150|130||clam chowder|||
+en|A|150|60||chicken noodle soup|||
+en|A|150|120||chili con carne|||
+en|A|150|90||beef stew|||
+en|A|150|180||shepherd's pie|||
+en|A|150|190||cottage pie|||
+en|A|150|230||fish and chips|||
 en|A|150|240||fish fingers|||
 en|A|150|200||crab cakes|||
 en|A|150|130||grilled salmon|||
-en|A|200|180||tuna casserole|||
+en|A|150|180||tuna casserole|||
 en|A|150|250||corn dog|||
 en|A|150|290||buffalo wings|||
 en|A|150|250||fried chicken wings|||
-en|A|200|120||cobb salad|||
-en|A|250|110||coleslaw|||
-en|A|200|140||potato salad|||
-en|A|200|150||mashed potatoes|||
+en|A|150|120||cobb salad|||
+en|A|150|110||coleslaw|||
+en|A|150|140||potato salad|||
+en|A|150|150||mashed potatoes|||
 en|A|150|180||baked potato|||
 en|A|150|120||corn on the cob|||
 en|A|150|240||sloppy joe|||
-en|A|200|250||lobster roll|||
-en|A|200|200||jambalaya|||
-en|A|200|180||gumbo|||
-en|A|250|120||chicken pot pie|||
+en|A|150|250||lobster roll|||
+en|A|150|200||jambalaya|||
+en|A|150|180||gumbo|||
+en|A|150|120||chicken pot pie|||
 en|A|150|200||steak and kidney pie|||
 en|A|150|290||sausage roll|||
 en|A|150|310||pasty|||
-en|A|200|180||bangers and mash|||
+en|A|150|180||bangers and mash|||
 en|A|150|210||yorkshire pudding|||
 en|A|150|180||toad in the hole|||
-en|A|200|170||chicken tikka masala|||
-en|A|200|150||beef burger patty|||
-en|A|200|340||bacon burger|||
-en|A|200|250||veggie burger|||
+en|A|150|170||chicken tikka masala|||
+en|A|150|150||beef burger patty|||
+en|A|150|340||bacon burger|||
+en|A|150|250||veggie burger|||
 en|A|150|270||pepperoni pizza|||
 en|A|150|260||margherita pizza|||
 en|A|150|240||chicken caesar wrap|||
-en|A|200|160||turkey sandwich|||
-en|A|200|180||ham sandwich|||
-en|A|200|150||egg salad sandwich|||
-en|A|200|170||fried shrimp|||
-en|A|250|45||tomato soup|||
+en|A|150|160||turkey sandwich|||
+en|A|150|180||ham sandwich|||
+en|A|150|150||egg salad sandwich|||
+en|A|150|170||fried shrimp|||
+en|A|150|45||tomato soup|||
 en|A|150|200||hush puppies|||
-en|A|200|210||chicken fried steak|||
-en|T|100|250||apple pie|||
-en|T|100|230||pumpkin pie|||
-en|T|100|370||pecan pie|||
-en|T|100|350||key lime pie|||
-en|T|100|260||banana bread|||
-en|T|100|360||carrot cake|||
-en|T|100|380||red velvet cake|||
-en|T|100|370||chocolate cake|||
-en|T|60|450||chocolate chip cookie|||
-en|T|60|280||scone|||
-en|T|60|320||cinnamon roll|||
-en|T|100|330||sticky toffee pudding|||
-en|T|100|220||bread pudding|||
-en|T|100|240||trifle|||
-en|T|100|200||rice crispy treat|||
-en|T|60|390||oatmeal cookie|||
-en|I|250|180||milkshake|||
-en|I|250|20||iced tea|||
-en|I|250|40||hot chocolate|||
-en|I|250|110||eggnog|||
-en|I|300|45||root beer|||
-en|I|300|42||ginger ale|||
-en|I|250|5||black coffee|||
-en|I|60|1||espresso|||
-de|K|60|265||bread roll|brötchen||
-de|K|60|270||pretzel|laugenbrezel||
-de|K|60|340||lye roll|laugenbrötchen||
-de|K|100|240||cheese roll|käsebrötchen||
-de|K|50|300||whole grain roll|vollkornbrötchen||
-de|K|25|250||dark rye bread|schwarzbrot||
-de|K|30|246||pumpernickel|pumpernickel||
-de|K|30|250||liver sausage|leberwurst||
-de|K|30|290||spreadable sausage|teewurst||
-de|K|30|310||salami|salami||
-de|K|30|240||cooked ham|kochschinken||
-de|K|30|200||bierschinken|bierschinken||
-de|K|100|300||white sausage|weißwurst||
-de|K|100|280||quark|quark||
+en|A|150|210||chicken fried steak|||
+en|T|150|250||apple pie|||
+en|T|150|230||pumpkin pie|||
+en|T|150|370||pecan pie|||
+en|T|150|350||key lime pie|||
+en|T|150|260||banana bread|||
+en|T|150|360||carrot cake|||
+en|T|150|380||red velvet cake|||
+en|T|150|370||chocolate cake|||
+en|T|150|450||chocolate chip cookie|||
+en|T|150|280||scone|||
+en|T|150|320||cinnamon roll|||
+en|T|150|330||sticky toffee pudding|||
+en|T|150|220||bread pudding|||
+en|T|150|240||trifle|||
+en|T|150|200||rice crispy treat|||
+en|T|150|390||oatmeal cookie|||
+en|I|150|180||milkshake|||
+en|I|150|20||iced tea|||
+en|I|150|40||hot chocolate|||
+en|I|150|110||eggnog|||
+en|I|150|45||root beer|||
+en|I|150|42||ginger ale|||
+en|I|150|5||black coffee|||
+en|I|150|1||espresso|||
+de|K|150|265||bread roll|brötchen||
+de|K|150|270||pretzel|laugenbrezel||
+de|K|150|340||lye roll|laugenbrötchen||
+de|K|150|240||cheese roll|käsebrötchen||
+de|K|150|300||whole grain roll|vollkornbrötchen||
+de|K|150|250||dark rye bread|schwarzbrot||
+de|K|150|246||pumpernickel|pumpernickel||
+de|K|150|250||liver sausage|leberwurst||
+de|K|150|290||spreadable sausage|teewurst||
+de|K|150|310||salami|salami||
+de|K|150|240||cooked ham|kochschinken||
+de|K|150|200||bierschinken|bierschinken||
+de|K|150|300||white sausage|weißwurst||
+de|K|150|280||quark|quark||
 de|K|150|70||fruit quark|quark mit früchten||
-de|K|40|380||muesli|müsli||
-de|K|100|150||scrambled eggs german|rührei||
-de|K|100|165||fried egg german|spiegelei||
-de|K|50|50||bread with jam|marmeladenbrot||
-de|K|60|310||bread with chocolate spread|nussnougat brot||
-de|K|60|230||cheese sandwich|käsebrot||
-de|K|60|230||sausage sandwich|wurstbrot||
-de|K|100|200||obatzda|obatzda||
+de|K|150|380||muesli|müsli||
+de|K|150|150||scrambled eggs german|rührei||
+de|K|150|165||fried egg german|spiegelei||
+de|K|150|50||bread with jam|marmeladenbrot||
+de|K|150|310||bread with chocolate spread|nussnougat brot||
+de|K|150|230||cheese sandwich|käsebrot||
+de|K|150|230||sausage sandwich|wurstbrot||
+de|K|150|200||obatzda|obatzda||
 de|A|150|300||bratwurst|bratwurst||
 de|A|150|300||currywurst|currywurst||
 de|A|150|260||wiener sausage|wiener würstchen||
 de|A|150|290||german meatball|frikadelle||
-de|A|200|270||wiener schnitzel|schnitzel||
-de|A|200|250||hunter schnitzel|jägerschnitzel||
-de|A|200|260||cream schnitzel|rahmschnitzel||
-de|A|200|230||sauerbraten|sauerbraten||
-de|A|200|180||beef rolls|rouladen||
+de|A|150|270||wiener schnitzel|schnitzel||
+de|A|150|250||hunter schnitzel|jägerschnitzel||
+de|A|150|260||cream schnitzel|rahmschnitzel||
+de|A|150|230||sauerbraten|sauerbraten||
+de|A|150|180||beef rolls|rouladen||
 de|A|150|200||roast pork|schweinebraten||
-de|A|250|260||pork knuckle|schweinshaxe||
+de|A|150|260||pork knuckle|schweinshaxe||
 de|A|150|220||smoked pork|kassler||
 de|A|150|240||boiled ham hock|eisbein||
 de|A|150|180||leberkaese|leberkäse||
-de|A|200|230||koenigsberg meatballs|königsberger klopse||
-de|A|200|230||goulash|gulasch||
-de|A|200|180||chicken fricassee|hühnerfrikassee||
-de|A|200|160||spaetzle|spätzle||
-de|A|250|180||cheese spaetzle|käsespätzle||
-de|A|200|140||bread dumpling|semmelknödel||
-de|A|200|130||potato dumpling|kartoffelknödel||
-de|A|200|150||german potato salad|kartoffelsalat||
-de|A|200|150||potato pancakes|kartoffelpuffer||
-de|A|200|190||fried potatoes|bratkartoffeln||
-de|A|200|110||mashed potatoes german|kartoffelpüree||
+de|A|150|230||koenigsberg meatballs|königsberger klopse||
+de|A|150|230||goulash|gulasch||
+de|A|150|180||chicken fricassee|hühnerfrikassee||
+de|A|150|160||spaetzle|spätzle||
+de|A|150|180||cheese spaetzle|käsespätzle||
+de|A|150|140||bread dumpling|semmelknödel||
+de|A|150|130||potato dumpling|kartoffelknödel||
+de|A|150|150||german potato salad|kartoffelsalat||
+de|A|150|150||potato pancakes|kartoffelpuffer||
+de|A|150|190||fried potatoes|bratkartoffeln||
+de|A|150|110||mashed potatoes german|kartoffelpüree||
 de|A|150|75||sauerkraut|sauerkraut||
 de|A|150|60||red cabbage|rotkohl||
 de|A|150|50||kale dish|grünkohl||
-de|A|250|60||german lentil soup|linsensuppe||
-de|A|250|80||potato soup|kartoffelsuppe||
-de|A|250|70||pea soup|erbsensuppe||
-de|A|250|60||goulash soup|gulaschsuppe||
-de|A|250|50||soup with dumplings|gemüsesuppe mit einlage||
-de|A|250|65||liver dumpling soup|leberknödelsuppe||
-de|A|250|110||stew|eintopf||
-de|A|250|120||labskaus|labskaus||
+de|A|150|60||german lentil soup|linsensuppe||
+de|A|150|80||potato soup|kartoffelsuppe||
+de|A|150|70||pea soup|erbsensuppe||
+de|A|150|60||goulash soup|gulaschsuppe||
+de|A|150|50||soup with dumplings|gemüsesuppe mit einlage||
+de|A|150|65||liver dumpling soup|leberknödelsuppe||
+de|A|150|110||stew|eintopf||
+de|A|150|120||labskaus|labskaus||
 de|A|150|170||pickled herring|matjes||
 de|A|150|200||fried herring|bratheringe||
 de|A|150|160||fish sandwich german|fischbrötchen||
 de|A|150|130||trout|forelle||
 de|A|150|140||redfish|rotbarsch||
-de|A|250|190||flammkuchen|flammkuchen||
-de|A|200|260||doner sandwich german|döner im brot||
-de|A|200|270||pizza roll|pizza brötchen||
-de|A|200|240||maultaschen|maultaschen||
-de|A|200|180||cabbage roll|krautwickel||
-de|A|250|140||savory pancake|pfannkuchen herzhaft||
-de|A|200|130||asparagus with sauce|spargel mit sauce||
+de|A|150|190||flammkuchen|flammkuchen||
+de|A|150|260||doner sandwich german|döner im brot||
+de|A|150|270||pizza roll|pizza brötchen||
+de|A|150|240||maultaschen|maultaschen||
+de|A|150|180||cabbage roll|krautwickel||
+de|A|150|140||savory pancake|pfannkuchen herzhaft||
+de|A|150|130||asparagus with sauce|spargel mit sauce||
 de|A|150|90||bratwurst roll|bratwurst im brötchen||
-de|A|200|170||ham noodles|schinkennudeln||
-de|A|250|190||noodle casserole|nudelauflauf||
-de|A|200|230||cheese toast baked|käsebrot überbacken||
-de|T|100|360||apple strudel|apfelstrudel||
-de|T|100|270||black forest cake|schwarzwälder kirschtorte||
-de|T|100|330||bee sting cake|bienenstich||
-de|T|100|290||german cheesecake|käsekuchen||
-de|T|100|280||crumb cake|streuselkuchen||
-de|T|100|260||german apple cake|apfelkuchen||
-de|T|60|390||berliner doughnut|berliner||
-de|T|50|450||lebkuchen|lebkuchen||
-de|T|50|440||stollen|stollen||
-de|T|50|470||marzipan|marzipan||
-de|T|50|480||speculoos|spekulatius||
-de|T|100|130||semolina porridge|grießbrei||
-de|T|100|140||rice pudding german|milchreis||
-de|T|100|150||red berry pudding|rote grütze||
-de|T|100|230||kaiserschmarrn|kaiserschmarrn||
-de|T|60|320||cream puff|windbeutel||
-de|T|60|320||eclair german|eclair||
-de|T|100|290||plum cake|zwetschgenkuchen||
-de|T|100|380||prinzregententorte|prinzregententorte||
-de|T|100|260||poppy seed cake|mohnkuchen||
-de|I|300|43||pilsner|pils||
-de|I|300|45||wheat beer|weizenbier||
-de|I|300|40||shandy|radler||
-de|I|200|60||apple spritzer|apfelschorle||
-de|I|200|45||juice spritzer|saftschorle||
+de|A|150|170||ham noodles|schinkennudeln||
+de|A|150|190||noodle casserole|nudelauflauf||
+de|A|150|230||cheese toast baked|käsebrot überbacken||
+de|T|150|360||apple strudel|apfelstrudel||
+de|T|150|270||black forest cake|schwarzwälder kirschtorte||
+de|T|150|330||bee sting cake|bienenstich||
+de|T|150|290||german cheesecake|käsekuchen||
+de|T|150|280||crumb cake|streuselkuchen||
+de|T|150|260||german apple cake|apfelkuchen||
+de|T|150|390||berliner doughnut|berliner||
+de|T|150|450||lebkuchen|lebkuchen||
+de|T|150|440||stollen|stollen||
+de|T|150|470||marzipan|marzipan||
+de|T|150|480||speculoos|spekulatius||
+de|T|150|130||semolina porridge|grießbrei||
+de|T|150|140||rice pudding german|milchreis||
+de|T|150|150||red berry pudding|rote grütze||
+de|T|150|230||kaiserschmarrn|kaiserschmarrn||
+de|T|150|320||cream puff|windbeutel||
+de|T|150|320||eclair german|eclair||
+de|T|150|290||plum cake|zwetschgenkuchen||
+de|T|150|380||prinzregententorte|prinzregententorte||
+de|T|150|260||poppy seed cake|mohnkuchen||
+de|I|150|43||pilsner|pils||
+de|I|150|45||wheat beer|weizenbier||
+de|I|150|40||shandy|radler||
+de|I|150|60||apple spritzer|apfelschorle||
+de|I|150|45||juice spritzer|saftschorle||
 de|I|150|80||mulled wine|glühwein||
 de|I|150|70||wine|wein||
-de|I|200|60||cola orange mix|spezi||
-de|I|200|55||malt beer|malzbier||
-de|I|200|55||elderflower drink|holunderblütensaft||
-fr|K|60|290||baguette||baguette|
-fr|K|40|290||bread with butter and jam||tartine beurre confiture|
-fr|K|80|420||pain au chocolat||pain au chocolat|
-fr|K|60|406||brioche||brioche|
-fr|K|100|280||raisin pastry||pain aux raisins|
-fr|K|80|400||apple turnover||chausson aux pommes|
-fr|K|100|215||crepe||crêpe|
-fr|K|100|220||sugar crepe||crêpe au sucre|
-fr|K|100|240||nutella crepe||crêpe au nutella|
-fr|K|100|200||buckwheat galette||galette sarrasin|
-fr|K|100|185||baked egg||oeuf cocotte|
-fr|K|100|150||cheese omelette french||omelette au fromage|
-fr|K|60|300||country bread||pain de campagne|
-fr|K|60|260||wholemeal bread french||pain complet|
-fr|K|30|310||camembert||camembert|
-fr|K|30|330||brie||brie|
-fr|K|30|330||comte||comté|
-fr|K|30|370||roquefort||roquefort|
-fr|K|30|270||goat cheese||chèvre|
-fr|K|30|400||emmental||emmental|
-fr|K|30|320||white ham||jambon blanc|
-fr|K|30|330||dry sausage||saucisson|
-fr|K|30|290||rillettes||rillettes|
-fr|K|30|350||country pate||pâté de campagne|
-fr|A|250|130||french onion soup||soupe à l'oignon|
-fr|A|250|60||vegetable veloute||velouté de légumes|
-fr|A|250|85||fish soup||soupe de poisson|
-fr|A|250|45||potage soup||potage|
-fr|A|300|140||pot-au-feu||pot-au-feu|
-fr|A|300|150||beef bourguignon||bœuf bourguignon|
-fr|A|300|170||coq au vin||coq au vin|
-fr|A|300|130||veal blanquette||blanquette de veau|
-fr|A|300|160||cassoulet||cassoulet|
-fr|A|300|170||choucroute||choucroute garnie|
-fr|A|300|110||ratatouille||ratatouille|
-fr|A|250|120||gratin dauphinois||gratin dauphinois|
-fr|A|250|150||tartiflette||tartiflette|
-fr|A|250|220||raclette||raclette|
-fr|A|250|280||cheese fondue||fondue savoyarde|
-fr|A|200|240||quiche lorraine||quiche lorraine|
-fr|A|200|210||vegetable quiche||quiche aux légumes|
-fr|A|200|230||savory tart||tarte salée|
+de|I|150|60||cola orange mix|spezi||
+de|I|150|55||malt beer|malzbier||
+de|I|150|55||elderflower drink|holunderblütensaft||
+fr|K|150|290||baguette||baguette|
+fr|K|150|290||bread with butter and jam||tartine beurre confiture|
+fr|K|150|420||pain au chocolat||pain au chocolat|
+fr|K|150|406||brioche||brioche|
+fr|K|150|280||raisin pastry||pain aux raisins|
+fr|K|150|400||apple turnover||chausson aux pommes|
+fr|K|150|215||crepe||crêpe|
+fr|K|150|220||sugar crepe||crêpe au sucre|
+fr|K|150|240||nutella crepe||crêpe au nutella|
+fr|K|150|200||buckwheat galette||galette sarrasin|
+fr|K|150|185||baked egg||oeuf cocotte|
+fr|K|150|150||cheese omelette french||omelette au fromage|
+fr|K|150|300||country bread||pain de campagne|
+fr|K|150|260||wholemeal bread french||pain complet|
+fr|K|150|310||camembert||camembert|
+fr|K|150|330||brie||brie|
+fr|K|150|330||comte||comté|
+fr|K|150|370||roquefort||roquefort|
+fr|K|150|270||goat cheese||chèvre|
+fr|K|150|400||emmental||emmental|
+fr|K|150|320||white ham||jambon blanc|
+fr|K|150|330||dry sausage||saucisson|
+fr|K|150|290||rillettes||rillettes|
+fr|K|150|350||country pate||pâté de campagne|
+fr|A|150|130||french onion soup||soupe à l'oignon|
+fr|A|150|60||vegetable veloute||velouté de légumes|
+fr|A|150|85||fish soup||soupe de poisson|
+fr|A|150|45||potage soup||potage|
+fr|A|150|140||pot-au-feu||pot-au-feu|
+fr|A|150|150||beef bourguignon||bœuf bourguignon|
+fr|A|150|170||coq au vin||coq au vin|
+fr|A|150|130||veal blanquette||blanquette de veau|
+fr|A|150|160||cassoulet||cassoulet|
+fr|A|150|170||choucroute||choucroute garnie|
+fr|A|150|110||ratatouille||ratatouille|
+fr|A|150|120||gratin dauphinois||gratin dauphinois|
+fr|A|150|150||tartiflette||tartiflette|
+fr|A|150|220||raclette||raclette|
+fr|A|150|280||cheese fondue||fondue savoyarde|
+fr|A|150|240||quiche lorraine||quiche lorraine|
+fr|A|150|210||vegetable quiche||quiche aux légumes|
+fr|A|150|230||savory tart||tarte salée|
 fr|A|150|240||croque monsieur||croque-monsieur|
-fr|A|170|280||croque madame||croque-madame|
-fr|A|250|280||steak and fries||steak frites|
+fr|A|150|280||croque madame||croque-madame|
+fr|A|150|280||steak and fries||steak frites|
 fr|A|150|250||ribeye steak||entrecôte|
 fr|A|150|200||duck breast||magret de canard|
 fr|A|150|230||duck confit||confit de canard|
-fr|A|200|150||roast chicken french||poulet rôti|
+fr|A|150|150||roast chicken french||poulet rôti|
 fr|A|150|170||veal escalope||escalope de veau|
 fr|A|150|230||pork chop french||côte de porc|
 fr|A|150|200||leg of lamb||gigot d'agneau|
@@ -551,83 +551,83 @@ fr|A|150|120||bouillabaisse||bouillabaisse|
 fr|A|150|90||oysters||huîtres|
 fr|A|150|100||snails||escargots|
 fr|A|150|130||frog legs||cuisses de grenouille|
-fr|A|200|115||nicoise salad||salade niçoise|
-fr|A|200|180||warm goat cheese salad||salade de chèvre chaud|
+fr|A|150|115||nicoise salad||salade niçoise|
+fr|A|150|180||warm goat cheese salad||salade de chèvre chaud|
 fr|A|150|120||tomato salad french||salade de tomates|
 fr|A|150|90||grated carrot salad||carottes râpées|
-fr|A|100|130||celeriac remoulade||céleri rémoulade|
+fr|A|150|130||celeriac remoulade||céleri rémoulade|
 fr|A|150|70||green beans with parsley||haricots verts persillés|
-fr|A|200|110||mashed potatoes french||purée de pommes de terre|
-fr|A|200|150||sauteed potatoes||pommes sautées|
-fr|A|200|170||pasta gratin||pâtes au gratin|
-fr|A|200|130||rice pilaf||riz pilaf|
+fr|A|150|110||mashed potatoes french||purée de pommes de terre|
+fr|A|150|150||sauteed potatoes||pommes sautées|
+fr|A|150|170||pasta gratin||pâtes au gratin|
+fr|A|150|130||rice pilaf||riz pilaf|
 fr|A|150|90||green lentils||lentilles vertes|
-fr|A|200|150||flageolet beans||flageolets|
-fr|A|200|220||ham and butter sandwich||jambon-beurre|
-fr|A|200|230||chicken sandwich french||sandwich poulet crudités|
-fr|A|200|240||panini||panini|
-fr|A|200|200||pan bagnat||pan bagnat|
+fr|A|150|150||flageolet beans||flageolets|
+fr|A|150|220||ham and butter sandwich||jambon-beurre|
+fr|A|150|230||chicken sandwich french||sandwich poulet crudités|
+fr|A|150|240||panini||panini|
+fr|A|150|200||pan bagnat||pan bagnat|
 fr|A|150|210||vol-au-vent||vol-au-vent|
 fr|A|150|230||sausage puff pastry||feuilleté saucisse|
 fr|A|150|240||pissaladiere||pissaladière|
 fr|A|150|250||tarte flambee||tarte flambée|
-fr|A|200|200||couscous||couscous royal|
-fr|A|200|190||hachis parmentier||hachis parmentier|
-fr|A|200|150||zucchini gratin||gratin de courgettes|
-fr|A|200|180||cheese souffle||soufflé au fromage|
-fr|T|100|300||apple tart||tarte aux pommes|
-fr|T|100|290||lemon tart||tarte au citron|
-fr|T|100|300||tarte tatin||tarte tatin|
-fr|T|100|320||clafoutis||clafoutis|
-fr|T|100|280||creme brulee||crème brûlée|
-fr|T|100|130||creme caramel||crème caramel|
-fr|T|100|130||chocolate mousse||mousse au chocolat|
-fr|T|60|470||macaron||macaron|
-fr|T|60|380||madeleine||madeleine|
+fr|A|150|200||couscous||couscous royal|
+fr|A|150|190||hachis parmentier||hachis parmentier|
+fr|A|150|150||zucchini gratin||gratin de courgettes|
+fr|A|150|180||cheese souffle||soufflé au fromage|
+fr|T|150|300||apple tart||tarte aux pommes|
+fr|T|150|290||lemon tart||tarte au citron|
+fr|T|150|300||tarte tatin||tarte tatin|
+fr|T|150|320||clafoutis||clafoutis|
+fr|T|150|280||creme brulee||crème brûlée|
+fr|T|150|130||creme caramel||crème caramel|
+fr|T|150|130||chocolate mousse||mousse au chocolat|
+fr|T|150|470||macaron||macaron|
+fr|T|150|380||madeleine||madeleine|
 fr|I|150|70||red wine||vin rouge|
 fr|I|150|75||white wine||vin blanc|
 fr|I|150|80||champagne||champagne|
-fr|I|40|230||pastis||pastis|
-fr|I|250|50||cider||cidre|
-fr|I|250|60||hot chocolate french||chocolat chaud|
-fr|I|200|45||syrup drink||sirop à l'eau|
+fr|I|150|230||pastis||pastis|
+fr|I|150|50||cider||cidre|
+fr|I|150|60||hot chocolate french||chocolat chaud|
+fr|I|150|45||syrup drink||sirop à l'eau|
 fr|I|150|40||coffee with milk french||café au lait|
-fr|I|200|40||pressed lemon||citron pressé|
-fr|I|250|35||orangina||orangina|
-es|K|60|270||toast with tomato|||tostada con tomate
-es|K|60|330||toast with olive oil|||tostada con aceite
-es|K|100|270||churros|||churros
+fr|I|150|40||pressed lemon||citron pressé|
+fr|I|150|35||orangina||orangina|
+es|K|150|270||toast with tomato|||tostada con tomate
+es|K|150|330||toast with olive oil|||tostada con aceite
+es|K|150|270||churros|||churros
 es|K|150|350||churros with chocolate|||churros con chocolate
-es|K|100|150||spanish omelette|||tortilla de patatas
-es|K|100|130||french omelette spanish|||tortilla francesa
-es|K|80|290||ensaimada|||ensaimada
-es|K|80|400||chocolate napolitana|||napolitana de chocolate
-es|K|60|290||sweet bun|||bollo
-es|K|60|370||magdalenas|||magdalenas
-es|K|30|390||serrano ham|||jamón serrano
-es|K|30|250||iberian ham|||jamón ibérico
-es|K|30|450||chorizo|||chorizo
-es|K|30|290||cured loin|||lomo
-es|K|30|400||manchego cheese|||queso manchego
-es|K|30|260||fresh cheese|||queso fresco
-es|K|60|230||bread with tomato|||pan con tomate
-es|K|60|270||ham baguette|||bocadillo de jamón
-es|K|60|290||omelette baguette|||bocadillo de tortilla
+es|K|150|150||spanish omelette|||tortilla de patatas
+es|K|150|130||french omelette spanish|||tortilla francesa
+es|K|150|290||ensaimada|||ensaimada
+es|K|150|400||chocolate napolitana|||napolitana de chocolate
+es|K|150|290||sweet bun|||bollo
+es|K|150|370||magdalenas|||magdalenas
+es|K|150|390||serrano ham|||jamón serrano
+es|K|150|250||iberian ham|||jamón ibérico
+es|K|150|450||chorizo|||chorizo
+es|K|150|290||cured loin|||lomo
+es|K|150|400||manchego cheese|||queso manchego
+es|K|150|260||fresh cheese|||queso fresco
+es|K|150|230||bread with tomato|||pan con tomate
+es|K|150|270||ham baguette|||bocadillo de jamón
+es|K|150|290||omelette baguette|||bocadillo de tortilla
 es|K|150|60||coffee and toast|||café con leche con tostada
-es|A|250|180||paella valenciana|||paella valenciana
-es|A|250|170||seafood paella|||paella de marisco
-es|A|250|180||black rice|||arroz negro
-es|A|250|130||rice with chicken|||arroz con pollo
-es|A|250|90||gazpacho|||gazpacho
-es|A|250|110||salmorejo|||salmorejo
-es|A|250|110||garlic soup|||sopa de ajo
-es|A|250|70||galician broth|||caldo gallego
-es|A|300|150||madrid stew|||cocido madrileño
-es|A|300|160||asturian bean stew|||fabada asturiana
-es|A|250|120||lentil stew|||lentejas estofadas
-es|A|250|130||chickpeas with spinach|||garbanzos con espinacas
-es|A|250|140||chickpea stew|||potaje de garbanzos
-es|A|200|150||croquettes|||croquetas
+es|A|150|180||paella valenciana|||paella valenciana
+es|A|150|170||seafood paella|||paella de marisco
+es|A|150|180||black rice|||arroz negro
+es|A|150|130||rice with chicken|||arroz con pollo
+es|A|150|90||gazpacho|||gazpacho
+es|A|150|110||salmorejo|||salmorejo
+es|A|150|110||garlic soup|||sopa de ajo
+es|A|150|70||galician broth|||caldo gallego
+es|A|150|150||madrid stew|||cocido madrileño
+es|A|150|160||asturian bean stew|||fabada asturiana
+es|A|150|120||lentil stew|||lentejas estofadas
+es|A|150|130||chickpeas with spinach|||garbanzos con espinacas
+es|A|150|140||chickpea stew|||potaje de garbanzos
+es|A|150|150||croquettes|||croquetas
 es|A|150|240||meatballs in sauce|||albóndigas en salsa
 es|A|150|240||fried squid|||calamares a la romana
 es|A|150|180||galician octopus|||pulpo a la gallega
@@ -648,54 +648,179 @@ es|A|150|260||iberian pork cut|||secreto ibérico
 es|A|150|250||large steak|||chuletón
 es|A|150|260||veal steak|||filete de ternera
 es|A|150|270||moorish skewers|||pinchos morunos
-es|A|100|180||patatas bravas|||patatas bravas
+es|A|150|180||patatas bravas|||patatas bravas
 es|A|150|150||poor man's potatoes|||patatas a lo pobre
-es|A|100|200||padron peppers|||pimientos de padrón
-es|A|100|120||stuffed piquillo peppers|||pimientos del piquillo rellenos
+es|A|150|200||padron peppers|||pimientos de padrón
+es|A|150|120||stuffed piquillo peppers|||pimientos del piquillo rellenos
 es|A|150|130||eggplant with honey|||berenjenas con miel
 es|A|150|110||escalivada|||escalivada
 es|A|150|80||pisto|||pisto
 es|A|150|90||russian salad|||ensaladilla rusa
 es|A|150|70||mixed salad spanish|||ensalada mixta
 es|A|150|90||tomato salad spanish|||ensalada de tomate
-es|A|100|140||spinach omelette|||tortilla de espinacas
+es|A|150|140||spinach omelette|||tortilla de espinacas
 es|A|150|130||broken eggs|||huevos rotos
 es|A|150|180||flamenca eggs|||huevos a la flamenca
-es|A|100|230||galician empanada|||empanada gallega
-es|A|100|260||small empanada|||empanadilla
-es|A|200|230||squid sandwich|||bocadillo de calamares
-es|A|200|250||loin sandwich|||bocadillo de lomo
-es|A|200|240||ham and cheese sandwich|||sándwich mixto
-es|A|200|200||montadito|||montadito
-es|A|60|220||tortilla pincho|||pincho de tortilla
-es|A|60|200||banderilla|||banderilla
-es|A|60|180||olives tapa|||tapa de aceitunas
+es|A|150|230||galician empanada|||empanada gallega
+es|A|150|260||small empanada|||empanadilla
+es|A|150|230||squid sandwich|||bocadillo de calamares
+es|A|150|250||loin sandwich|||bocadillo de lomo
+es|A|150|240||ham and cheese sandwich|||sándwich mixto
+es|A|150|200||montadito|||montadito
+es|A|150|220||tortilla pincho|||pincho de tortilla
+es|A|150|200||banderilla|||banderilla
+es|A|150|180||olives tapa|||tapa de aceitunas
 es|A|150|200||migas|||migas
-es|A|200|190||fideua|||fideuá
-es|A|250|130||rice a banda|||arroz a banda
-es|A|250|140||soupy rice|||arroz caldoso
+es|A|150|190||fideua|||fideuá
+es|A|150|130||rice a banda|||arroz a banda
+es|A|150|140||soupy rice|||arroz caldoso
 es|A|150|190||fish zarzuela|||zarzuela de pescado
-es|A|200|120||snails spanish|||caracoles
+es|A|150|120||snails spanish|||caracoles
 es|A|150|110||steamed mussels|||mejillones al vapor
 es|A|150|90||clams marinara|||almejas a la marinera
-es|A|100|160||grilled cheese spanish|||queso a la plancha
-es|A|100|180||blood sausage|||morcilla
-es|A|100|260||butifarra|||butifarra
-es|A|100|280||sobrasada|||sobrasada
-es|T|100|140||flan|||flan
-es|T|100|110||custard spanish|||natillas
-es|T|100|130||rice pudding spanish|||arroz con leche
-es|T|100|290||crema catalana|||crema catalana
-es|T|100|250||santiago cake|||tarta de santiago
-es|T|100|330||spanish cheesecake|||tarta de queso
-es|I|250|60||horchata|||horchata
-es|I|250|50||sangria|||sangría
-es|I|250|55||summer red wine|||tinto de verano
+es|A|150|160||grilled cheese spanish|||queso a la plancha
+es|A|150|180||blood sausage|||morcilla
+es|A|150|260||butifarra|||butifarra
+es|A|150|280||sobrasada|||sobrasada
+es|T|150|140||flan|||flan
+es|T|150|110||custard spanish|||natillas
+es|T|150|130||rice pudding spanish|||arroz con leche
+es|T|150|290||crema catalana|||crema catalana
+es|T|150|250||santiago cake|||tarta de santiago
+es|T|150|330||spanish cheesecake|||tarta de queso
+es|I|150|60||horchata|||horchata
+es|I|150|50||sangria|||sangría
+es|I|150|55||summer red wine|||tinto de verano
 es|I|150|85||red wine spanish|||vino tinto
 es|I|150|80||white wine spanish|||vino blanco
 es|I|150|80||cava|||cava
-es|I|250|45||shandy spanish|||clara
-es|I|200|40||cortado|||cortado
-es|I|200|50||cafe bombon|||café bombón
-es|I|250|120||thick hot chocolate|||chocolate a la taza
-es|I|250|45||valencia cocktail|||agua de valencia
+es|I|150|45||shandy spanish|||clara
+es|I|150|40||cortado|||cortado
+es|I|150|50||cafe bombon|||café bombón
+es|I|150|120||thick hot chocolate|||chocolate a la taza
+es|I|150|45||valencia cocktail|||agua de valencia
+tr|T|150|420|fıstıklı baklava|pistachio baklava|||
+tr|T|150|380|şekerpare|sekerpare|||
+tr|T|150|400|revani|revani|||
+tr|T|150|350|tulumba tatlısı|tulumba|||
+tr|T|150|380|lokma tatlısı|lokma|||
+tr|T|150|360|ekmek kadayıfı|bread kadayif|||
+tr|T|150|340|kadayıf|kadayif|||
+tr|T|150|330|güllaç|gullac|||
+tr|T|150|120|aşure|ashure|||
+tr|T|150|110|supangle|supangle|||
+tr|T|150|130|fırın sütlaç|baked rice pudding|||
+tr|T|150|150|tavuk göğsü|chicken breast pudding|||
+tr|T|150|180|irmik helvası|semolina halva|||
+tr|T|150|480|tahin helvası|tahini halva|||
+tr|T|150|370|lokum|turkish delight|||
+tr|T|150|90|incir tatlısı|fig dessert|||
+tr|T|150|140|ayva tatlısı|quince dessert|||
+tr|T|150|130|kabak tatlısı|pumpkin dessert|||
+tr|T|150|400|cevizli sucuk|walnut sujuk sweet|||
+tr|T|150|300|profiterol|profiterole|||
+tr|T|150|320|trileçe|tres leches|||
+tr|T|150|270|maraş dondurması|maras ice cream|||
+tr|K|150|290|bal kaymak|honey and clotted cream|||
+tr|K|150|230|kaşarlı tost|cheese toast|||
+tr|K|150|250|karışık tost|mixed toast|||
+tr|K|150|180|kuymak|kuymak|||
+tr|K|150|200|mıhlama|mihlama|||
+tr|K|150|300|bazlama|bazlama|||
+tr|K|150|330|katmer|katmer|||
+tr|K|150|330|kaşar peyniri|kashar cheese|||
+tr|K|150|240|zeytinyağlı siyah zeytin|black olives|||
+tr|K|150|120|yeşil zeytin|green olives|||
+tr|K|150|310|fındıklı çikolata kreması|hazelnut spread|||
+tr|A|150|150|mercimek çorbası kaşık|lentil soup bowl|||
+tr|A|150|90|domatesli bulgur pilavı|bulgur pilaf with tomato|||
+tr|A|150|210|tereyağlı makarna|buttered pasta|||
+tr|A|150|130|fırında makarna|baked pasta|||
+tr|A|150|150|kıymalı makarna|pasta with mince|||
+tr|A|150|180|patates püresi|mashed potato|||
+tr|A|150|100|patates yemeği|potato stew|||
+tr|A|150|110|etli patlıcan|aubergine with meat|||
+tr|A|150|90|patlıcan kebabı|aubergine kebab|||
+tr|A|150|140|kuru patlıcan dolması|dried aubergine dolma|||
+tr|A|150|80|bamya yemeği|okra stew|||
+tr|A|150|75|enginar|artichoke dish|||
+tr|A|150|130|zeytinyağlı barbunya|borlotti in olive oil|||
+tr|A|150|75|pırasa yemeği|leek dish|||
+tr|A|150|70|karnabahar yemeği|cauliflower dish|||
+tr|A|150|80|semizotu yemeği|purslane dish|||
+tr|A|150|80|biber dolması etli|meat stuffed pepper|||
+tr|A|150|140|kapuska|cabbage stew|||
+tr|A|150|230|tavuk but|chicken drumstick|||
+tr|A|150|190|tavuk kanat|chicken wings|||
+tr|A|150|150|tavuk haşlama|boiled chicken|||
+tr|A|150|220|ızgara köfte|grilled meatballs|||
+tr|A|150|240|akçaabat köfte|akcaabat kofte|||
+tr|A|150|250|inegöl köfte|inegol kofte|||
+tr|A|150|230|kasap köfte|butcher kofte|||
+tr|A|150|260|dana bonfile|beef tenderloin|||
+tr|A|150|300|kuzu kaburga|lamb ribs|||
+tr|A|150|250|kuzu incik|lamb shank|||
+tr|A|150|230|kavurma|kavurma|||
+tr|A|150|240|et sote|beef saute|||
+tr|A|150|200|orman kebabı|forest kebab|||
+tr|A|150|230|patlıcan kebabı etli|eggplant kebab with meat|||
+tr|A|150|240|alinazik|alinazik|||
+tr|A|150|230|ali nazik kebap|ali nazik kebab|||
+tr|A|150|210|çöp şiş|cop sis|||
+tr|A|150|220|ciğer şiş|liver skewer|||
+tr|A|150|180|ciğer tava|fried liver|||
+tr|A|150|250|dürüm döner|doner wrap|||
+tr|A|150|230|et döner|beef doner|||
+tr|A|150|230|pilav üstü döner|doner over rice|||
+tr|A|150|210|ıslak hamburger|wet burger|||
+tr|A|150|210|çiğ börek kıymalı|meat chiborek|||
+tr|A|150|280|sigara böreği|cigar borek|||
+tr|A|150|270|kol böreği|coil borek|||
+tr|A|150|260|ispanaklı börek|spinach borek|||
+tr|A|150|270|peynirli börek|cheese borek|||
+tr|A|150|250|talaş böreği|talas borek|||
+tr|A|150|215|kayseri mantısı|kayseri manti|||
+tr|A|150|180|yağlama|yaglama|||
+tr|A|150|190|erişte yemeği|noodle dish|||
+tr|A|150|240|tarator|tarator|||
+tr|A|150|120|karides güveç|shrimp casserole|||
+tr|A|150|210|hamsi buğulama|steamed anchovy|||
+tr|A|150|240|hamsi pilavı|anchovy pilaf|||
+tr|A|150|180|palamut|bonito|||
+tr|A|150|200|uskumru|mackerel|||
+tr|A|150|190|sardalya|sardine|||
+tr|A|150|120|kalamar tava|fried calamari|||
+tr|A|150|220|balık köfte|fish balls|||
+tr|S|150|550|çiğ fındık|raw hazelnuts|||
+tr|S|150|580|çiğ badem|raw almonds|||
+tr|S|150|50|vişne|sour cherry|||
+tr|S|150|380|kuru yemiş karışık|mixed nuts|||
+tr|S|150|470|gofret|wafer|||
+tr|I|150|45|şeftali suyu|peach juice|||
+tr|I|150|60|ice tea|ice tea|||
+tr|I|150|40|sütlü kahve|coffee with milk|||
+tr|I|150|2|filtre kahve|filter coffee|||
+tr|I|150|1|bitki çayı|herbal tea|||
+tr|I|150|1|ıhlamur|linden tea|||
+tr|I|150|1|yeşil çay|green tea|||
+tr|I|150|1|kuşburnu çayı|rosehip tea|||
+ev|S|150|28|kavun dilimi|cantaloupe|Kantalupe|cantaloup|melón cantalupo
+ev|S|150|88|şeftali kompostosu hafif|canned peach|Dosenpfirsich|pêche en conserve|melocotón en almíbar
+ev|A|150|160|ton balıklı salata|tuna salad|Thunfischsalat|salade de thon|ensalada de atún
+ev|A|150|130|izgara sebze|grilled vegetables|Grillgemüse|légumes grillés|verduras a la parrilla
+ev|A|150|35|mantar sote|sauteed mushrooms|Pilzpfanne|champignons sautés|champiñones salteados
+ev|A|150|165|haşlanmış tavuk göğsü|boiled chicken breast|Gekochte Hähnchenbrust|blanc de poulet bouilli|pechuga de pollo cocida
+ev|A|150|140|somon fileto|salmon fillet|Lachsfilet|filet de saumon|filete de salmón
+ev|A|150|110|levrek fırında|baked sea bass|Gebackener Wolfsbarsch|bar au four|lubina al horno
+ev|A|150|120|hindi füme|smoked turkey|Räucherputenbrust|dinde fumée|pavo ahumado
+ev|A|150|100|falafel|falafel|Falafel|falafel|falafel
+ev|A|150|110|mercimek salatası|lentil salad|Linsensalat|salade de lentilles|ensalada de lentejas
+ev|K|150|140|haşlanmış yumurta beyazı|egg white|Eiweiß|blanc d'oeuf|clara de huevo
+ev|K|150|265|beyaz ekmek|white bread|Weißbrot|pain blanc|pan blanco
+ev|K|150|60|yoğurt yağsız|low fat yogurt|Magerjoghurt|yaourt maigre|yogur desnatado
+ev|T|150|240|tiramisu|tiramisu|Tiramisu|tiramisu|tiramisú
+ev|I|150|50|protein shake|protein shake|Proteinshake|shake protéiné|batido de proteínas
+de|A|150|230|rinderroulade|beef roulade|Rinderroulade|roulade de boeuf|rollo de ternera
+fr|T|150|420|éclair|eclair|Eclair|éclair|eclair
+es|A|150|170|paella|paella|Paella|paella|paella
+es|T|150|330|turrón|turron|Turrón|touron|turrón

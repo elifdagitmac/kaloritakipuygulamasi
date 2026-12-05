@@ -37,7 +37,7 @@ public class VeriTabani extends SQLiteOpenHelper {
     }
 
     private VeriTabani(Context context) {
-        super(context, "kalori_takip.db", null, 6);
+        super(context, "kalori_takip.db", null, 9);
         baglam = context;
     }
 
@@ -139,8 +139,9 @@ public class VeriTabani extends SQLiteOpenHelper {
             db.execSQL("ALTER TABLE " + TABLO_BESIN + " ADD COLUMN bolge TEXT");
             db.execSQL("ALTER TABLE " + TABLO_BESIN + " ADD COLUMN kategori TEXT");
             oneriTablolariniOlustur(db);
-            besinleriYukle(db);
         }
+        // 6 -> 7: liste (yeniden) yüklenir; aynı adlı besinler güncellenir, çift kayıt olmaz
+        besinleriYukle(db);
     }
 
     // Çok dilli besin adları ve günlük "başka bir şey öner" hakkı
@@ -160,7 +161,7 @@ public class VeriTabani extends SQLiteOpenHelper {
 
     // res/raw/besinler.txt dosyasını okuyup besin tablosuna yükler.
     // Satır: bolge|kategori|porsiyon|kcal100|tr|en|de|fr|es  (boş dil adı atlanır)
-    // Aynı adlı besin varsa silinmez, sadece bölge/kategori güncellenir.
+    // Aynı adlı besin varsa silinmez; bölge, kategori, porsiyon ve kalori güncellenir.
     private void besinleriYukle(SQLiteDatabase db) {
         String[] diller = {"tr", "en", "de", "fr", "es"};
         try (InputStream in = baglam.getResources().openRawResource(R.raw.besinler);
@@ -185,6 +186,8 @@ public class VeriTabani extends SQLiteOpenHelper {
                     ContentValues g = new ContentValues();
                     g.put("bolge", p[0]);
                     g.put("kategori", kategori);
+                    g.put("porsiyon", Integer.parseInt(p[2]));
+                    g.put("kalori100", Integer.parseInt(p[3]));
                     db.update(TABLO_BESIN, g, "id=?", new String[]{String.valueOf(besinId)});
                     db.delete(TABLO_ISIM, "besin_id=?", new String[]{String.valueOf(besinId)});
                 } else {
