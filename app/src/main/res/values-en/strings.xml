@@ -171,4 +171,30 @@
     <string name="akt_16">Plank and abs</string>
     <string name="akt_17">Resistance band workout</string>
     <string name="akt_18">Short walk</string>
+
+    <!-- Su takibi -->
+    <string name="su_kart_baslik">Water</string>
+    <string name="su_bardak">%1$d / %2$d glasses</string>
+    <string name="su_ictim">I drank a glass</string>
+    <string name="su_geri_al">Undo</string>
+    <string name="su_bugun">Water today</string>
+    <string name="su_hedef">Daily goal</string>
+    <string name="su_hedef_deger">%1$d glasses (about %2$s liters)</string>
+    <string name="su_hatirlatici">Water reminder</string>
+    <string name="su_sikilik">How often should we remind you?</string>
+    <string name="su_aralik_1">1 hour</string>
+    <string name="su_aralik_2">2 hours</string>
+    <string name="su_aralik_3">3 hours</string>
+    <string name="su_saat_araligi">Notification hours</string>
+    <string name="su_baslangic">Start %1$02d:00</string>
+    <string name="su_bitis">End %1$02d:00</string>
+    <string name="su_baslangic_baslik">Start hour</string>
+    <string name="su_bitis_baslik">End hour</string>
+    <string name="su_izin_yok">Notification permission was not granted. Allow it in phone settings to get reminders.</string>
+    <string name="su_kanal">Water reminder</string>
+    <string name="su_bildirim_baslik">Time for water</string>
+    <string name="su_bildirim_metin">Please don\'t forget to drink a glass of water.</string>
+    <string name="su_hatirlatma_acik">Every %1$d hours, between %2$02d:00 and %3$02d:00.</string>
+    <string name="su_hatirlatma_kapali">Reminder is off.</string>
+    <string name="su_bilgi">1 glass is counted as about 250 ml. Adjust the goal to your age, weather and activity.</string>
 </resources>

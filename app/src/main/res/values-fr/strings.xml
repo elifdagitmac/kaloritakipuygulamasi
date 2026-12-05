@@ -171,4 +171,30 @@
     <string name="akt_16">Gainage et abdos</string>
     <string name="akt_17">Entraînement avec élastique</string>
     <string name="akt_18">Courte marche</string>
+
+    <!-- Su takibi -->
+    <string name="su_kart_baslik">Eau</string>
+    <string name="su_bardak">%1$d / %2$d verres</string>
+    <string name="su_ictim">J\'ai bu un verre</string>
+    <string name="su_geri_al">Annuler</string>
+    <string name="su_bugun">Eau aujourd\'hui</string>
+    <string name="su_hedef">Objectif quotidien</string>
+    <string name="su_hedef_deger">%1$d verres (environ %2$s litres)</string>
+    <string name="su_hatirlatici">Rappel d\'eau</string>
+    <string name="su_sikilik">À quelle fréquence te rappeler ?</string>
+    <string name="su_aralik_1">1 h</string>
+    <string name="su_aralik_2">2 h</string>
+    <string name="su_aralik_3">3 h</string>
+    <string name="su_saat_araligi">Heures de notification</string>
+    <string name="su_baslangic">Début %1$02d:00</string>
+    <string name="su_bitis">Fin %1$02d:00</string>
+    <string name="su_baslangic_baslik">Heure de début</string>
+    <string name="su_bitis_baslik">Heure de fin</string>
+    <string name="su_izin_yok">L\'autorisation de notification n\'a pas été accordée. Autorise-la dans les réglages du téléphone pour recevoir les rappels.</string>
+    <string name="su_kanal">Rappel d\'eau</string>
+    <string name="su_bildirim_baslik">C\'est l\'heure de boire</string>
+    <string name="su_bildirim_metin">N\'oublie pas de boire un verre d\'eau.</string>
+    <string name="su_hatirlatma_acik">Toutes les %1$d h, entre %2$02d:00 et %3$02d:00.</string>
+    <string name="su_hatirlatma_kapali">Le rappel est désactivé.</string>
+    <string name="su_bilgi">1 verre vaut environ 250 ml. Adapte l\'objectif à ton âge, au temps et à ton activité.</string>
 </resources>

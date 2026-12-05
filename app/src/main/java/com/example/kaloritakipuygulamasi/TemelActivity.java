@@ -106,7 +106,7 @@ public abstract class TemelActivity extends AppCompatActivity {
                 startActivity(i);
             }
         });
-        int[] yakinda = {R.id.menuTarif, R.id.menuSu, R.id.menuKilo};
+        int[] yakinda = {R.id.menuTarif, R.id.menuKilo};
         for (int id : yakinda) {
             findViewById(id).setOnClickListener(v -> {
                 cekmece.closeDrawer(GravityCompat.START);
@@ -116,6 +116,10 @@ public abstract class TemelActivity extends AppCompatActivity {
         findViewById(R.id.menuAktivite).setOnClickListener(v -> {
             cekmece.closeDrawer(GravityCompat.START);
             if (!(this instanceof AktiviteActivity)) startActivity(new Intent(this, AktiviteActivity.class));
+        });
+        findViewById(R.id.menuSu).setOnClickListener(v -> {
+            cekmece.closeDrawer(GravityCompat.START);
+            if (!(this instanceof SuActivity)) startActivity(new Intent(this, SuActivity.class));
         });
         findViewById(R.id.menuHesap).setOnClickListener(v -> {
             cekmece.closeDrawer(GravityCompat.START);

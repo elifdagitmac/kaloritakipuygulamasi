@@ -10,6 +10,7 @@ import android.widget.EditText;
 import android.widget.ImageView;
 import android.widget.LinearLayout;
 import android.widget.ListView;
+import android.widget.ProgressBar;
 import android.widget.TextView;
 import android.widget.Toast;
 
@@ -26,6 +27,8 @@ import com.example.kaloritakipuygulamasi.model.Ogun;
 import com.example.kaloritakipuygulamasi.model.OgunKalemi;
 import com.example.kaloritakipuygulamasi.model.Yiyecek;
 import com.example.kaloritakipuygulamasi.oneri.OneriMotoru;
+import com.example.kaloritakipuygulamasi.su.SuAyar;
+import com.example.kaloritakipuygulamasi.su.SuDeposu;
 import com.example.kaloritakipuygulamasi.uyelik.Kullanici;
 import com.example.kaloritakipuygulamasi.uyelik.KullaniciDeposu;
 import com.example.kaloritakipuygulamasi.uyelik.Oturum;
@@ -138,6 +141,17 @@ public class MainActivity extends TemelActivity {
         btnOneriBaska.setOnClickListener(v -> yeniOneri(true));
         btnOneriEkle.setOnClickListener(v -> oneriyiListeyeEkle());
 
+        // Su kartı: bir dokunuşla bardak ekler, karta basınca su ekranı açılır
+        suDeposu = new SuDeposu(this);
+        tvSuKart = ust.findViewById(R.id.tvSuKart);
+        pbSuKart = ust.findViewById(R.id.pbSuKart);
+        ust.findViewById(R.id.btnSuIctim).setOnClickListener(v -> {
+            suDeposu.degistir(Oturum.kullaniciId(this), bugunTarihi(), 1);
+            suKartiniGuncelle();
+        });
+        ust.findViewById(R.id.kartSu).setOnClickListener(v ->
+                startActivity(new android.content.Intent(this, SuActivity.class)));
+
         btnFoto.setOnClickListener(v -> fotoCek());
         btnKaydet.setOnClickListener(v -> kaydet());
 
@@ -164,6 +178,20 @@ public class MainActivity extends TemelActivity {
         super.onResume();
         if (ogunDeposu == null) return;   // giriş ekranına yönlendirildiyse
         listeyiYenile();
+        suKartiniGuncelle();
+    }
+
+    private SuDeposu suDeposu;
+    private TextView tvSuKart;
+    private ProgressBar pbSuKart;
+
+    private void suKartiniGuncelle() {
+        int kid = Oturum.kullaniciId(this);
+        int hedef = new SuAyar(this, kid).hedef();
+        int bardak = suDeposu.bardak(kid, bugunTarihi());
+        tvSuKart.setText(getString(R.string.su_bardak, bardak, hedef));
+        pbSuKart.setMax(hedef);
+        pbSuKart.setProgress(Math.min(bardak, hedef));
     }
 
     private void fotoCek() {

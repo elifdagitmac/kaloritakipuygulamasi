@@ -171,4 +171,30 @@
     <string name="akt_16">Plancha y abdominales</string>
     <string name="akt_17">Entrenamiento con banda elástica</string>
     <string name="akt_18">Caminata corta</string>
+
+    <!-- Su takibi -->
+    <string name="su_kart_baslik">Agua</string>
+    <string name="su_bardak">%1$d / %2$d vasos</string>
+    <string name="su_ictim">Bebí un vaso</string>
+    <string name="su_geri_al">Deshacer</string>
+    <string name="su_bugun">Agua de hoy</string>
+    <string name="su_hedef">Meta diaria</string>
+    <string name="su_hedef_deger">%1$d vasos (unos %2$s litros)</string>
+    <string name="su_hatirlatici">Recordatorio de agua</string>
+    <string name="su_sikilik">¿Cada cuánto te recordamos?</string>
+    <string name="su_aralik_1">1 hora</string>
+    <string name="su_aralik_2">2 horas</string>
+    <string name="su_aralik_3">3 horas</string>
+    <string name="su_saat_araligi">Horario de notificaciones</string>
+    <string name="su_baslangic">Inicio %1$02d:00</string>
+    <string name="su_bitis">Fin %1$02d:00</string>
+    <string name="su_baslangic_baslik">Hora de inicio</string>
+    <string name="su_bitis_baslik">Hora de fin</string>
+    <string name="su_izin_yok">No se concedió el permiso de notificaciones. Actívalo en los ajustes del teléfono para recibir recordatorios.</string>
+    <string name="su_kanal">Recordatorio de agua</string>
+    <string name="su_bildirim_baslik">Hora de beber agua</string>
+    <string name="su_bildirim_metin">No olvides beber un vaso de agua.</string>
+    <string name="su_hatirlatma_acik">Cada %1$d horas, entre las %2$02d:00 y las %3$02d:00.</string>
+    <string name="su_hatirlatma_kapali">El recordatorio está desactivado.</string>
+    <string name="su_bilgi">1 vaso equivale a unos 250 ml. Ajusta la meta según tu edad, el clima y tu actividad.</string>
 </resources>

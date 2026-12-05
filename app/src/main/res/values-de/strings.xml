@@ -171,4 +171,30 @@
     <string name="akt_16">Plank und Bauch</string>
     <string name="akt_17">Widerstandsband-Training</string>
     <string name="akt_18">Kurzer Spaziergang</string>
+
+    <!-- Su takibi -->
+    <string name="su_kart_baslik">Wasser</string>
+    <string name="su_bardak">%1$d / %2$d Gläser</string>
+    <string name="su_ictim">Ich habe ein Glas getrunken</string>
+    <string name="su_geri_al">Rückgängig</string>
+    <string name="su_bugun">Wasser heute</string>
+    <string name="su_hedef">Tagesziel</string>
+    <string name="su_hedef_deger">%1$d Gläser (ca. %2$s Liter)</string>
+    <string name="su_hatirlatici">Wassererinnerung</string>
+    <string name="su_sikilik">Wie oft erinnern?</string>
+    <string name="su_aralik_1">1 Std.</string>
+    <string name="su_aralik_2">2 Std.</string>
+    <string name="su_aralik_3">3 Std.</string>
+    <string name="su_saat_araligi">Benachrichtigungszeiten</string>
+    <string name="su_baslangic">Start %1$02d:00</string>
+    <string name="su_bitis">Ende %1$02d:00</string>
+    <string name="su_baslangic_baslik">Startzeit</string>
+    <string name="su_bitis_baslik">Endzeit</string>
+    <string name="su_izin_yok">Benachrichtigungen sind nicht erlaubt. Erlaube sie in den Telefoneinstellungen, um Erinnerungen zu erhalten.</string>
+    <string name="su_kanal">Wassererinnerung</string>
+    <string name="su_bildirim_baslik">Zeit zum Trinken</string>
+    <string name="su_bildirim_metin">Vergiss nicht, ein Glas Wasser zu trinken.</string>
+    <string name="su_hatirlatma_acik">Alle %1$d Std., zwischen %2$02d:00 und %3$02d:00.</string>
+    <string name="su_hatirlatma_kapali">Erinnerung ist aus.</string>
+    <string name="su_bilgi">1 Glas entspricht etwa 250 ml. Passe das Ziel an Alter, Wetter und Bewegung an.</string>
 </resources>

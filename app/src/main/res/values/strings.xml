@@ -184,4 +184,30 @@
     <string name="akt_16">Plank ve karın</string>
     <string name="akt_17">Direnç bandı çalışması</string>
     <string name="akt_18">Kısa yürüyüş</string>
+
+    <!-- Su takibi -->
+    <string name="su_kart_baslik">Su</string>
+    <string name="su_bardak">%1$d / %2$d bardak</string>
+    <string name="su_ictim">Bir bardak içtim</string>
+    <string name="su_geri_al">Geri al</string>
+    <string name="su_bugun">Bugün içtiğin su</string>
+    <string name="su_hedef">Günlük hedef</string>
+    <string name="su_hedef_deger">%1$d bardak (yaklaşık %2$s litre)</string>
+    <string name="su_hatirlatici">Su hatırlatıcısı</string>
+    <string name="su_sikilik">Ne sıklıkla hatırlatalım?</string>
+    <string name="su_aralik_1">1 saat</string>
+    <string name="su_aralik_2">2 saat</string>
+    <string name="su_aralik_3">3 saat</string>
+    <string name="su_saat_araligi">Bildirim saatleri</string>
+    <string name="su_baslangic">Başlangıç %1$02d:00</string>
+    <string name="su_bitis">Bitiş %1$02d:00</string>
+    <string name="su_baslangic_baslik">Başlangıç saati</string>
+    <string name="su_bitis_baslik">Bitiş saati</string>
+    <string name="su_izin_yok">Bildirim izni verilmedi. Hatırlatma görmek için telefon ayarlarından izin ver.</string>
+    <string name="su_kanal">Su hatırlatıcı</string>
+    <string name="su_bildirim_baslik">Su vakti</string>
+    <string name="su_bildirim_metin">Lütfen bir bardak su içmeyi unutma.</string>
+    <string name="su_hatirlatma_acik">Her %1$d saatte bir, %2$02d:00 - %3$02d:00 arasında hatırlatılır.</string>
+    <string name="su_hatirlatma_kapali">Hatırlatıcı kapalı.</string>
+    <string name="su_bilgi">1 bardak yaklaşık 250 ml kabul edilir. Hedefi yaş, hava ve hareketine göre ayarlayabilirsin.</string>
 </resources>
